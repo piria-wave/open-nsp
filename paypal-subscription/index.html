@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#edf1f4">
+  <title>Клуб Тредс — подписка за 17 € в месяц</title>
+  <link rel="stylesheet" href="./assets/checkout.css">
+  <script defer src="./assets/checkout.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Клуб Тредс</h1>
+    <p class="price"><strong>17&nbsp;€</strong> в месяц</p>
+    <p class="intro">Без вступительного взноса. Подписка продлевается каждый месяц до отмены.</p>
+    <div class="payment">
+      <div id="payment-methods">
+        <section id="card-method" hidden aria-labelledby="card-label">
+          <h2 id="card-label">Банковской картой</h2>
+          <div id="card-button"></div>
+        </section>
+        <section id="paypal-method" hidden aria-labelledby="paypal-label">
+          <h2 id="paypal-label">Через аккаунт PayPal</h2>
+          <div id="paypal-button"></div>
+        </section>
+      </div>
+      <p id="status" role="status" tabindex="-1"></p>
+      <button id="retry" type="button" hidden>Повторить попытку</button>
+      <noscript>Включите JavaScript в браузере, чтобы загрузить кнопки оплаты.</noscript>
+    </div>
+  </main>
+</body>
+</html>

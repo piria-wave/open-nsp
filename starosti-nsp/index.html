@@ -1,0 +1,1380 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Старости нет | Годовая anti-age программа для женщин 40+</title>
+  <meta name="description" content="Годовая программа «Старости нет» Елены Бахтиной: 12 последовательных ступеней для женщин 40+. Доступ в подарок при покупке рекомендованного набора NSP." />
+  <link rel="canonical" href="https://starosti-nsp.netlify.app/" />
+  <meta property="og:url" content="https://starosti-nsp.netlify.app/" />
+  <meta property="og:title" content="Старости нет — годовая anti-age программа для женщин 40+" />
+  <meta property="og:description" content="12 последовательных ступеней для пищеварения, осанки, питания, дефицитов, веса и женского самочувствия." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://starosti-nsp.netlify.app/assets/hero-main.jpg" />
+  <link rel="stylesheet" href="vendor/intl-tel-input/css/intlTelInput.css" />
+  <style>
+    :root {
+      --bg: #f7efe8;
+      --surface: #fffaf5;
+      --soft: #f2dfd5;
+      --ink: #261f1b;
+      --muted: #675a52;
+      --line: rgba(38, 31, 27, .13);
+      --coral: #bd6557;
+      --coral-dark: #91443c;
+      --sage: #607869;
+      --sage-dark: #354c40;
+      --gold: #d6a65d;
+      --shadow: 0 22px 60px rgba(56, 38, 30, .14);
+      --max: 1180px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: linear-gradient(180deg, #f5e4d7 0, var(--bg) 480px, #fffaf5 100%);
+      font-family: Inter, Arial, sans-serif;
+      line-height: 1.55;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; }
+    .container { width: min(100% - 32px, var(--max)); margin: 0 auto; }
+    .nav-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 250, 245, .86);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(16px);
+    }
+    .nav {
+      min-height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 900;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      background: linear-gradient(135deg, var(--coral), var(--sage));
+      font-size: 13px;
+      font-weight: 950;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 800;
+    }
+    .nav-links a { text-decoration: none; white-space: nowrap; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 14px 22px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      color: #fff;
+      background: var(--coral);
+      box-shadow: 0 16px 38px rgba(189, 101, 87, .26);
+      font-weight: 900;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .button:hover { background: var(--coral-dark); }
+    .button.light {
+      color: var(--coral-dark);
+      background: #fffaf5;
+      border-color: rgba(255, 255, 255, .7);
+      box-shadow: none;
+    }
+    .hero { padding: 76px 0 68px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.08fr) minmax(330px, .92fr);
+      gap: 52px;
+      align-items: center;
+    }
+    .kicker {
+      margin: 0 0 14px;
+      color: var(--coral-dark);
+      font-size: 13px;
+      font-weight: 950;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    h1, h2, h3 { margin: 0; line-height: 1.06; letter-spacing: 0; }
+    h1 {
+      max-width: 860px;
+      font-size: clamp(42px, 6.2vw, 76px);
+    }
+    h2 {
+      margin-bottom: 18px;
+      font-size: clamp(32px, 4vw, 54px);
+    }
+    h3 {
+      margin-bottom: 10px;
+      font-size: 24px;
+      line-height: 1.18;
+    }
+    .lead {
+      margin-top: 22px;
+      max-width: 760px;
+      color: #3e342e;
+      font-size: clamp(20px, 2.2vw, 27px);
+      line-height: 1.35;
+      font-weight: 760;
+    }
+    .muted { color: var(--muted); }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .hero-panel {
+      overflow: hidden;
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+    .hero-panel img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .hero-caption {
+      display: grid;
+      gap: 10px;
+      padding: 20px;
+    }
+    .stat-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 34px;
+    }
+    .stat {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 250, 245, .76);
+    }
+    .stat strong { display: block; font-size: 24px; line-height: 1.1; }
+    .section { padding: 72px 0; }
+    .section-soft { background: rgba(255, 250, 245, .54); }
+    .section-warm { background: rgba(242, 223, 213, .56); }
+    .section-head {
+      max-width: 780px;
+      margin-bottom: 34px;
+    }
+    .section-head.center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      min-height: 28px;
+      margin: 0 0 12px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      color: var(--coral-dark);
+      background: rgba(255, 250, 245, .74);
+      border: 1px solid rgba(189, 101, 87, .16);
+      font-size: 12px;
+      font-weight: 950;
+      text-transform: uppercase;
+      letter-spacing: .05em;
+    }
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 250, 245, .9);
+      box-shadow: 0 18px 48px rgba(56, 38, 30, .08);
+    }
+    .intro-grid,
+    .participation-grid {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 34px;
+      align-items: center;
+    }
+    .image-card img {
+      width: 100%;
+      height: auto;
+      min-height: 430px;
+      object-fit: cover;
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+    }
+    .support-card {
+      padding: 32px;
+    }
+    .check-list,
+    .lesson-list,
+    .simple-list {
+      display: grid;
+      gap: 10px;
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .check-list li,
+    .simple-list li {
+      position: relative;
+      padding-left: 26px;
+      color: #473c35;
+    }
+    .check-list li::before,
+    .simple-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .72em;
+      width: 9px;
+      height: 9px;
+      border-radius: 999px;
+      background: var(--coral);
+      box-shadow: 0 0 0 4px rgba(189, 101, 87, .12);
+    }
+    .lesson-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .lesson {
+      padding: 24px;
+    }
+    .lesson-number {
+      width: 36px;
+      height: 36px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+      border-radius: 999px;
+      color: #fff;
+      background: var(--sage);
+      font-weight: 950;
+    }
+    .lesson-list li {
+      color: var(--muted);
+    }
+    .product-strip {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-top: 22px;
+    }
+    .product {
+      padding: 18px;
+      border-radius: 8px;
+      color: #fffaf5;
+      background: linear-gradient(135deg, var(--sage-dark), var(--coral-dark));
+    }
+    .steps {
+      counter-reset: steps;
+      display: grid;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .steps li {
+      counter-increment: steps;
+      position: relative;
+      padding: 18px 18px 18px 62px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 250, 245, .88);
+    }
+    .steps li::before {
+      content: counter(steps);
+      position: absolute;
+      left: 18px;
+      top: 18px;
+      width: 30px;
+      height: 30px;
+      display: grid;
+      place-items: center;
+      border-radius: 999px;
+      color: #fff;
+      background: var(--coral);
+      font-weight: 950;
+    }
+    .form-shell {
+      display: grid;
+      grid-template-columns: .88fr 1.12fr;
+      gap: 28px;
+      align-items: start;
+    }
+    .form-card,
+    form,
+    .success {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+    .form-card {
+      position: sticky;
+      top: 92px;
+      padding: 32px;
+    }
+    form {
+      display: grid;
+      gap: 16px;
+      padding: 28px;
+    }
+    label {
+      display: grid;
+      gap: 8px;
+      color: #433832;
+      font-weight: 850;
+    }
+    input,
+    select,
+    textarea {
+      width: 100%;
+      min-height: 50px;
+      padding: 12px 14px;
+      border: 1px solid rgba(38, 31, 27, .18);
+      border-radius: 8px;
+      color: var(--ink);
+      background: #fff;
+      font: inherit;
+    }
+    textarea { min-height: 116px; resize: vertical; }
+    .iti { width: 100%; }
+    .field-hint {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .field-error,
+    .submit-error {
+      display: none;
+      color: #b3261e;
+      font-size: 13px;
+      font-weight: 760;
+    }
+    .field-error.is-visible,
+    .submit-error.is-visible { display: block; }
+    .region-panel { display: none; gap: 16px; }
+    .region-panel.is-active { display: grid; }
+    .date-row {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr 1fr;
+      gap: 10px;
+    }
+    .form-consent,
+    .form-note,
+    .disclaimer {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .form-consent a { color: var(--coral-dark); font-weight: 850; }
+    form.is-hidden { display: none; }
+    .success {
+      display: none;
+      padding: 32px;
+      grid-column: 2;
+    }
+    .success.is-visible { display: block; }
+    .cta-band {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: center;
+      padding: 34px;
+      border-radius: 8px;
+      color: #fffaf5;
+      background: linear-gradient(135deg, var(--sage-dark), var(--coral-dark), var(--gold));
+      box-shadow: var(--shadow);
+    }
+    .cta-band p { color: rgba(255, 250, 245, .88); }
+    footer {
+      padding: 30px 0 92px;
+      color: var(--muted);
+      border-top: 1px solid var(--line);
+      background: rgba(255, 250, 245, .62);
+      font-size: 14px;
+    }
+    .cookie-consent {
+      position: fixed;
+      left: 18px;
+      right: 18px;
+      bottom: 18px;
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 16px;
+      border: 1px solid rgba(38, 31, 27, .14);
+      border-radius: 8px;
+      background: rgba(255, 250, 245, .96);
+      box-shadow: 0 18px 50px rgba(64, 42, 33, .2);
+      backdrop-filter: blur(14px);
+    }
+    .cookie-consent.is-visible { display: flex; }
+    .cookie-consent p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.42;
+    }
+    .cookie-actions {
+      display: flex;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+    .cookie-button {
+      min-height: 42px;
+      padding: 10px 15px;
+      border: 0;
+      border-radius: 999px;
+      color: #fffaf5;
+      background: var(--coral-dark);
+      font-weight: 820;
+      cursor: pointer;
+    }
+    .cookie-button--muted {
+      color: var(--muted);
+      background: rgba(38, 31, 27, .08);
+    }
+    .mobile-cta {
+      position: fixed;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      z-index: 35;
+      display: none;
+    }
+    .mobile-cta .button { width: 100%; }
+    @media (max-width: 980px) {
+      .nav-links a:not(.button) { display: none; }
+      .hero-grid,
+      .intro-grid,
+      .participation-grid,
+      .form-shell {
+        grid-template-columns: 1fr;
+      }
+      .form-card,
+      .success {
+        position: static;
+        grid-column: auto;
+      }
+      .stat-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+    @media (max-width: 680px) {
+      .container { width: min(100% - 28px, var(--max)); }
+      .nav { min-height: 64px; }
+      .brand span:last-child { display: none; }
+      .hero { padding: 42px 0 52px; }
+      h1 { font-size: clamp(38px, 11.5vw, 54px); }
+      h2 { font-size: clamp(30px, 8.4vw, 42px); }
+      h3 { font-size: 22px; }
+      .lead { font-size: 19px; }
+      .hero-actions .button,
+      .cta-band .button { width: 100%; }
+      .stat-row,
+      .lesson-grid,
+      .product-strip,
+      .cta-band {
+        grid-template-columns: 1fr;
+      }
+      .section { padding: 54px 0; }
+      .support-card,
+      .form-card,
+      form,
+      .success,
+      .cta-band { padding: 24px; }
+      .image-card img { min-height: 0; }
+      .date-row { grid-template-columns: 1fr; }
+      .cookie-consent {
+        left: 12px;
+        right: 12px;
+        bottom: 82px;
+        align-items: stretch;
+        flex-direction: column;
+      }
+      .cookie-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+      .mobile-cta { display: block; }
+    }
+  
+    /* Annual program page */
+    :root {
+      --annual-ink: #18231e;
+      --annual-green: #174f3d;
+      --annual-green-2: #2f7558;
+      --annual-red: #c84636;
+      --annual-blue: #27778f;
+      --annual-lime: #ddeaaf;
+      --annual-paper: #f7f8f3;
+      --annual-line: rgba(24, 35, 30, .15);
+    }
+    html { scroll-padding-top: 72px; overflow-x: clip; }
+    body { max-width: 100%; color: var(--annual-ink); background: #fff; overflow-x: clip; }
+    h1, h2, h3 { letter-spacing: 0; }
+    .annual-container { width: min(1160px, calc(100% - 40px)); margin: 0 auto; }
+    .annual-nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      min-height: 68px;
+      color: #fff;
+      background: rgba(18, 47, 37, .96);
+      border-bottom: 1px solid rgba(255,255,255,.16);
+      backdrop-filter: blur(12px);
+    }
+    .annual-nav__inner { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .annual-brand { color: #fff; font-size: 19px; font-weight: 900; text-decoration: none; }
+    .annual-nav__links { display: flex; align-items: center; gap: 22px; font-size: 14px; }
+    .annual-nav__links a { color: rgba(255,255,255,.82); text-decoration: none; }
+    .annual-nav__links a:hover { color: #fff; }
+    .annual-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 14px 22px;
+      border: 0;
+      border-radius: 8px;
+      color: #fff;
+      background: var(--annual-red);
+      box-shadow: 0 12px 28px rgba(115, 30, 20, .28);
+      font: inherit;
+      font-weight: 850;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .annual-button:hover { background: #a93429; transform: translateY(-1px); }
+    .annual-button--light { color: var(--annual-green); background: #fff; box-shadow: none; }
+    .annual-hero {
+      position: relative;
+      min-height: 620px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      color: #fff;
+      background: var(--annual-green);
+    }
+    .annual-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 38%; }
+    .annual-hero::after { content: ''; position: absolute; inset: 0; background: rgba(8, 28, 21, .58); }
+    .annual-hero__content { position: relative; z-index: 1; max-width: 880px; padding: 72px 0 66px; }
+    .annual-kicker { margin: 0 0 12px; color: var(--annual-red); font-size: 13px; font-weight: 900; text-transform: uppercase; }
+    .annual-hero .annual-kicker { color: #f4d677; }
+    .annual-hero h1 { max-width: 820px; margin: 0; font-size: 64px; line-height: 1; }
+    .annual-hero__lead { max-width: 790px; margin: 20px 0 0; color: rgba(255,255,255,.92); font-size: 22px; font-weight: 650; }
+    .annual-hero__copy { max-width: 740px; margin: 14px 0 0; color: rgba(255,255,255,.78); font-size: 17px; }
+    .annual-hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .annual-facts { display: flex; flex-wrap: wrap; gap: 10px 24px; margin: 24px 0 0; padding: 0; list-style: none; color: rgba(255,255,255,.9); font-weight: 800; }
+    .annual-facts li::before { content: '•'; margin-right: 8px; color: #f4d677; }
+    .deadline-band { color: #fff; background: var(--annual-red); }
+    .deadline-band__inner { min-height: 64px; display: flex; align-items: center; justify-content: center; gap: 18px; text-align: center; }
+    .deadline-band strong { font-size: 18px; }
+    .deadline-band span { color: rgba(255,255,255,.84); }
+    .annual-section { padding: 76px 0; }
+    .annual-section--soft { background: var(--annual-paper); }
+    .annual-section--dark { color: #fff; background: var(--annual-green); }
+    .annual-heading { max-width: 780px; margin-bottom: 34px; }
+    .annual-heading h2 { margin: 0; font-size: 44px; line-height: 1.06; }
+    .annual-heading p:last-child { margin: 16px 0 0; color: #56645c; font-size: 19px; }
+    .annual-section--dark .annual-heading p:last-child { color: rgba(255,255,255,.76); }
+    .annual-track { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 6px; margin: 28px 0 38px; }
+    .annual-track span { aspect-ratio: 1; display: grid; place-items: center; border: 1px solid var(--annual-line); border-radius: 4px; color: var(--annual-green); background: #fff; font-weight: 900; }
+    .annual-track span:nth-child(4n+1) { background: var(--annual-lime); }
+    .focus-list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin: 0; padding: 0; border-top: 1px solid var(--annual-line); border-bottom: 1px solid var(--annual-line); list-style: none; }
+    .focus-list li { min-height: 116px; padding: 24px 18px; border-right: 1px solid var(--annual-line); font-size: 18px; font-weight: 800; }
+    .focus-list li:last-child { border-right: 0; }
+    .annual-split { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+    .annual-photo { width: 100%; height: 560px; object-fit: cover; border-radius: 8px; }
+    .annual-copy h2 { margin: 0; font-size: 44px; line-height: 1.06; }
+    .annual-copy p { margin: 18px 0 0; color: #56645c; font-size: 18px; }
+    .annual-copy .annual-button { margin-top: 26px; }
+    .product-list { display: grid; gap: 0; margin: 24px 0 0; padding: 0; border-top: 1px solid var(--annual-line); list-style: none; }
+    .product-list li { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 62px; border-bottom: 1px solid var(--annual-line); font-weight: 850; }
+    .product-list span { color: var(--annual-blue); font-size: 13px; text-transform: uppercase; }
+    .reason-band { display: grid; grid-template-columns: .8fr 1.2fr; gap: 48px; align-items: start; }
+    .reason-stat { font-size: 88px; line-height: .9; font-weight: 900; color: #f4d677; }
+    .reason-stat small { display: block; margin-top: 14px; color: rgba(255,255,255,.72); font-size: 16px; line-height: 1.4; font-weight: 650; }
+    .reason-band h2 { margin: 0; max-width: 720px; font-size: 44px; line-height: 1.06; }
+    .reason-band p { margin: 18px 0 0; color: rgba(255,255,255,.76); font-size: 18px; }
+    .process-list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; margin: 0; padding: 0; list-style: none; counter-reset: annual-step; border-top: 1px solid var(--annual-line); }
+    .process-list li { counter-increment: annual-step; min-height: 210px; padding: 24px 20px; border-right: 1px solid var(--annual-line); border-bottom: 1px solid var(--annual-line); }
+    .process-list li:last-child { border-right: 0; }
+    .process-list li::before { content: counter(annual-step, decimal-leading-zero); display: block; margin-bottom: 24px; color: var(--annual-red); font-size: 22px; font-weight: 900; }
+    .process-list strong { display: block; font-size: 18px; }
+    .process-list p { margin: 10px 0 0; color: #5e6962; }
+    .author-quote { margin: 26px 0 0; padding: 22px 0 0; border-top: 2px solid var(--annual-red); color: var(--annual-green) !important; font-size: 20px !important; font-weight: 700; }
+    .annual-final { padding: 54px 0; color: #fff; background: var(--annual-blue); }
+    .annual-final__inner { display: grid; grid-template-columns: 1fr auto; gap: 28px; align-items: center; }
+    .annual-final h2 { margin: 0; font-size: 40px; }
+    .annual-final p { margin: 10px 0 0; color: rgba(255,255,255,.82); font-size: 18px; }
+    #form.section { padding: 76px 0; background: #fff; }
+    #form .form-card, #form form, #form .success { border-radius: 8px; box-shadow: 0 16px 42px rgba(24,35,30,.09); }
+    #form .button { border-radius: 8px; background: var(--annual-red); box-shadow: none; }
+    #form .kicker { color: var(--annual-red); }
+    #form h2 { letter-spacing: 0; }
+    .annual-footer { padding: 34px 0 112px; color: #657169; background: var(--annual-paper); border-top: 1px solid var(--annual-line); font-size: 14px; }
+    .annual-mobile-cta { display: none; }
+    @media (max-width: 920px) {
+      .annual-nav__links { display: none; }
+      .focus-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .focus-list li { border-bottom: 1px solid var(--annual-line); }
+      .annual-split, .reason-band, .annual-final__inner { grid-template-columns: 1fr; }
+      .process-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .process-list li:nth-child(even) { border-right: 0; }
+    }
+    @media (max-width: 640px) {
+      .annual-container { width: min(100% - 28px, 1160px); }
+      .annual-nav { min-height: 60px; }
+      .annual-nav__inner { min-height: 60px; }
+      .annual-nav .annual-button { display: none; }
+      .annual-hero { min-height: 650px; }
+      .annual-hero > img { object-position: 55% 38%; }
+      .annual-hero::after { background: rgba(8, 28, 21, .66); }
+      .annual-hero__content { padding: 54px 0 58px; }
+      .annual-hero h1 { font-size: 42px; }
+      .annual-hero__lead { font-size: 19px; }
+      .annual-hero__actions .annual-button { width: 100%; }
+      .annual-facts { display: grid; gap: 8px; }
+      .deadline-band__inner { min-height: 78px; display: grid; gap: 2px; padding: 14px 0; }
+      .annual-section { padding: 52px 0; }
+      .annual-heading h2, .annual-copy h2, .reason-band h2 { font-size: 32px; }
+      .annual-track { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+      .focus-list { grid-template-columns: 1fr; }
+      .focus-list li { min-height: 72px; border-right: 0; }
+      .annual-split { gap: 28px; }
+      .annual-photo { height: 390px; }
+      .reason-stat { font-size: 68px; }
+      .process-list { grid-template-columns: 1fr; }
+      .process-list li { min-height: auto; border-right: 0; }
+      .annual-final h2 { font-size: 32px; }
+      .annual-final .annual-button { width: 100%; }
+      #form.section { padding: 52px 0; }
+      .annual-mobile-cta.is-visible {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        z-index: 60;
+        display: block;
+        padding: 8px;
+        border: 1px solid var(--annual-line);
+        border-radius: 8px;
+        background: rgba(255,255,255,.94);
+        box-shadow: 0 16px 38px rgba(24,35,30,.2);
+        backdrop-filter: blur(12px);
+      }
+      .annual-mobile-cta .annual-button { width: 100%; }
+    }
+    @media (max-width: 350px) {
+      .annual-container { width: calc(100% - 24px); }
+      .annual-brand { font-size: 17px; }
+      .annual-hero { min-height: 620px; }
+      .annual-hero__content { padding: 34px 0 42px; }
+      .annual-hero h1 { font-size: 36px; }
+      .annual-hero__lead { margin-top: 14px; font-size: 17px; line-height: 1.35; }
+      .annual-hero__copy { margin-top: 10px; font-size: 14px; line-height: 1.45; }
+      .annual-hero__actions { margin-top: 18px; }
+      .annual-facts { margin-top: 16px; gap: 4px; font-size: 13px; }
+      .annual-kicker { font-size: 11px; }
+      .annual-photo { height: 350px; }
+      #form .container { width: calc(100% - 24px); }
+    }
+
+  </style>
+</head>
+<body id="top">
+  <nav class="annual-nav" aria-label="Навигация">
+    <div class="annual-container annual-nav__inner">
+      <a class="annual-brand" href="#top">СТАРОСТИ НЕТ</a>
+      <div class="annual-nav__links">
+        <a href="#program">Программа</a>
+        <a href="#gift">Как получить</a>
+        <a href="#author">Автор</a>
+      </div>
+      <a class="annual-button annual-button--light" href="#form">Получить программу</a>
+    </div>
+  </nav>
+
+  <header class="annual-hero" aria-labelledby="hero-title">
+    <img src="assets/hero-main.jpg" width="853" height="1280" alt="Елена Бахтина, автор программы «Старости нет»" />
+    <div class="annual-container">
+      <div class="annual-hero__content">
+        <p class="annual-kicker">Предложение действует только 10 дней</p>
+        <h1 id="hero-title">СТАРОСТИ НЕТ</h1>
+        <p class="annual-hero__lead">Годовая anti-age программа для женщин 40+ от врача-генетика и гинеколога Елены Бахтиной</p>
+        <p class="annual-hero__copy">12 последовательных ступеней, которые помогут системно заняться пищеварением, осанкой, питанием, дефицитами, весом и проблемами по-женски.</p>
+        <div class="annual-hero__actions">
+          <a class="annual-button" href="#form">Получить программу</a>
+        </div>
+        <ul class="annual-facts">
+          <li>12 месяцев</li>
+          <li>12 ступеней</li>
+          <li>доступ в подарок при покупке набора</li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <div class="deadline-band" role="note">
+    <div class="annual-container deadline-band__inner">
+      <strong>Доступ к программе — в подарок</strong>
+      <span>Доступ к программе в подарок действует только до 3 августа</span>
+    </div>
+  </div>
+
+  <main>
+    <section class="annual-section" id="program" aria-labelledby="program-title">
+      <div class="annual-container">
+        <div class="annual-heading">
+          <p class="annual-kicker">Система на весь год</p>
+          <h2 id="program-title">Не очередной марафон, а системная программа на 12 месяцев</h2>
+          <p>Организм невозможно качественно перестроить за одну неделю. Поэтому программа состоит из 12 ступеней. Каждая ступень длится 21 день и посвящена отдельному направлению.</p>
+        </div>
+        <div class="annual-track" aria-label="12 ступеней программы">
+          <span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span>
+          <span>07</span><span>08</span><span>09</span><span>10</span><span>11</span><span>12</span>
+        </div>
+        <ul class="focus-list" aria-label="Направления программы">
+          <li>Пищеварение</li>
+          <li>Восполнение возможных дефицитов</li>
+          <li>Осанка</li>
+          <li>Контроль веса без экстремальных диет</li>
+          <li>Женское самочувствие в период возрастных изменений</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="annual-section annual-section--dark" aria-labelledby="why-year-title">
+      <div class="annual-container reason-band">
+        <div class="reason-stat">365<small>дней для последовательной работы с привычками и самочувствием</small></div>
+        <div>
+          <p class="annual-kicker">Почему программа длится год</p>
+          <h2 id="why-year-title">Цель — не кратковременный результат, после которого всё вернётся обратно</h2>
+          <p>За 12 месяцев вы сможете постепенно пересмотреть образ жизни, питание и ежедневные привычки и двигаться к устойчивому результату: чувствовать себя ухоженной, здоровой и стройной женщиной.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="annual-section annual-section--soft" id="gift" aria-labelledby="gift-title">
+      <div class="annual-container annual-split">
+        <img class="annual-photo" src="assets/nsp-products.jpg" width="960" height="1280" loading="lazy" alt="Елена Бахтина и продукты NSP" />
+        <div class="annual-copy">
+          <p class="annual-kicker">Как получить программу</p>
+          <h2 id="gift-title">Годовой доступ в подарок при покупке специального набора</h2>
+          <p>В течение 10 дней вы можете получить доступ ко всей программе «Старости нет» без отдельной оплаты. Вы приобретаете рекомендованный набор для личного использования.</p>
+          <ul class="product-list">
+            <li>Си-Экс / Лимфатик Дренаж <span>на выбор</span></li>
+            <li>Локло <span>в наборе</span></li>
+            <li>Суперкомплекс <span>в наборе</span></li>
+          </ul>
+          <p>Эти продукты Елена Бахтина использует в профессиональной практике более 15 лет. В программе вы получите понятные рекомендации по их применению и узнаете, какое место они занимают в комплексной системе питания и образа жизни.</p>
+          <a class="annual-button" href="#form">Купить набор и получить программу</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="annual-section" aria-labelledby="process-title">
+      <div class="annual-container">
+        <div class="annual-heading">
+          <p class="annual-kicker">Как всё будет проходить</p>
+          <h2 id="process-title">Понятная последовательность без противоречивых советов</h2>
+        </div>
+        <ol class="process-list">
+          <li><strong>Приобретаете набор</strong><p>Получаете инструкцию по рекомендованным продуктам.</p></li>
+          <li><strong>Получаете доступ</strong><p>Команда открывает годовую программу «Старости нет».</p></li>
+          <li><strong>Начинаете первую ступень</strong><p>Каждый этап рассчитан на 21 день.</p></li>
+          <li><strong>Проходите этапы по порядку</strong><p>Понимаете, что и зачем делать на каждом шаге.</p></li>
+          <li><strong>Отслеживаете изменения</strong><p>Внедряете рекомендации в комфортном темпе.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="annual-section annual-section--soft" id="author" aria-labelledby="author-title">
+      <div class="annual-container annual-split">
+        <div class="annual-copy">
+          <p class="annual-kicker">Автор программы</p>
+          <h2 id="author-title">Елена Бахтина</h2>
+          <p><strong>Врач-генетик и гинеколог с 25-летним стажем.</strong></p>
+          <p>Автор бестселлера «Старости нет», изданного на трёх языках и представленного читателям в десятках стран мира. Более 15 лет работает с нутрицевтиками в рамках комплексного подхода к питанию и образу жизни.</p>
+          <p class="author-quote">«Мне 52 года. Я знаю не только как врач, но и на собственном опыте, что возраст не должен становиться оправданием для усталости, плохого самочувствия и отказа от красивого тела. Я создала эту программу, чтобы помочь женщинам после 40 системно заботиться о себе и сохранять активность на долгие годы».</p>
+        </div>
+        <img class="annual-photo" src="assets/elena-doctor.jpg" width="960" height="1280" loading="lazy" alt="Елена Бахтина, врач-генетик и гинеколог" />
+      </div>
+    </section>
+
+    <section class="annual-final" aria-labelledby="final-title">
+      <div class="annual-container annual-final__inner">
+        <div>
+          <h2 id="final-title">Посвятите следующие 12 месяцев себе</h2>
+          <p>Начните с первого понятного шага — получите набор и присоединитесь к программе «Старости нет».</p>
+        </div>
+        <a class="annual-button annual-button--light" href="#form">Получить программу</a>
+      </div>
+    </section>
+
+    <section class="section" id="form" aria-labelledby="form-title">
+      <div class="container form-shell">
+        <div class="form-card">
+          <p class="kicker">Регистрация на годовую программу</p>
+          <h2 id="form-title">Получить программу «Старости нет»</h2>
+          <p class="lead">Выберите страну и заполните контакты. Команда отправит инструкцию по покупке рекомендованного набора и получению годового доступа.</p>
+          <p class="disclaimer">Для СНГ и Европы нужны разные данные. Форма сама покажет нужные поля после выбора страны.</p>
+        </div>
+
+        <form name="nsp-registration" method="POST" data-google-script-url="https://script.google.com/macros/s/AKfycbySC-nvbADfdUg0YOBf07cYL4crdFZzEMNh0NWPblnbmeulkcElYuecLgs8dv15Hrlo/exec" id="registrationForm" novalidate>
+          <input id="regionInput" type="hidden" name="region" value="cis" />
+          <input id="pageUrl" name="page_url" type="hidden" />
+          <input id="userAgent" name="user_agent" type="hidden" />
+          <input name="utm_source" type="hidden" value="starosti_nsp" />
+          <input name="utm_campaign" type="hidden" value="annual_anti_age_program" />
+
+          <label for="countrySelect">Страна проживания
+            <select id="countrySelect" name="country" autocomplete="country-name" required>
+              <option value="">Выберите страну</option>
+              <optgroup label="СНГ, Грузия, Турция">
+                <option data-iso2="ua" data-region="cis">Украина</option>
+                <option data-iso2="ru" data-region="cis">Россия</option>
+                <option data-iso2="by" data-region="cis">Беларусь</option>
+                <option data-iso2="md" data-region="cis">Молдова</option>
+                <option data-iso2="tr" data-region="cis">Турция</option>
+                <option data-iso2="kz" data-region="cis">Казахстан</option>
+                <option data-iso2="ge" data-region="cis">Грузия</option>
+                <option data-iso2="am" data-region="cis">Армения</option>
+                <option data-iso2="kg" data-region="cis">Кыргызстан</option>
+                <option data-iso2="uz" data-region="cis">Узбекистан</option>
+              </optgroup>
+              <optgroup label="Европейский союз">
+                <option data-iso2="at" data-region="eu">Австрия</option>
+                <option data-iso2="be" data-region="eu">Бельгия</option>
+                <option data-iso2="bg" data-region="eu">Болгария</option>
+                <option data-iso2="hu" data-region="eu">Венгрия</option>
+                <option data-iso2="de" data-region="eu">Германия</option>
+                <option data-iso2="gr" data-region="eu">Греция</option>
+                <option data-iso2="dk" data-region="eu">Дания</option>
+                <option data-iso2="ie" data-region="eu">Ирландия</option>
+                <option data-iso2="es" data-region="eu">Испания</option>
+                <option data-iso2="it" data-region="eu">Италия</option>
+                <option data-iso2="cy" data-region="eu">Кипр</option>
+                <option data-iso2="lv" data-region="eu">Латвия</option>
+                <option data-iso2="lt" data-region="eu">Литва</option>
+                <option data-iso2="lu" data-region="eu">Люксембург</option>
+                <option data-iso2="mt" data-region="eu">Мальта</option>
+                <option data-iso2="nl" data-region="eu">Нидерланды</option>
+                <option data-iso2="pl" data-region="eu">Польша</option>
+                <option data-iso2="pt" data-region="eu">Португалия</option>
+                <option data-iso2="ro" data-region="eu">Румыния</option>
+                <option data-iso2="sk" data-region="eu">Словакия</option>
+                <option data-iso2="si" data-region="eu">Словения</option>
+                <option data-iso2="fi" data-region="eu">Финляндия</option>
+                <option data-iso2="fr" data-region="eu">Франция</option>
+                <option data-iso2="hr" data-region="eu">Хорватия</option>
+                <option data-iso2="cz" data-region="eu">Чехия</option>
+                <option data-iso2="se" data-region="eu">Швеция</option>
+                <option data-iso2="ee" data-region="eu">Эстония</option>
+              </optgroup>
+              <option data-region="cis">Другая страна</option>
+            </select>
+          </label>
+
+          <label for="name">Фамилия и имя
+            <input id="name" name="name" autocomplete="name" placeholder="Например: Анна Иванова" required />
+          </label>
+
+          <label for="phone">Телефон
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="phoneHint phoneError" required />
+            <input id="phoneFull" name="phone_full" type="hidden" />
+            <input id="phoneCountry" name="phone_country" type="hidden" />
+            <span class="field-hint" id="phoneHint">Код телефона подставится по выбранной стране. Если номер другой страны, можно изменить флаг вручную.</span>
+            <span class="field-error" id="phoneError">Проверьте номер телефона: выберите страну и введите номер полностью.</span>
+          </label>
+
+          <label for="email">E-mail
+            <input id="email" name="email" type="email" list="emailSuggestions" autocomplete="email" placeholder="name@example.com" aria-describedby="emailError" required />
+            <datalist id="emailSuggestions"></datalist>
+            <span class="field-error" id="emailError">Проверьте e-mail: используйте латинские буквы и формат name@example.com.</span>
+          </label>
+
+          <div class="region-panel is-active" id="cisFields" data-region-panel="cis" role="tabpanel">
+            <label for="city">Город
+              <input id="city" name="city" list="citySuggestions" autocomplete="address-level2" placeholder="Начните вводить город" required />
+              <datalist id="citySuggestions"></datalist>
+            </label>
+            <label for="comment">Что хотите уточнить
+              <textarea id="comment" name="comment" placeholder="Например: хочу получить программу «Старости нет» и инструкцию по набору"></textarea>
+            </label>
+          </div>
+
+          <div class="region-panel" id="euFields" data-region-panel="eu" role="tabpanel">
+            <label for="birthDate">Дата рождения
+              <input id="birthDate" name="birth_date" type="hidden" />
+              <div class="date-row">
+                <select id="birthDay" name="birth_day" required>
+                  <option value="">День</option>
+                </select>
+                <select id="birthMonth" name="birth_month" required>
+                  <option value="">Месяц</option>
+                  <option value="01">Январь</option>
+                  <option value="02">Февраль</option>
+                  <option value="03">Март</option>
+                  <option value="04">Апрель</option>
+                  <option value="05">Май</option>
+                  <option value="06">Июнь</option>
+                  <option value="07">Июль</option>
+                  <option value="08">Август</option>
+                  <option value="09">Сентябрь</option>
+                  <option value="10">Октябрь</option>
+                  <option value="11">Ноябрь</option>
+                  <option value="12">Декабрь</option>
+                </select>
+                <select id="birthYear" name="birth_year" required>
+                  <option value="">Год</option>
+                </select>
+              </div>
+            </label>
+            <label for="euCity">Город проживания
+              <input id="euCity" name="eu_city" list="citySuggestions" autocomplete="address-level2" placeholder="Например: Berlin" required />
+            </label>
+            <label for="euAddress">Адрес проживания
+              <input id="euAddress" name="eu_address" autocomplete="street-address" placeholder="Улица, дом, квартира" required />
+            </label>
+            <label for="euPostcode">Почтовый индекс
+              <input id="euPostcode" name="eu_postcode" autocomplete="postal-code" placeholder="Например: 10115" required />
+            </label>
+          </div>
+
+          <p class="submit-error" id="submitError" role="alert">Не получилось отправить заявку. Проверьте интернет-соединение и попробуйте ещё раз.</p>
+          <button class="button" type="submit">Зарегистрироваться</button>
+          <p class="form-consent">
+            Отправляя анкету, вы подтверждаете согласие получать информационные письма по e-mail, ознакомление с
+            <a href="https://nsp25.com/terms" target="_blank" rel="noopener">условиями соглашения</a>
+            и ознакомление с
+            <a href="https://nsp25.com/marketingplan" target="_blank" rel="noopener">маркетинг-планом</a>.
+          </p>
+          <p class="form-note">После заполнения анкеты на вашу эл. почту в течение дня придёт письмо-инструкция. Важно открыть письмо и изучить его.</p>
+        </form>
+
+        <div class="success" id="successScreen" aria-live="polite">
+          <p class="kicker">Заявка принята</p>
+          <h2>Спасибо! Мы получили ваши данные.</h2>
+          <p>На почту придёт письмо с инструкцией, как приобрести рекомендованный набор и получить доступ к годовой программе «Старости нет».</p>
+          <p>Если письма нет во входящих, проверьте папки “Спам”, “Промоакции” или “Рассылки”.</p>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="annual-footer">
+    <div class="annual-container">Программа «Старости нет». Материалы носят информационный характер, не являются медицинской услугой и не заменяют диагностику, лечение или личную консультацию специалиста. Нутрицевтики не являются лекарственными средствами.</div>
+  </footer>
+
+  <div class="annual-mobile-cta">
+    <a class="annual-button" href="#form">Получить программу</a>
+  </div>
+  <script>
+    (function() {
+      var hero = document.querySelector('.annual-hero');
+      var mobileCta = document.querySelector('.annual-mobile-cta');
+      if (!hero || !mobileCta) return;
+      if (!('IntersectionObserver' in window)) {
+        mobileCta.classList.add('is-visible');
+        return;
+      }
+      var observer = new IntersectionObserver(function(entries) {
+        mobileCta.classList.toggle('is-visible', !entries[0].isIntersecting);
+      }, { threshold: 0.08 });
+      observer.observe(hero);
+    })();
+  </script>
+  <script src="registration-phone.js"></script>
+  <script src="vendor/intl-tel-input/js/intlTelInput.min.js"></script>
+  <script>
+    var form = document.getElementById('registrationForm');
+    var success = document.getElementById('successScreen');
+    var regionInput = document.getElementById('regionInput');
+    var regionPanels = Array.prototype.slice.call(document.querySelectorAll('[data-region-panel]'));
+    var phoneInput = document.getElementById('phone');
+    var phoneFull = document.getElementById('phoneFull');
+    var phoneCountry = document.getElementById('phoneCountry');
+    var phoneError = document.getElementById('phoneError');
+    var emailInput = document.getElementById('email');
+    var emailError = document.getElementById('emailError');
+    var citySuggestions = document.getElementById('citySuggestions');
+    var emailSuggestions = document.getElementById('emailSuggestions');
+    var countrySelect = document.getElementById('countrySelect');
+    var submitError = document.getElementById('submitError');
+    var pageUrl = document.getElementById('pageUrl');
+    var userAgent = document.getElementById('userAgent');
+    var birthDate = document.getElementById('birthDate');
+    var birthDay = document.getElementById('birthDay');
+    var birthMonth = document.getElementById('birthMonth');
+    var birthYear = document.getElementById('birthYear');
+    var consentBanner = document.querySelector('[data-cookie-consent]');
+    var acceptConsent = document.querySelector('[data-cookie-accept]');
+    var declineConsent = document.querySelector('[data-cookie-decline]');
+    var consentKey = 'analyticsConsentStarostiNsp';
+    var galinaScriptUrl = 'https://script.google.com/macros/s/AKfycbx6zO23Qj4tUF-EWUDF5n7aiNmjpOY0R8cX-8V61lvVI-OahpZ7JuZdAHJsnEDYyX0/exec';
+    var phonePlugin = null;
+    var emailDomains = [
+      'gmail.com', 'mail.ru', 'yandex.ru', 'ya.ru', 'bk.ru', 'inbox.ru', 'list.ru', 'internet.ru',
+      'outlook.com', 'hotmail.com', 'icloud.com', 'ukr.net', 'i.ua', 'mail.kz', 'yandex.kz',
+      'mail.uz', 'mail.am', 'gmx.com', 'zoho.com', 'proton.me'
+    ];
+    var cityOptionsByCountry = {
+      ua: ['Киев', 'Харьков', 'Одесса', 'Днепр', 'Львов', 'Запорожье', 'Винница', 'Полтава', 'Черкассы', 'Ивано-Франковск', 'Черновцы', 'Ужгород'],
+      ru: ['Москва', 'Санкт-Петербург', 'Новосибирск', 'Екатеринбург', 'Казань', 'Краснодар', 'Ростов-на-Дону', 'Самара', 'Воронеж', 'Уфа', 'Пермь', 'Тюмень'],
+      by: ['Минск', 'Гомель', 'Могилев', 'Витебск', 'Гродно', 'Брест', 'Бобруйск', 'Барановичи'],
+      md: ['Кишинев', 'Бельцы', 'Орхей', 'Кагул', 'Унгены', 'Комрат', 'Сороки'],
+      tr: ['Стамбул', 'Анкара', 'Измир', 'Анталья', 'Бурса', 'Аланья', 'Мерсин'],
+      kz: ['Алматы', 'Астана', 'Шымкент', 'Караганда', 'Актобе', 'Тараз', 'Павлодар'],
+      ge: ['Тбилиси', 'Батуми', 'Кутаиси', 'Рустави', 'Гори', 'Зугдиди', 'Телави'],
+      am: ['Ереван', 'Гюмри', 'Ванадзор', 'Вагаршапат', 'Абовян', 'Капан'],
+      kg: ['Бишкек', 'Ош', 'Джалал-Абад', 'Каракол', 'Токмок', 'Нарын'],
+      uz: ['Ташкент', 'Самарканд', 'Бухара', 'Андижан', 'Наманган', 'Фергана'],
+      at: ['Вена', 'Грац', 'Линц', 'Зальцбург', 'Инсбрук'],
+      be: ['Брюссель', 'Антверпен', 'Гент', 'Брюгге', 'Льеж'],
+      bg: ['София', 'Пловдив', 'Варна', 'Бургас', 'Русе'],
+      hu: ['Будапешт', 'Дебрецен', 'Сегед', 'Мишкольц', 'Печ'],
+      de: ['Берлин', 'Гамбург', 'Мюнхен', 'Кельн', 'Франкфурт-на-Майне', 'Дюссельдорф', 'Штутгарт', 'Лейпциг'],
+      gr: ['Афины', 'Салоники', 'Патры', 'Ираклион', 'Лариса'],
+      dk: ['Копенгаген', 'Орхус', 'Оденсе', 'Ольборг', 'Эсбьерг'],
+      ie: ['Дублин', 'Корк', 'Лимерик', 'Голуэй', 'Уотерфорд'],
+      es: ['Мадрид', 'Барселона', 'Валенсия', 'Севилья', 'Малага', 'Аликанте'],
+      it: ['Рим', 'Милан', 'Неаполь', 'Турин', 'Палермо', 'Болонья'],
+      cy: ['Никосия', 'Лимасол', 'Ларнака', 'Пафос'],
+      lv: ['Рига', 'Даугавпилс', 'Лиепая', 'Елгава', 'Юрмала'],
+      lt: ['Вильнюс', 'Каунас', 'Клайпеда', 'Шяуляй', 'Паневежис'],
+      lu: ['Люксембург', 'Эш-сюр-Альзетт', 'Дифферданж'],
+      mt: ['Валлетта', 'Слима', 'Биркиркара', 'Моста'],
+      nl: ['Амстердам', 'Роттердам', 'Гаага', 'Утрехт', 'Эйндховен'],
+      pl: ['Варшава', 'Краков', 'Лодзь', 'Вроцлав', 'Познань', 'Гданьск'],
+      pt: ['Лиссабон', 'Порту', 'Брага', 'Коимбра', 'Фару'],
+      ro: ['Бухарест', 'Клуж-Напока', 'Тимишоара', 'Яссы', 'Констанца'],
+      sk: ['Братислава', 'Кошице', 'Прешов', 'Жилина', 'Нитра'],
+      si: ['Любляна', 'Марибор', 'Целе', 'Крань'],
+      fi: ['Хельсинки', 'Эспоо', 'Тампере', 'Вантаа', 'Турку'],
+      fr: ['Париж', 'Марсель', 'Лион', 'Тулуза', 'Ницца', 'Нант'],
+      hr: ['Загреб', 'Сплит', 'Риека', 'Осиек', 'Задар'],
+      cz: ['Прага', 'Брно', 'Острава', 'Пльзень', 'Либерец'],
+      se: ['Стокгольм', 'Гетеборг', 'Мальме', 'Уппсала', 'Вестерос'],
+      ee: ['Таллин', 'Тарту', 'Нарва', 'Пярну']
+    };
+
+    var urlParams = new URLSearchParams(window.location.search);
+    if (pageUrl) {
+      var cleanPageUrl = window.location.href;
+      try {
+        var cleanUrl = new URL(window.location.href);
+        cleanUrl.searchParams.delete('reg');
+        cleanPageUrl = cleanUrl.toString();
+      } catch (error) {}
+      pageUrl.value = cleanPageUrl;
+    }
+    if (userAgent) userAgent.value = window.navigator.userAgent;
+    if (urlParams.get('reg') === '2' && form) {
+      form.dataset.googleScriptUrl = galinaScriptUrl;
+    }
+
+    function getConsent() {
+      try { return localStorage.getItem('analyticsConsentZhenskoeZdorovie'); } catch (error) { return null; }
+    }
+
+    function setConsent(value) {
+      try { localStorage.setItem(consentKey, value); } catch (error) {}
+    }
+
+    function hideConsentBanner() {
+      if (consentBanner) consentBanner.classList.remove('is-visible');
+    }
+
+    if (consentBanner && !getConsent()) {
+      consentBanner.classList.add('is-visible');
+    }
+
+    if (acceptConsent) {
+      acceptConsent.addEventListener('click', function() {
+        setConsent('accepted');
+        hideConsentBanner();
+        if (window.loadAnalytics) window.loadAnalytics();
+      });
+    }
+
+    if (declineConsent) {
+      declineConsent.addEventListener('click', function() {
+        setConsent('declined');
+        hideConsentBanner();
+        if (typeof window.gtag === 'function') {
+          gtag('consent', 'update', {
+            analytics_storage: 'denied',
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied'
+          });
+        }
+      });
+    }
+
+    if (birthDay && birthYear) {
+      for (var day = 1; day <= 31; day += 1) {
+        var dayOption = document.createElement('option');
+        dayOption.value = String(day).padStart(2, '0');
+        dayOption.textContent = day;
+        birthDay.appendChild(dayOption);
+      }
+      var currentYear = new Date().getFullYear();
+      for (var year = currentYear; year >= currentYear - 100; year -= 1) {
+        var yearOption = document.createElement('option');
+        yearOption.value = String(year);
+        yearOption.textContent = year;
+        birthYear.appendChild(yearOption);
+      }
+    }
+
+    if (phoneInput && window.intlTelInput) {
+      phonePlugin = window.intlTelInput(phoneInput, {
+        initialCountry: 'auto',
+        separateDialCode: true,
+        autoPlaceholder: 'aggressive',
+        placeholderNumberType: 'MOBILE',
+        countryOrder: ['ge', 'ru', 'ua', 'by', 'md', 'tr', 'kz', 'am', 'kg', 'uz', 'de', 'pl', 'fr', 'it', 'es', 'cz', 'lt', 'lv', 'ee', 'at', 'be', 'bg', 'hu', 'gr', 'dk', 'ie', 'cy', 'lu', 'mt', 'nl', 'pt', 'ro', 'sk', 'si', 'fi', 'hr', 'se'],
+        countryNameLocale: 'ru',
+        geoIpLookup: function(callback) {
+          fetch('https://ipapi.co/json/')
+            .then(function(response) { return response.json(); })
+            .then(function(data) { callback(data && data.country_code ? data.country_code : 'ge'); })
+            .catch(function() { callback('ge'); });
+        },
+        loadUtils: function() {
+          return import('./vendor/intl-tel-input/js/utils.js');
+        }
+      });
+    }
+
+    function setRegion(region) {
+      if (regionInput) regionInput.value = region;
+      regionPanels.forEach(function(panel) {
+        var isActive = panel.dataset.regionPanel === region;
+        panel.classList.toggle('is-active', isActive);
+        Array.prototype.slice.call(panel.querySelectorAll('input, select, textarea')).forEach(function(field) {
+          if (field.type !== 'hidden') field.disabled = !isActive;
+        });
+      });
+    }
+
+    function syncPhoneCountry() {
+      if (!phonePlugin || !countrySelect || countrySelect.dataset.manual) return;
+      var countryData = phonePlugin.getSelectedCountryData();
+      if (!countryData || !countryData.iso2) return;
+      var targetIso = countryData.iso2.toLowerCase();
+      var match = Array.prototype.slice.call(countrySelect.options).find(function(option) {
+        return option.dataset.iso2 === targetIso;
+      });
+      if (match) {
+        countrySelect.value = match.value;
+        setRegion(match.dataset.region || 'cis');
+      }
+      updateCitySuggestions(targetIso);
+    }
+
+    function getSelectedCountryIso() {
+      if (!countrySelect || countrySelect.selectedIndex < 0) return '';
+      var selected = countrySelect.options[countrySelect.selectedIndex];
+      return selected && selected.dataset.iso2 ? selected.dataset.iso2 : '';
+    }
+
+    function updateCitySuggestions(iso2) {
+      if (!citySuggestions) return;
+      var cities = cityOptionsByCountry[iso2 || getSelectedCountryIso()] || [];
+      var uniqueCities = cities.filter(function(city, index) {
+        return cities.indexOf(city) === index;
+      });
+      citySuggestions.innerHTML = '';
+      uniqueCities.forEach(function(city) {
+        var option = document.createElement('option');
+        option.value = city;
+        citySuggestions.appendChild(option);
+      });
+    }
+
+    setRegion(regionInput ? regionInput.value : 'cis');
+    if (phonePlugin && phonePlugin.promise) phonePlugin.promise.then(syncPhoneCountry).catch(function() {});
+
+    if (countrySelect) {
+      countrySelect.addEventListener('change', function() {
+        countrySelect.dataset.manual = 'true';
+        var selected = countrySelect.options[countrySelect.selectedIndex];
+        var region = selected && selected.dataset.region ? selected.dataset.region : 'cis';
+        var iso2 = selected && selected.dataset.iso2 ? selected.dataset.iso2 : '';
+        setRegion(region);
+        if (iso2 && phonePlugin) phonePlugin.setCountry(iso2);
+        updateCitySuggestions(iso2);
+      });
+    }
+    updateCitySuggestions(getSelectedCountryIso());
+
+    function encodeFormData(data) {
+      return new URLSearchParams(data).toString();
+    }
+
+    function isValidEmail(input) {
+      if (!input) return true;
+      var email = input.value.trim();
+      if (!email) return false;
+      return /^[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+$/.test(email);
+    }
+
+    function updateEmailSuggestions(event) {
+      var input = event && event.target ? event.target : emailInput;
+      if (!input || !emailSuggestions) return;
+      var value = input.value.trim();
+      var atIndex = value.indexOf('@');
+      emailSuggestions.innerHTML = '';
+      if (atIndex === -1) return;
+
+      var localPart = value.slice(0, atIndex);
+      var typedDomain = value.slice(atIndex + 1).toLowerCase();
+      if (!localPart || localPart.indexOf(' ') !== -1) return;
+
+      emailDomains.filter(function(domain) {
+        return !typedDomain || domain.indexOf(typedDomain) === 0;
+      }).slice(0, 8).forEach(function(domain) {
+        var option = document.createElement('option');
+        option.value = localPart + '@' + domain;
+        emailSuggestions.appendChild(option);
+      });
+    }
+
+    if (emailInput) {
+      emailInput.addEventListener('input', updateEmailSuggestions);
+      emailInput.addEventListener('blur', function() {
+        emailInput.value = emailInput.value.trim();
+      });
+    }
+
+    function updatePhoneFields() {
+      return window.NspPhone.update(phoneInput, phonePlugin, countrySelect, phoneFull, phoneCountry);
+    }
+
+    function buildSubmissionData() {
+      var data = new FormData(form);
+      var sponsorCode = urlParams.get('sponsor');
+      if (sponsorCode) {
+        sponsorCode = sponsorCode.trim();
+        if (sponsorCode) data.set('sponsor_code', sponsorCode);
+      }
+      var referralPoolToken = urlParams.get('referral_pool');
+      if (referralPoolToken) {
+        referralPoolToken = referralPoolToken.trim();
+        if (referralPoolToken) data.set('referral_pool', referralPoolToken);
+      }
+
+      if (regionInput && regionInput.value === 'eu') {
+        if (birthDay && birthMonth && birthYear && birthDay.value && birthMonth.value && birthYear.value) {
+          var birthDateValue = birthDay.value + '-' + birthMonth.value + '-' + birthYear.value;
+          if (birthDate) birthDate.value = birthDateValue;
+          data.set('birth_date', birthDateValue);
+        }
+        data.set('city', data.get('eu_city') || '');
+        data.set('comment', '');
+      }
+      return data;
+    }
+
+    function showSubmitError(message) {
+      if (!submitError) return;
+      if (message) submitError.textContent = message;
+      submitError.classList.add('is-visible');
+    }
+
+    if (form) {
+      form.addEventListener('submit', function(event) {
+        event.preventDefault();
+        if (form.dataset.submitting === 'true') return;
+        if (phoneError) phoneError.classList.remove('is-visible');
+        if (emailError) emailError.classList.remove('is-visible');
+        if (submitError) submitError.classList.remove('is-visible');
+
+        if (!isValidEmail(emailInput)) {
+          if (emailError) emailError.classList.add('is-visible');
+          if (emailInput) emailInput.focus();
+          return;
+        }
+        if (!updatePhoneFields()) {
+          if (phoneError) phoneError.classList.add('is-visible');
+          if (phoneInput) phoneInput.focus();
+          return;
+        }
+
+        var endpoint = form.dataset.googleScriptUrl;
+        if (!endpoint) {
+          showSubmitError('Форма почти готова: вставьте URL Google Apps Script в data-google-script-url.');
+          return;
+        }
+
+        var button = form.querySelector('button[type="submit"]');
+        var originalText = button ? button.textContent : '';
+        if (button) {
+          button.disabled = true;
+          button.textContent = 'Отправляем заявку...';
+        }
+        form.dataset.submitting = 'true';
+
+        var data = buildSubmissionData();
+        fetch(endpoint, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+          body: encodeFormData(data)
+        }).catch(function() {}).then(function() {
+          form.classList.add('is-hidden');
+          if (success) success.classList.add('is-visible');
+          if (success) success.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }).finally(function() {
+          form.dataset.submitting = '';
+          if (button) {
+            button.disabled = false;
+            button.textContent = originalText;
+          }
+        });
+      });
+    }
+  </script>
+  <script src="https://bakhtinaelena.ru/gift/redirect.js" data-registration-gift></script>
+</body>
+</html>

@@ -1,0 +1,1334 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ваня, я тебя ищу — реальная история поиска сына</title>
+  <meta name="description" content="Реальная история Ирины Саншасы, которая нашла своего сына в Китае в пик коронавируса — за два дня до закрытия границ." />
+  <link rel="canonical" href="https://ira-vanya.netlify.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ira-vanya.netlify.app/" />
+  <meta property="og:title" content="Ваня, я тебя ищу" />
+  <meta property="og:description" content="Реальная история матери, которая нашла своего сына в Китае в пик коронавируса — за два дня до закрытия границ." />
+  <meta property="og:image" content="https://ira-vanya.netlify.app/assets/book-cover.jpg" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://ira-vanya.netlify.app/assets/book-cover.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23222522'/%3E%3Cpath d='M18 17c12 0 20 6 28 16-8 10-16 16-28 16' fill='none' stroke='%23e5b4a9' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M18 32h25' stroke='%23f5efe6' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    window.siteConfig = { gaMeasurementId: 'G-KHZ7R5H5HT' };
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    window.loadAnalytics = function() {
+      if (window.analyticsLoaded) return;
+      window.analyticsLoaded = true;
+      gtag('js', new Date());
+      gtag('config', window.siteConfig.gaMeasurementId);
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(window.siteConfig.gaMeasurementId);
+      document.head.appendChild(script);
+    };
+    (function() {
+      try {
+        if (localStorage.getItem('analyticsConsentIraVanya') === 'accepted') {
+          gtag('consent', 'update', {
+            analytics_storage: 'granted',
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied'
+          });
+          window.loadAnalytics();
+        }
+      } catch (error) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --ink: #20231f;
+      --muted: #656a63;
+      --paper: #fbf6ef;
+      --surface: #fffdf9;
+      --linen: #efe4d7;
+      --sage: #647866;
+      --sage-dark: #344a40;
+      --rose: #b35f62;
+      --rose-soft: #f4dfdc;
+      --wine: #842a35;
+      --blue: #294a5f;
+      --gold: #c38b3d;
+      --line: rgba(32, 35, 31, .14);
+      --shadow: 0 26px 70px rgba(45, 38, 30, .14);
+      --max: 1168px;
+      --radius: 8px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      background: var(--paper);
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      line-height: 1.58;
+      background:
+        linear-gradient(90deg, rgba(52, 74, 64, .11) 0 1px, transparent 1px 100%),
+        linear-gradient(180deg, #fffaf3 0%, #f7eee5 42%, #eef2ed 100%);
+      background-size: 88px 88px, auto;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    p,
+    h1,
+    h2,
+    h3 {
+      margin-top: 0;
+    }
+
+    .page {
+      min-height: 100vh;
+      overflow: hidden;
+    }
+
+    .wrap {
+      width: min(100% - 32px, var(--max));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid var(--line);
+      background: rgba(251, 246, 239, .88);
+      backdrop-filter: blur(16px);
+    }
+
+    .topbar__inner {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--wine);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(19px, 2.8vw, 27px);
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .brand::before {
+      content: "";
+      width: 38px;
+      height: 38px;
+      flex: 0 0 auto;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 56% 48%, var(--paper) 0 5px, transparent 6px),
+        linear-gradient(135deg, var(--wine), var(--rose));
+    }
+
+    .topbar__link,
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 0 22px;
+      border: 0;
+      border-radius: var(--radius);
+      background: var(--wine);
+      color: #fffaf3;
+      font-size: 15px;
+      font-weight: 850;
+      line-height: 1.15;
+      text-align: center;
+      font-family: inherit;
+      cursor: pointer;
+      box-shadow: 0 18px 38px rgba(132, 42, 53, .22);
+      transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+    }
+
+    .topbar__link {
+      min-height: 42px;
+      padding-inline: 17px;
+      border: 1px solid rgba(132, 42, 53, .22);
+      background: rgba(255, 253, 249, .74);
+      color: var(--wine);
+      box-shadow: none;
+    }
+
+    .button:hover,
+    .topbar__link:hover {
+      transform: translateY(-1px);
+    }
+
+    .button:hover {
+      background: #6f2330;
+      box-shadow: 0 22px 44px rgba(132, 42, 53, .28);
+    }
+
+    .topbar__link:hover {
+      background: rgba(179, 95, 98, .1);
+    }
+
+    .hero {
+      position: relative;
+      min-height: calc(100vh - 72px);
+      padding: clamp(38px, 6vw, 78px) 0 clamp(44px, 7vw, 92px);
+      display: flex;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      right: max(-140px, -12vw);
+      bottom: 5vw;
+      width: min(42vw, 520px);
+      height: min(42vw, 520px);
+      border: 1px solid rgba(41, 74, 95, .28);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    .hero__grid {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, .96fr) minmax(340px, .72fr);
+      align-items: center;
+      gap: clamp(34px, 6vw, 82px);
+    }
+
+    .eyebrow {
+      margin: 0 0 18px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--blue);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 42px;
+      height: 1px;
+      background: currentColor;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin-bottom: 18px;
+      color: var(--wine);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(54px, 8.6vw, 116px);
+      font-weight: 500;
+      letter-spacing: 0;
+      line-height: .92;
+    }
+
+    .hero__lead {
+      max-width: 720px;
+      margin-bottom: 22px;
+      color: #333a35;
+      font-size: clamp(20px, 2.2vw, 26px);
+      line-height: 1.34;
+    }
+
+    .hero__story {
+      max-width: 720px;
+      margin-bottom: 28px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .under-button {
+      max-width: 650px;
+      margin: 16px 0 0;
+      color: var(--sage-dark);
+      font-size: 15px;
+      font-weight: 750;
+    }
+
+    .visual {
+      position: relative;
+      min-height: 560px;
+    }
+
+    .cover-card,
+    .memory-card,
+    .cover-card,
+    .memory-card {
+      position: absolute;
+      padding: 12px;
+      border: 1px solid rgba(32, 35, 31, .1);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .cover-card {
+      top: 0;
+      right: 6px;
+      width: min(78%, 372px);
+      transform: rotate(2deg);
+    }
+
+    .memory-card {
+      left: 0;
+      bottom: 34px;
+      width: min(66%, 326px);
+      transform: rotate(-3deg);
+    }
+
+    .cover-card img,
+    .memory-card img {
+      width: 100%;
+      border-radius: 4px;
+      object-fit: cover;
+    }
+
+    .cover-card img {
+      aspect-ratio: 1 / 1;
+    }
+
+    .memory-card img {
+      aspect-ratio: 4 / 5;
+    }
+
+    .stamp {
+      position: absolute;
+      right: 8px;
+      bottom: 42px;
+      width: 134px;
+      height: 134px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--sage-dark);
+      color: #fffaf3;
+      box-shadow: 0 14px 34px rgba(63, 80, 71, .25);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 21px;
+      line-height: 1.05;
+      text-align: center;
+      transform: rotate(9deg);
+    }
+
+    .section {
+      padding: clamp(64px, 9vw, 112px) 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section--white {
+      background: rgba(255, 253, 249, .7);
+    }
+
+    .section--sage {
+      color: #fffaf3;
+      background: var(--sage-dark);
+    }
+
+    .section__head {
+      display: grid;
+      grid-template-columns: minmax(0, .86fr) minmax(280px, .5fr);
+      gap: clamp(24px, 5vw, 64px);
+      align-items: end;
+      margin-bottom: 36px;
+    }
+
+    .label {
+      margin-bottom: 12px;
+      color: var(--rose);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+
+    .section--sage .label {
+      color: var(--rose-soft);
+    }
+
+    h2 {
+      margin-bottom: 0;
+      color: var(--sage-dark);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(35px, 5vw, 66px);
+      font-weight: 500;
+      line-height: 1.04;
+      letter-spacing: 0;
+    }
+
+    .section--sage h2 {
+      color: #fffaf3;
+    }
+
+    .section__text {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .section--sage .section__text,
+    .section--sage p {
+      color: rgba(255, 250, 243, .78);
+    }
+
+    .audience-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .audience-item,
+    .inside-card {
+      min-height: 128px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+    }
+
+    .audience-item {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 14px;
+      align-items: start;
+    }
+
+    .audience-item span,
+    .inside-card span {
+      color: var(--rose);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: .08em;
+    }
+
+    .audience-item p,
+    .inside-card p {
+      margin: 0;
+      color: var(--ink);
+      font-size: 17px;
+    }
+
+    .quiet-note {
+      margin: 28px 0 0;
+      padding-left: 20px;
+      border-left: 3px solid var(--rose);
+      color: var(--sage-dark);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(24px, 3vw, 34px);
+      line-height: 1.18;
+    }
+
+    .story {
+      display: grid;
+      grid-template-columns: minmax(300px, .7fr) minmax(0, 1fr);
+      gap: clamp(30px, 6vw, 78px);
+      align-items: center;
+    }
+
+    .story__photo {
+      position: relative;
+    }
+
+    .story__photo img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+
+    .caption {
+      position: absolute;
+      left: 18px;
+      right: 18px;
+      bottom: 18px;
+      padding: 15px;
+      border: 1px solid rgba(255, 255, 255, .5);
+      border-radius: var(--radius);
+      background: rgba(255, 253, 249, .9);
+      color: var(--sage-dark);
+      font-size: 15px;
+      font-weight: 800;
+      backdrop-filter: blur(12px);
+    }
+
+    .prose p {
+      margin-bottom: 18px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .prose .question {
+      color: var(--wine);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(28px, 4vw, 45px);
+      line-height: 1.08;
+    }
+
+    .route {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 24px 0;
+    }
+
+    .route span {
+      padding: 8px 11px;
+      border: 1px solid rgba(132, 42, 53, .2);
+      border-radius: var(--radius);
+      color: var(--wine);
+      background: rgba(255, 253, 249, .75);
+      font-weight: 850;
+      font-size: 13px;
+    }
+
+    .trailer {
+      position: relative;
+      padding: clamp(64px, 9vw, 116px) 0;
+      color: #fffaf3;
+      background:
+        linear-gradient(90deg, rgba(32, 35, 31, .82), rgba(32, 35, 31, .56)),
+        url("assets/mother-baby-bed.jpg") center / cover;
+    }
+
+    .trailer__content {
+      max-width: 850px;
+    }
+
+    .trailer h2 {
+      color: #fffaf3;
+      margin-bottom: 26px;
+    }
+
+    .trailer blockquote {
+      margin: 0 0 24px;
+      padding-left: 20px;
+      border-left: 3px solid var(--rose-soft);
+      color: rgba(255, 250, 243, .9);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(27px, 4vw, 46px);
+      line-height: 1.12;
+    }
+
+    .trailer p {
+      max-width: 650px;
+      color: rgba(255, 250, 243, .82);
+      font-size: 19px;
+    }
+
+    .inside-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .inside-card {
+      min-height: 172px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .author {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, .45fr);
+      gap: clamp(28px, 6vw, 76px);
+      align-items: center;
+    }
+
+    .author__text p {
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .author__photo {
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: var(--shadow);
+    }
+
+    .author__photo img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 4px;
+    }
+
+    .grant-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(320px, .65fr);
+      gap: clamp(38px, 7vw, 90px);
+      align-items: center;
+    }
+
+    .grant-purpose {
+      margin: 28px 0 20px;
+      padding-left: 22px;
+      border-left: 4px solid var(--gold);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(23px, 2.6vw, 34px);
+      line-height: 1.2;
+    }
+
+    .grant-description {
+      max-width: 760px;
+      margin-bottom: 0;
+      font-size: 18px;
+    }
+
+    .grant-description + .grant-description {
+      margin-top: 18px;
+    }
+
+    .grant-action {
+      padding: 28px;
+      border: 1px solid rgba(255, 250, 243, .24);
+      border-radius: var(--radius);
+      background: rgba(255, 250, 243, .08);
+    }
+
+    .grant-action > p {
+      margin: 18px 0 16px;
+      font-size: 17px;
+      font-weight: 750;
+    }
+
+    .grant-action .button {
+      width: 100%;
+      background: var(--gold);
+      color: #1f251f;
+      box-shadow: 0 18px 40px rgba(195, 139, 61, .28);
+    }
+
+    .grant-action .button:hover {
+      background: #dfaa58;
+      box-shadow: 0 22px 46px rgba(195, 139, 61, .34);
+    }
+
+    .grant-contact {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .grant-contact a {
+      min-height: 46px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 12px;
+      border: 1px solid rgba(255, 250, 243, .3);
+      border-radius: 6px;
+      color: #fffaf3;
+      font-size: 14px;
+      font-weight: 800;
+      text-align: center;
+      text-decoration: none;
+      transition: background .2s ease, border-color .2s ease;
+    }
+
+    .grant-contact a:hover {
+      border-color: rgba(255, 250, 243, .58);
+      background: rgba(255, 250, 243, .1);
+    }
+
+
+    .payment-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    body.payment-modal-open { overflow: hidden; }
+    .payment-modal.is-open { display: flex; }
+
+    .payment-modal__backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(32, 35, 31, .64);
+      backdrop-filter: blur(5px);
+    }
+
+    .payment-modal__dialog {
+      position: relative;
+      z-index: 1;
+      width: min(580px, 100%);
+      max-height: calc(100vh - 36px);
+      overflow-y: auto;
+      padding: 28px;
+      border: 1px solid rgba(255, 255, 255, .72);
+      border-radius: var(--radius);
+      background: var(--surface);
+      box-shadow: 0 28px 90px rgba(32, 35, 31, .34);
+    }
+
+    .payment-modal__head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .payment-modal__head h2 {
+      margin: 6px 0 8px;
+      font-size: 38px;
+    }
+
+    .payment-modal__tariff {
+      margin: 0;
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .payment-modal__close {
+      flex: 0 0 44px;
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border: 0;
+      border-radius: 50%;
+      color: var(--ink);
+      background: var(--linen);
+      font: inherit;
+      font-size: 28px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .payment-modal__close:hover { background: var(--rose-soft); }
+    .payment-modal__close:focus-visible,
+    .payment-option:focus-visible {
+      outline: 3px solid rgba(132, 42, 53, .3);
+      outline-offset: 3px;
+    }
+
+    .payment-modal__note {
+      margin: 20px 0 16px;
+      color: var(--muted);
+    }
+
+    .payment-options {
+      display: grid;
+      gap: 10px;
+    }
+
+    .payment-option {
+      display: grid;
+      grid-template-columns: 32px minmax(0, 1fr) 22px;
+      align-items: center;
+      gap: 12px;
+      min-height: 76px;
+      padding: 14px 18px;
+      border: 1px solid rgba(132, 42, 53, .2);
+      border-radius: var(--radius);
+      color: #fffaf3;
+      background: var(--wine);
+      text-decoration: none;
+      box-shadow: 0 14px 34px rgba(132, 42, 53, .2);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .payment-option--paypal {
+      border-color: rgba(0, 74, 133, .28);
+      background: #0070ba;
+      box-shadow: 0 14px 34px rgba(0, 74, 133, .2);
+    }
+
+    .payment-option::before {
+      content: "";
+      width: 24px;
+      height: 16px;
+      border: 2px solid currentColor;
+      border-radius: 3px;
+      box-shadow: inset 0 4px 0 rgba(255, 255, 255, .24);
+    }
+
+    .payment-option::after {
+      content: "→";
+      font-size: 22px;
+      font-weight: 900;
+    }
+
+    .payment-option:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 40px rgba(32, 35, 31, .24);
+    }
+
+    .payment-option strong { display: block; font-size: 17px; }
+    .payment-option span span {
+      display: block;
+      margin-top: 3px;
+      color: rgba(255, 255, 255, .84);
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    @media (max-width: 640px) {
+      .payment-modal { padding: 10px; }
+      .payment-modal__dialog {
+        max-height: calc(100vh - 20px);
+        padding: 20px;
+      }
+      .payment-modal__head { gap: 10px; }
+      .payment-modal__head h2 { font-size: 29px; }
+      .payment-modal__close {
+        flex-basis: 40px;
+        width: 40px;
+        height: 40px;
+        font-size: 25px;
+      }
+    }
+
+    .cookie-consent {
+      position: fixed;
+      left: 18px;
+      right: 18px;
+      bottom: 18px;
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 16px;
+      border: 1px solid rgba(32, 35, 31, .14);
+      border-radius: var(--radius);
+      color: var(--ink);
+      background: rgba(255, 253, 249, .95);
+      box-shadow: 0 18px 52px rgba(45, 38, 30, .18);
+      backdrop-filter: blur(14px);
+    }
+
+    .cookie-consent.is-visible {
+      display: flex;
+    }
+
+    .cookie-consent p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.42;
+    }
+
+    .cookie-consent strong {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--ink);
+    }
+
+    .cookie-actions {
+      display: flex;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .cookie-button {
+      min-height: 42px;
+      padding: 10px 15px;
+      border: 0;
+      border-radius: var(--radius);
+      color: #fffaf3;
+      background: var(--wine);
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform .2s ease, background .2s ease;
+    }
+
+    .cookie-button:hover {
+      transform: translateY(-1px);
+      background: #681f28;
+    }
+
+    .cookie-button--muted {
+      color: var(--sage-dark);
+      background: rgba(63, 80, 71, .1);
+    }
+
+    .cookie-button--muted:hover {
+      background: rgba(63, 80, 71, .16);
+    }
+
+    @media (max-width: 980px) {
+      .hero__grid,
+      .section__head,
+      .story,
+      .author,
+      .grant-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .visual {
+        width: min(100%, 560px);
+        min-height: 520px;
+        margin: 0 auto;
+      }
+
+      .inside-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 640px) {
+      .wrap {
+        width: min(100% - 24px, var(--max));
+      }
+
+      .topbar__inner {
+        min-height: 64px;
+      }
+
+      .brand {
+        font-size: 19px;
+      }
+
+      .brand::before {
+        width: 32px;
+        height: 32px;
+      }
+
+      .topbar__link {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 30px;
+      }
+
+      h1 {
+        font-size: clamp(48px, 16vw, 74px);
+      }
+
+      .hero__lead {
+        font-size: 19px;
+      }
+
+      .button {
+        width: 100%;
+        min-height: 58px;
+        padding-inline: 16px;
+      }
+
+      .visual {
+        min-height: 432px;
+      }
+
+      .cover-card {
+        width: 72%;
+        padding: 10px;
+      }
+
+      .memory-card {
+        width: 58%;
+        padding: 8px;
+        bottom: 20px;
+      }
+
+      .stamp {
+        width: 96px;
+        height: 96px;
+        right: 6px;
+        bottom: 28px;
+        font-size: 18px;
+      }
+
+      .audience-list,
+      .inside-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .audience-item,
+      .inside-card {
+        min-height: auto;
+      }
+
+      .caption {
+        position: static;
+        margin-top: 12px;
+      }
+
+      .grant-action {
+        padding: 22px 18px;
+      }
+
+      .grant-contact {
+        grid-template-columns: 1fr;
+      }
+
+      .cookie-consent {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .cookie-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="topbar" aria-label="Верхняя панель">
+      <div class="topbar__inner wrap">
+        <a class="brand" href="#top" aria-label="Ваня, я тебя ищу">Ваня, я тебя ищу</a>
+        <button class="topbar__link" type="button" data-payment-open data-content="nav_cta" aria-haspopup="dialog">Оплатить — 9 €</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__grid wrap">
+          <div>
+            <p class="eyebrow">Реальная история</p>
+            <h1 id="hero-title">Ваня, я тебя ищу</h1>
+            <p class="hero__lead">Реальная история матери, которая нашла своего сына в Китае в пик коронавируса — за два дня до закрытия границ.</p>
+            <p class="hero__story">В 2019 году бывший муж увёз моего сына из Грузии. След вёл через Турцию, Таиланд, Гонконг и Китай. Детективы, хакеры и посредники просили тысячи и миллионы. Посол сказал: «Если у вас есть хотя бы 1% шанса найти сына… большинство людей бы сдались». Но я не сдалась.</p>
+            <div class="actions">
+              <button class="button" type="button" data-payment-open data-content="hero_cta" aria-haspopup="dialog">Оплатить книгу — 9 €</button>
+            </div>
+            <p class="under-button">В стоимость входит книга и доступ в клуб читательниц, где мы говорим о силе, опоре, деньгах и выходе из уязвимости.</p>
+          </div>
+
+          <div class="visual" aria-label="Обложка книги и фотографии Ирины с ребенком">
+            <div class="cover-card">
+              <img src="assets/book-cover.jpg" alt="Обложка книги Ваня, я тебя ищу" />
+            </div>
+            <div class="memory-card">
+              <img src="assets/mother-baby-bed.jpg" alt="Ирина с маленьким сыном" />
+            </div>
+            <div class="stamp">1%<br />шанса</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--white" aria-labelledby="audience-title">
+        <div class="wrap">
+          <div class="section__head">
+            <div>
+              <p class="label">Для кого</p>
+              <h2 id="audience-title">Для женщин, у которых опускаются руки.</h2>
+            </div>
+            <p class="section__text">Эта книга для вас, если сейчас внутри больше страха, чем сил, но где-то остается тихое: «Я должна найти следующий шаг».</p>
+          </div>
+
+          <div class="audience-list">
+            <article class="audience-item"><span>01</span><p>Вы проходите через развод, конфликт, потерю опоры или предательство.</p></article>
+            <article class="audience-item"><span>02</span><p>Вы чувствуете, что остались один на один с проблемой.</p></article>
+            <article class="audience-item"><span>03</span><p>Вы устали быть «сильной», но всё равно каждое утро ищете, что ещё можно сделать.</p></article>
+            <article class="audience-item"><span>04</span><p>Вы мама — и знаете, что материнская любовь иногда становится единственной силой, которая держит на ногах.</p></article>
+            <article class="audience-item"><span>05</span><p>Вы хотите выйти из состояния уязвимости и снова почувствовать: «Я могу».</p></article>
+          </div>
+
+          <p class="quiet-note">Вы не обязаны быть героиней каждый день. Но иногда одна чужая история помогает вспомнить свою силу.</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="book-title">
+        <div class="story wrap">
+          <div class="story__photo">
+            <img src="assets/mother-baby-cafe.jpg" alt="Ирина держит сына на руках" />
+            <div class="caption">Это не выдуманный роман. Это моя реальная история.</div>
+          </div>
+
+          <div class="prose">
+            <p class="label">О книге</p>
+            <h2 id="book-title">О чём «Ваня, я тебя ищу».</h2>
+            <p>В 2019 году мой бывший муж вывез нашего пятимесячного сына из Грузии. Сначала — Турция. Потом — Таиланд. Затем — Гонконг. И наконец — Китай.</p>
+            <div class="route" aria-label="Маршрут поиска">
+              <span>Грузия</span>
+              <span>Турция</span>
+              <span>Таиланд</span>
+              <span>Гонконг</span>
+              <span>Китай</span>
+            </div>
+            <p>Я искала ребёнка, когда мир уже начинал закрываться из-за коронавируса. Мне предлагали помощь за огромные суммы: 5 миллионов, 40 000 долларов, 5 000 долларов. Кто-то обещал невозможное. Кто-то просто пользовался моим отчаянием.</p>
+            <p class="question">«Какая следующая попытка?»</p>
+            <p>Эта книга — о страхе, любви, действиях, отчаянии, надежде и женщине, которая отказалась сдаться, когда почти все обстоятельства были против неё.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="trailer" aria-labelledby="trailer-title">
+        <div class="trailer__content wrap">
+          <p class="label">Как трейлер фильма</p>
+          <h2 id="trailer-title">1% шанса. Пять стран. Один ребёнок. И мать, которая не остановилась.</h2>
+          <blockquote>«Если у вас есть 1% шанса найти сына, большинство людей бы сдались».</blockquote>
+          <p>Но я не могла сдаться. Потому что где-то в Китае был мой пятимесячный сын. Я нашла его в пик коронавируса. И увезла домой за два дня до закрытия всех границ.</p>
+          <button class="button" type="button" data-payment-open data-content="trailer_cta" aria-haspopup="dialog">Оплатить книгу</button>
+        </div>
+      </section>
+
+      <section class="section section--white" aria-labelledby="why-title">
+        <div class="wrap">
+          <div class="section__head">
+            <div>
+              <p class="label">Больше, чем книга</p>
+              <h2 id="why-title">Почему эта книга может стать для вас больше, чем книгой.</h2>
+            </div>
+            <p class="section__text">Потому что это история не только о поиске ребёнка. Это история о том, как женщина собирает себя по частям, когда мир рушится.</p>
+          </div>
+
+          <div class="inside-grid">
+            <article class="inside-card"><span>01</span><p>Реальная история международного поиска ребёнка.</p></article>
+            <article class="inside-card"><span>02</span><p>Путь женщины, которая столкнулась с бессилием, страхом и давлением.</p></article>
+            <article class="inside-card"><span>03</span><p>Моменты, где кажется, что выхода нет — и всё равно находится следующий шаг.</p></article>
+            <article class="inside-card"><span>04</span><p>Честный рассказ о материнской любви без красивых декораций.</p></article>
+            <article class="inside-card"><span>05</span><p>Внутренняя формула: не «как победить всех», а «как не сдаться и продолжать действовать».</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="author-title">
+        <div class="author wrap">
+          <div class="author__text">
+            <p class="label">Автор</p>
+            <h2 id="author-title">Кто автор.</h2>
+            <p><strong>Меня зовут Ирина Саншаса. Мне 32 года.</strong></p>
+            <p>Я мама. Женщина, которая прошла через ситуацию, где было страшно, дорого, непонятно и почти невозможно — и всё равно нашла своего сына.</p>
+            <p>Я обладательница премии «принцессы Дианы за вклад в мир». Сейчас у меня есть проект с врачом-генетиком и гинекологом, суммарно около 1 миллиона подписчиков.</p>
+            <p>Я инвестирую в квартиры для себя, потому что больше не хочу быть женщиной, у которой нет опоры.</p>
+            <p>И именно поэтому для меня эта книга — не только про прошлое. Она про будущее, где женщина перестаёт жить в уязвимости и начинает крепко стоять на ногах.</p>
+          </div>
+
+          <div class="author__photo">
+            <img src="assets/author-red-dress.jpg" alt="Ирина Саншаса" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--sage" aria-labelledby="reader-message-title">
+        <div class="wrap grant-layout">
+          <div>
+            <p class="label">Для читательниц</p>
+            <h2 id="reader-message-title">Оставаться собой.</h2>
+            <p class="grant-description">Я написала эту книгу для каждой женщины, которая строит отношения, собирается замуж или уже живёт семейной жизнью.</p>
+            <p class="grant-description">В её историях — женский опыт, в котором можно узнать себя, свои надежды, сомнения и выборы. Мы не можем предугадать всё: даже самые искренние чувства не защищают от неожиданных поворотов судьбы.</p>
+            <p class="grant-description">Но мы можем учиться слышать себя и помнить, как важно, любя другого человека, не терять собственные мечты, дело и опору внутри себя.</p>
+            <p class="grant-description">Эта книга — не о страхе перед отношениями, а о том, как важно оставаться собой и создавать жизнь, в которой есть место не только любви, но и собственной реализации.</p>
+          </div>
+
+          <div class="grant-action">
+            <button class="button" type="button" data-payment-open data-content="final_cta" aria-haspopup="dialog">Оплатить книгу — 9 €</button>
+            <p>Связаться с автором</p>
+            <div class="grant-contact" aria-label="Связаться с Ириной">
+              <a href="https://instagram.com/sanshasa" target="_blank" rel="noopener noreferrer">Instagram @sanshasa</a>
+              <a href="https://t.me/sanshasa" target="_blank" rel="noopener noreferrer">Telegram @sanshasa</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+
+    <div class="payment-modal" data-payment-modal aria-hidden="true">
+      <div class="payment-modal__backdrop" data-payment-close></div>
+      <section class="payment-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="payment-modal-title" aria-describedby="payment-modal-note" tabindex="-1">
+        <div class="payment-modal__head">
+          <div>
+            <p class="label">Оплата книги</p>
+            <h2 id="payment-modal-title">Выберите способ оплаты</h2>
+            <p class="payment-modal__tariff">Книга «Ваня, я тебя ищу» · 9 €</p>
+          </div>
+          <button class="payment-modal__close" type="button" data-payment-close aria-label="Закрыть окно оплаты">×</button>
+        </div>
+        <p class="payment-modal__note" id="payment-modal-note">Выберите удобный сервис и перейдите к безопасной оплате.</p>
+        <div class="payment-options" aria-label="Способы оплаты">
+          <a class="payment-option js-buy" href="https://monecle.com/buy/99342" target="_blank" rel="noopener noreferrer" data-content="payment_monecle">
+            <span><strong>Оплатить через Monecle</strong><span>Книга и доступ в клуб · 9 €</span></span>
+          </a>
+          <a class="payment-option payment-option--paypal js-buy" href="https://www.paypal.com/ncp/payment/TYATQMVDSMGSA" target="_blank" rel="noopener noreferrer" data-content="payment_paypal">
+            <span><strong>Оплатить через PayPal</strong><span>Книга и доступ в клуб · 9 €</span></span>
+          </a>
+        </div>
+      </section>
+    </div>
+
+    <div class="cookie-consent" data-cookie-consent role="dialog" aria-live="polite" aria-label="Согласие на аналитику">
+      <p><strong>Можно использовать аналитику?</strong> Мы собираем обезличенную статистику просмотров и кликов, чтобы понимать, какие блоки сайта работают лучше.</p>
+      <div class="cookie-actions">
+        <button class="cookie-button cookie-button--muted" type="button" data-cookie-decline>Не сейчас</button>
+        <button class="cookie-button" type="button" data-cookie-accept>Принять</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var buyLinks = document.querySelectorAll('.js-buy');
+      var allowedParams = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var current = new URLSearchParams(window.location.search);
+
+      buyLinks.forEach(function (link) {
+        try {
+          var url = new URL(link.href);
+          var defaults = {
+            utm_source: 'landing',
+            utm_medium: 'site',
+            utm_campaign: 'vanya_ya_tebya_ishu',
+            utm_content: link.getAttribute('data-content') || 'buy_button'
+          };
+
+          allowedParams.forEach(function (param) {
+            var value = current.get(param) || defaults[param];
+            if (value && !url.searchParams.has(param)) {
+              url.searchParams.set(param, value);
+            }
+          });
+          link.href = url.toString();
+        } catch (error) {}
+      });
+
+
+      (function () {
+        var paymentModal = document.querySelector('[data-payment-modal]');
+        var paymentDialog = paymentModal && paymentModal.querySelector('[role="dialog"]');
+        var paymentOpeners = document.querySelectorAll('[data-payment-open]');
+        var paymentClosers = document.querySelectorAll('[data-payment-close]');
+        var lastPaymentTrigger = null;
+
+        function openPaymentModal(event) {
+          if (!paymentModal) return;
+          lastPaymentTrigger = event.currentTarget;
+          paymentModal.classList.add('is-open');
+          paymentModal.setAttribute('aria-hidden', 'false');
+          document.body.classList.add('payment-modal-open');
+          if (paymentDialog) paymentDialog.focus();
+          if (typeof window.gtag === 'function') {
+            window.gtag('event', 'open_payment_dialog', {
+              event_category: 'purchase_click',
+              event_label: lastPaymentTrigger.getAttribute('data-content') || 'buy_button'
+            });
+          }
+        }
+
+        function closePaymentModal() {
+          if (!paymentModal) return;
+          paymentModal.classList.remove('is-open');
+          paymentModal.setAttribute('aria-hidden', 'true');
+          document.body.classList.remove('payment-modal-open');
+          if (lastPaymentTrigger) lastPaymentTrigger.focus();
+        }
+
+        paymentOpeners.forEach(function (button) {
+          button.addEventListener('click', openPaymentModal);
+        });
+        paymentClosers.forEach(function (button) {
+          button.addEventListener('click', closePaymentModal);
+        });
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape' && paymentModal && paymentModal.classList.contains('is-open')) {
+            closePaymentModal();
+          }
+        });
+      })();
+
+      var consentBanner = document.querySelector('[data-cookie-consent]');
+      var acceptConsent = document.querySelector('[data-cookie-accept]');
+      var declineConsent = document.querySelector('[data-cookie-decline]');
+      var consentKey = 'analyticsConsentIraVanya';
+
+      function setConsentBannerVisible(visible) {
+        if (!consentBanner) return;
+        consentBanner.classList.toggle('is-visible', visible);
+      }
+
+      function storeConsent(value) {
+        try { localStorage.setItem(consentKey, value); }
+        catch (error) {}
+      }
+
+      try {
+        setConsentBannerVisible(!localStorage.getItem(consentKey));
+      } catch (error) {
+        setConsentBannerVisible(true);
+      }
+
+      if (acceptConsent) {
+        acceptConsent.addEventListener('click', function () {
+          storeConsent('accepted');
+          if (typeof window.gtag === 'function') {
+            window.gtag('consent', 'update', {
+              analytics_storage: 'granted',
+              ad_storage: 'denied',
+              ad_user_data: 'denied',
+              ad_personalization: 'denied'
+            });
+          }
+          if (window.loadAnalytics) window.loadAnalytics();
+          setConsentBannerVisible(false);
+        });
+      }
+
+      if (declineConsent) {
+        declineConsent.addEventListener('click', function () {
+          storeConsent('declined');
+          if (typeof window.gtag === 'function') {
+            window.gtag('consent', 'update', {
+              analytics_storage: 'denied',
+              ad_storage: 'denied',
+              ad_user_data: 'denied',
+              ad_personalization: 'denied'
+            });
+          }
+          setConsentBannerVisible(false);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1006 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Подберите продукты Tiens с сопровождением</title>
+  <meta name="description" content="Простая регистрация для доступа к продуктам Tiens, ценам и персональному сопровождению по выбору." />
+  <link rel="canonical" href="https://tiens-products-support.netlify.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://tiens-products-support.netlify.app/" />
+  <meta property="og:title" content="Подберите продукты Tiens с сопровождением" />
+  <meta property="og:description" content="Получите доступ к списку продуктов Tiens и дальнейшим рекомендациям от Боженковой Эвиты Владимировны." />
+  <meta property="og:image" content="https://tiens-products-support.netlify.app/assets/evita-bozhenkova-with-tiens-product.jpg" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://tiens-products-support.netlify.app/assets/evita-bozhenkova-with-tiens-product.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231b1a1d'/%3E%3Cpath d='M18 39c10 5 21 4 28-5M24 25c5-4 12-4 17 0' fill='none' stroke='%23caa45d' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@25.12.5/build/css/intlTelInput.css" />
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+    window.siteConfig = { gaMeasurementId: 'G-59X472CE6W' };
+    window.loadAnalytics = function() {
+      var id = window.siteConfig.gaMeasurementId;
+      if (!id || document.querySelector('script[src*="googletagmanager.com/gtag/js"]')) return;
+      gtag('consent', 'update', { analytics_storage: 'granted' });
+      gtag('js', new Date());
+      gtag('config', 'G-59X472CE6W');
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+      document.head.appendChild(script);
+    };
+    try {
+      if (localStorage.getItem('analyticsConsentTiensProductsSupport') === 'accepted') {
+        window.loadAnalytics();
+      }
+    } catch (error) {}
+  </script>
+  <style>
+    :root {
+      --ink: #171413;
+      --muted: #6b625b;
+      --graphite: #1b1a1d;
+      --graphite-2: #2b292d;
+      --gold: #caa45d;
+      --sage: #74836b;
+      --wine: #8b5551;
+      --paper: #f6f0e7;
+      --surface: #ffffff;
+      --line: #ddd0bf;
+      --shadow: 0 24px 70px rgba(23, 20, 19, .16);
+      --radius: 8px;
+      --max: 1160px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, #f8f2e9 0%, #eee4d7 45%, #f6f0e7 100%);
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image: repeating-linear-gradient(115deg, rgba(23, 20, 19, .035) 0 1px, transparent 1px 18px);
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,.65), transparent 68%);
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    .page { position: relative; min-height: 100vh; }
+    .container { width: min(var(--max), calc(100% - 36px)); margin: 0 auto; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(16px);
+      background: rgba(246, 240, 231, .88);
+      border-bottom: 1px solid rgba(221, 208, 191, .82);
+    }
+    .nav {
+      min-height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      font-weight: 900;
+      letter-spacing: 0;
+    }
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      background: var(--graphite);
+      box-shadow: 0 13px 34px rgba(23, 20, 19, .18);
+      font-size: 13px;
+    }
+    .nav-links { display: flex; align-items: center; gap: 22px; color: var(--muted); font-weight: 700; font-size: 14px; }
+    .nav-links a { text-decoration: none; white-space: nowrap; }
+    .nav-links a:hover { color: var(--wine); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 15px 23px;
+      border: 0;
+      border-radius: 8px;
+      background: var(--graphite);
+      color: #fff8ec;
+      text-decoration: none;
+      font-weight: 900;
+      line-height: 1.1;
+      box-shadow: 0 18px 42px rgba(23, 20, 19, .18);
+      cursor: pointer;
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 24px 58px rgba(23, 20, 19, .25); }
+    .btn.secondary { color: var(--graphite); background: rgba(255,255,255,.72); border: 1px solid var(--line); box-shadow: none; }
+    .btn.warm { background: linear-gradient(135deg, #d6b36e, #9a5d58); box-shadow: 0 18px 42px rgba(154, 93, 88, .22); }
+    .btn:disabled { opacity: .68; cursor: wait; transform: none; }
+
+    section { padding: 92px 0; }
+    .hero {
+      padding: 62px 0 84px;
+      color: #fff8ec;
+      background:
+        linear-gradient(90deg, rgba(27,26,29,.94), rgba(27,26,29,.88)),
+        linear-gradient(135deg, #252327, #171413);
+      border-bottom: 1px solid rgba(202, 164, 93, .35);
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, .98fr) minmax(360px, .72fr);
+      gap: 72px;
+      align-items: center;
+    }
+    .eyebrow, .kicker {
+      margin: 0 0 14px;
+      color: var(--wine);
+      font-size: 12px;
+      font-weight: 950;
+      letter-spacing: .13em;
+      text-transform: uppercase;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      margin-bottom: 22px;
+      max-width: 780px;
+      font-size: clamp(42px, 6.8vw, 76px);
+      line-height: .96;
+      letter-spacing: 0;
+    }
+    h1 span {
+      display: block;
+      margin-top: .08em;
+      color: var(--gold);
+      font-size: .86em;
+      line-height: 1.02;
+    }
+    h2 {
+      margin-bottom: 18px;
+      font-size: clamp(30px, 4vw, 48px);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+    h3 { margin-bottom: 10px; font-size: 23px; line-height: 1.18; }
+    .subtitle, .lead {
+      color: var(--muted);
+      font-size: 19px;
+      line-height: 1.7;
+    }
+    .hero .subtitle, .hero .fine { color: rgba(255, 248, 236, .74); }
+    .hero .eyebrow { color: var(--gold); }
+    .hero .btn.secondary { color: #fff8ec; background: transparent; border-color: rgba(255, 248, 236, .32); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; align-items: center; }
+    .fine { color: var(--muted); font-size: 14px; line-height: 1.55; }
+
+    .portrait {
+      position: relative;
+      border-radius: 8px;
+      overflow: hidden;
+      min-height: 560px;
+      box-shadow: var(--shadow);
+      background: #211d1b;
+      outline: 1px solid rgba(202, 164, 93, .36);
+      outline-offset: 12px;
+    }
+    .portrait img { width: 100%; height: 100%; min-height: 560px; object-fit: cover; }
+    .portrait-note {
+      position: absolute;
+      left: 18px;
+      right: 18px;
+      bottom: 18px;
+      padding: 18px;
+      border-radius: 8px;
+      background: rgba(27, 26, 29, .82);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(202, 164, 93, .26);
+    }
+    .portrait-note strong { display: block; margin-bottom: 5px; font-size: 18px; }
+    .portrait-note span { color: rgba(255, 248, 236, .72); line-height: 1.45; }
+
+    .band { background: rgba(255, 255, 255, .42); border-block: 1px solid rgba(221, 208, 191, .88); }
+    .two-col {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+      gap: 48px;
+      align-items: start;
+    }
+    .panel, form, .success {
+      padding: 30px;
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, .76);
+      border: 1px solid var(--line);
+      box-shadow: 0 16px 54px rgba(23, 20, 19, .07);
+    }
+    .text-list {
+      display: grid;
+      gap: 14px;
+      margin: 26px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .text-list li {
+      position: relative;
+      padding-left: 30px;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.55;
+    }
+    .text-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .55em;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 0 6px rgba(202, 164, 93, .13);
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 30px;
+    }
+    .feature {
+      min-height: 150px;
+      padding: 22px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, .68);
+    }
+    .feature span {
+      display: inline-grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      margin-bottom: 15px;
+      border-radius: 6px;
+      background: rgba(202, 164, 93, .16);
+      color: var(--wine);
+      font-weight: 950;
+    }
+    .feature p { margin: 0; color: var(--muted); line-height: 1.55; }
+
+    .image-text {
+      display: grid;
+      grid-template-columns: minmax(290px, .72fr) minmax(0, 1fr);
+      gap: 42px;
+      align-items: center;
+    }
+    .soft-photo {
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      background: #231f1d;
+      outline: 1px solid rgba(23, 20, 19, .16);
+      outline-offset: 10px;
+    }
+    .soft-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+    .steps {
+      counter-reset: step;
+      display: grid;
+      gap: 12px;
+      margin: 28px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .steps li {
+      counter-increment: step;
+      display: grid;
+      grid-template-columns: 44px 1fr;
+      gap: 14px;
+      align-items: center;
+      padding: 16px;
+      border-radius: 8px;
+      background: rgba(255,255,255,.72);
+      border: 1px solid var(--line);
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .steps li::before {
+      content: counter(step);
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 6px;
+      color: #fff;
+      background: var(--graphite);
+      font-weight: 950;
+    }
+
+    .form-shell {
+      display: grid;
+      grid-template-columns: minmax(0, .88fr) minmax(360px, 1fr);
+      gap: 34px;
+      align-items: start;
+    }
+    form { display: grid; gap: 16px; }
+    label { display: grid; gap: 8px; color: var(--ink); font-weight: 850; }
+    input, select {
+      width: 100%;
+      min-height: 54px;
+      padding: 14px 16px;
+      border: 1px solid #d9cdbd;
+      border-radius: 8px;
+      background: #fff;
+      color: var(--ink);
+      font: inherit;
+      font-weight: 650;
+      outline: none;
+      transition: border .2s ease, box-shadow .2s ease;
+    }
+    select { appearance: auto; cursor: pointer; }
+    input:focus, select:focus { border-color: var(--gold); box-shadow: 0 0 0 4px rgba(202, 164, 93, .16); }
+    .iti { width: 100%; }
+    .iti__selected-country { border-radius: 8px 0 0 8px; }
+    .field-hint, .field-error {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.45;
+    }
+    .field-error, .submit-error { display: none; color: #a7443f; }
+    .field-error.is-visible, .submit-error.is-visible { display: block; }
+    .submit-error {
+      margin: 0;
+      padding: 13px 15px;
+      border-radius: 8px;
+      background: rgba(167, 68, 63, .09);
+      border: 1px solid rgba(167, 68, 63, .2);
+      font-weight: 750;
+      line-height: 1.45;
+    }
+    .form-note {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.5;
+    }
+    .success { display: none; }
+    .success.is-visible { display: block; }
+    form.is-hidden { display: none; }
+    .disclaimer {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    footer {
+      padding: 34px 0 98px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.55;
+      border-top: 1px solid var(--line);
+      background: rgba(27, 26, 29, .96);
+      color: rgba(255, 248, 236, .72);
+    }
+    .mobile-cta {
+      position: fixed;
+      z-index: 30;
+      left: 12px;
+      right: 12px;
+      bottom: 12px;
+      display: none;
+      grid-template-columns: 1fr;
+    }
+    .cookie-consent {
+      position: fixed;
+      z-index: 40;
+      left: 18px;
+      bottom: 18px;
+      width: min(430px, calc(100vw - 36px));
+      display: none;
+      gap: 14px;
+      padding: 16px;
+      border: 1px solid rgba(221, 208, 191, .9);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .96);
+      box-shadow: 0 20px 54px rgba(23, 20, 19, .18);
+    }
+    .cookie-consent.is-visible { display: grid; }
+    .cookie-consent p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
+    .cookie-consent strong { color: var(--ink); }
+    .cookie-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .cookie-button {
+      min-height: 42px;
+      border: 0;
+      border-radius: 8px;
+      background: var(--graphite);
+      color: #fff8ec;
+      font: inherit;
+      font-weight: 850;
+      cursor: pointer;
+    }
+    .cookie-button.secondary {
+      background: #f2e8dc;
+      color: var(--ink);
+    }
+
+    @media (max-width: 920px) {
+      .nav-links { display: none; }
+      .hero-grid, .two-col, .image-text, .form-shell { grid-template-columns: 1fr; }
+      .portrait, .portrait img { min-height: 470px; }
+      .feature-grid { grid-template-columns: 1fr; }
+      section { padding: 68px 0; }
+    }
+
+    @media (max-width: 620px) {
+      .container { width: min(100% - 28px, var(--max)); }
+      .hero { padding-top: 34px; }
+      .nav > .btn { display: none; }
+      h1 { font-size: clamp(34px, 10vw, 43px); line-height: 1.02; }
+      .subtitle, .lead { font-size: 17px; }
+      .hero-actions .btn, form .btn { width: 100%; white-space: normal; text-align: center; }
+      .portrait, .portrait img { min-height: 430px; }
+      .panel, form, .success { padding: 22px; border-radius: 8px; }
+      .feature { min-height: auto; }
+      .mobile-cta { display: grid; }
+      .cookie-consent { bottom: 76px; }
+      footer { padding-bottom: 92px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page" id="top">
+    <header>
+      <div class="container nav">
+        <a class="brand" href="#top" aria-label="Tiens с сопровождением"><span class="brand-mark">Tiens</span><span>С сопровождением</span></a>
+        <nav class="nav-links" aria-label="Навигация">
+          <a href="#after">Что получите</a>
+          <a href="#why">О Tiens</a>
+          <a href="#steps">Как начать</a>
+          <a href="#form">Регистрация</a>
+        </nav>
+        <a class="btn secondary" href="#form">Зарегистрироваться</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="eyebrow">Продукты Tiens + личная помощь</p>
+            <h1>Подберите продукты Tiens <span>с&nbsp;сопровождением</span></h1>
+            <p class="subtitle">Если вы попали на эту страницу, значит мы уже обсудили вашу ситуацию, цель или запрос по самочувствию. Здесь можно пройти простую регистрацию, чтобы получить доступ к списку продуктов, ценам и дальнейшим рекомендациям.</p>
+            <div class="hero-actions">
+              <a class="btn warm" href="#form">Зарегистрироваться и посмотреть продукты</a>
+              <a class="btn secondary" href="#after">Что будет после регистрации</a>
+            </div>
+            <p class="fine">Регистрация ни к чему не обязывает. Она нужна, чтобы вы могли посмотреть продукцию, сохранить доступ и при необходимости оформить заказ с моей помощью.</p>
+          </div>
+          <div class="portrait">
+            <img src="assets/evita-bozhenkova-with-tiens-product.jpg" width="618" height="928" alt="Боженкова Эвита Владимировна с продуктом Tiens" />
+            <div class="portrait-note">
+              <strong>Боженкова Эвита Владимировна</strong>
+              <span>Помогаю спокойно разобраться в продуктах Tiens и выбрать первый шаг под ваш запрос.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="after">
+        <div class="container two-col">
+          <div>
+            <p class="kicker">Что вы получите</p>
+            <h2>После регистрации будет доступен список продуктов Tiens</h2>
+            <p class="lead">Кальций, хитозан, спирулина, капсулы с мицелием кордицепса и другие продукты для поддержки здорового образа жизни. В ассортименте Tiens есть не только БАДы, но и косметика, средства личной гигиены, уход за домом и приборы.</p>
+          </div>
+          <div class="panel">
+            <ul class="text-list">
+              <li>Посмотреть актуальный ассортимент.</li>
+              <li>Увидеть цены и варианты продуктов.</li>
+              <li>Выбрать нужные позиции без спешки.</li>
+              <li>Получить подсказку, что подходит именно под ваш запрос.</li>
+              <li>Оформить заказ не вслепую, а с сопровождением.</li>
+            </ul>
+            <p class="fine">Если вы не знаете, с чего начать - это нормально. Напишите мне после регистрации, и я помогу сориентироваться.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="why">
+        <div class="container image-text">
+          <div class="soft-photo">
+            <img src="assets/evita-bozhenkova-consultation-office.jpg" width="618" height="928" alt="Боженкова Эвита Владимировна на консультации" />
+          </div>
+          <div>
+            <p class="kicker">О компании Tiens</p>
+            <h2>Международная компания с продуктами для ежедневного ухода за организмом</h2>
+            <p class="lead">Tiens - международная компания, основанная в 1995 году предпринимателем Ли Цзиньюанем. Более 30 лет она работает на международном рынке, а ее девиз - "Весь мир - одна семья".</p>
+            <p class="lead">В продуктах Tiens сочетаются восточная культура поддержания здоровья, современные биотехнологии и научные разработки. Компания уделяет внимание составам, ингредиентам и качеству продукции, а позиции для российского рынка проходят необходимую регистрацию и сертификацию.</p>
+            <p class="lead">У компании есть клиенты и партнеры в разных странах мира, а моя задача - помочь вам понять, какие продукты могут быть уместны именно для вашего запроса.</p>
+            <p class="disclaimer">На странице вы увидите продукты, которые относятся к категории БАД к пище и могут использоваться как часть здорового образа жизни. Информация на сайте не является медицинской консультацией.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="band">
+        <div class="container">
+          <p class="kicker">Важно</p>
+          <h2>Моя задача - помочь вам спокойно разобраться</h2>
+          <div class="feature-grid">
+            <article class="feature"><span>1</span><p>Что есть в каталоге и для чего обычно выбирают эти продукты.</p></article>
+            <article class="feature"><span>2</span><p>Что может быть актуально именно для вашей ситуации.</p></article>
+            <article class="feature"><span>3</span><p>С чего лучше начать и как не ошибиться при оформлении заказа.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="steps">
+        <div class="container two-col">
+          <div>
+            <p class="kicker">Как проходит регистрация</p>
+            <h2>Начните с простого шага</h2>
+            <p class="lead">Зарегистрируйтесь, чтобы открыть список продуктов Tiens и получить персональное сопровождение по выбору.</p>
+            <a class="btn warm" href="#form">Зарегистрироваться и посмотреть продукты</a>
+          </div>
+          <ol class="steps">
+            <li>Нажмите кнопку регистрации.</li>
+            <li>Заполните простые данные: имя, телефон и почту.</li>
+            <li>Получите доступ к списку продуктов.</li>
+            <li>После этого напишите мне: "Я зарегистрировалась" или "Я зарегистрировался".</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="band" id="form">
+        <div class="container form-shell">
+          <div class="panel">
+            <p class="kicker">Регистрация</p>
+            <h2>Откройте список продуктов Tiens</h2>
+            <p class="lead">Оставьте контакты, чтобы получить доступ и продолжить подбор с сопровождением.</p>
+            <ul class="text-list">
+              <li>Я помогу найти нужный продукт.</li>
+              <li>Помогу посмотреть цену и разобраться с оформлением.</li>
+              <li>Подскажу, какой вариант лучше выбрать первым.</li>
+            </ul>
+          </div>
+
+          <div>
+            <form name="tiens-products-support" method="POST" data-google-script-url="https://script.google.com/macros/s/AKfycbzUWXU99PBsEU0xqcYwoypyrIFYu1qpJyASdE3c6XKQLbYcG0XtIvFqH2psrNtSQ_Q5WA/exec" id="registrationForm" novalidate>
+              <input id="pageUrl" name="page_url" type="hidden" />
+              <input id="userAgent" name="user_agent" type="hidden" />
+
+              <label for="name">Имя Фамилия
+                <input id="name" name="name" autocomplete="name" placeholder="Например: Анна Иванова" required />
+              </label>
+
+              <label for="phone">Телефон
+                <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="phoneHint phoneError" required />
+                <input id="phoneFull" name="phone_full" type="hidden" />
+                <input id="phoneCountry" name="phone_country" type="hidden" />
+                <span class="field-hint" id="phoneHint">Код телефона можно выбрать через флаг страны.</span>
+                <span class="field-error" id="phoneError">Проверьте номер телефона: выберите страну и введите номер полностью.</span>
+              </label>
+
+              <label for="country">Страна
+                <select id="country" name="country" autocomplete="country-name" aria-describedby="countryHint countryError" required>
+                  <option value="">Выберите страну</option>
+                  <option value="Другая страна">Другая страна</option>
+                </select>
+                <span class="field-hint" id="countryHint">Страна подставится по телефону, но вы можете выбрать другую.</span>
+                <span class="field-error" id="countryError">Выберите страну.</span>
+              </label>
+
+              <label for="email">Почта
+                <input id="email" name="email" type="email" list="emailSuggestions" autocomplete="email" placeholder="name@example.com" aria-describedby="emailError" required />
+                <datalist id="emailSuggestions"></datalist>
+                <span class="field-error" id="emailError">Проверьте почту: используйте формат name@example.com.</span>
+              </label>
+
+              <label for="preferredContact">Предпочтительный вид связи
+                <select id="preferredContact" name="preferred_contact" autocomplete="off" required>
+                  <option value="">Выберите способ связи</option>
+                  <option value="Telegram">Telegram</option>
+                  <option value="WhatsApp">WhatsApp</option>
+                  <option value="Viber">Viber</option>
+                  <option value="Телефонный звонок">Телефонный звонок</option>
+                  <option value="E-mail">E-mail</option>
+                </select>
+              </label>
+
+              <label for="preferredContactDetails">Детали для связи
+                <input id="preferredContactDetails" name="preferred_contact_details" autocomplete="off" placeholder="@username, номер или удобное время" aria-describedby="preferredContactDetailsHint" />
+                <span class="field-hint" id="preferredContactDetailsHint">Например: @username в Telegram, номер WhatsApp/Viber или удобное время для звонка.</span>
+              </label>
+
+              <p class="submit-error" id="submitError" role="alert">Форма почти готова: нужно вставить отдельный URL Google Apps Script для заявок Tiens.</p>
+              <button class="btn warm" type="submit">Зарегистрироваться и посмотреть продукты</button>
+              <p class="form-note">Отправляя форму, вы соглашаетесь передать контакты для регистрации и дальнейшего сопровождения по продуктам Tiens.</p>
+            </form>
+
+            <div class="success" id="successScreen" aria-live="polite">
+              <p class="kicker">Заявка принята</p>
+              <h2>Спасибо! Данные отправлены.</h2>
+              <p class="lead">После регистрации вы сможете посмотреть список продуктов Tiens. Напишите Эвите: "Я зарегистрировалась" или "Я зарегистрировался", и она поможет выбрать следующий шаг.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">Регистрация бесплатная и ни к чему не обязывает. Продукты относятся к категории БАД к пище и не являются лекарственными средствами. Информация на странице не заменяет консультацию врача.</div>
+    </footer>
+
+    <div class="mobile-cta">
+      <a class="btn warm" href="#form">Зарегистрироваться</a>
+    </div>
+
+    <div class="cookie-consent" data-cookie-consent role="dialog" aria-live="polite" aria-label="Согласие на аналитику">
+      <p><strong>Можно использовать аналитику?</strong><br>Она помогает понять, как работает страница, и улучшать регистрацию. Без рекламных cookies.</p>
+      <div class="cookie-actions">
+        <button class="cookie-button secondary" type="button" data-cookie-reject>Не сейчас</button>
+        <button class="cookie-button" type="button" data-cookie-accept>Принять</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/intl-tel-input@25.12.5/build/js/intlTelInput.min.js"></script>
+  <script>
+    var form = document.getElementById('registrationForm');
+    var success = document.getElementById('successScreen');
+    var consentBanner = document.querySelector('[data-cookie-consent]');
+    var acceptConsent = document.querySelector('[data-cookie-accept]');
+    var rejectConsent = document.querySelector('[data-cookie-reject]');
+    var consentKey = 'analyticsConsentTiensProductsSupport';
+    var phoneInput = document.getElementById('phone');
+    var countrySelect = document.getElementById('country');
+    var emailInput = document.getElementById('email');
+    var phoneFull = document.getElementById('phoneFull');
+    var phoneCountry = document.getElementById('phoneCountry');
+    var phoneError = document.getElementById('phoneError');
+    var countryError = document.getElementById('countryError');
+    var emailError = document.getElementById('emailError');
+    var emailSuggestions = document.getElementById('emailSuggestions');
+    var submitError = document.getElementById('submitError');
+    var pageUrl = document.getElementById('pageUrl');
+    var userAgent = document.getElementById('userAgent');
+    var phonePlugin = null;
+    var lastAutoCountry = '';
+
+    var emailDomains = [
+      'gmail.com', 'mail.ru', 'yandex.ru', 'ya.ru', 'bk.ru', 'inbox.ru', 'list.ru', 'internet.ru',
+      'rambler.ru', 'lenta.ru', 'autorambler.ru', 'ro.ru', 'outlook.com', 'hotmail.com', 'live.com',
+      'icloud.com', 'me.com', 'mac.com', 'yahoo.com', 'proton.me', 'protonmail.com', 'tut.by',
+      'belpost.by', 'ukr.net', 'i.ua', 'meta.ua', 'bigmir.net', 'online.ua', 'rambler.ua',
+      'mail.kz', 'yandex.kz', 'gmail.kz', 'mail.uz', 'inbox.uz', 'mail.am', 'yandex.com',
+      'gmx.com', 'zoho.com', 'aol.com'
+    ];
+
+    var countryByIso = {};
+    var countryDisplayNames = typeof Intl !== 'undefined' && Intl.DisplayNames
+      ? new Intl.DisplayNames(['ru'], { type: 'region' })
+      : null;
+    var countryIso2Options = [
+      'af', 'al', 'dz', 'as', 'ad', 'ao', 'ai', 'ag', 'ar', 'am', 'aw', 'au', 'at', 'az',
+      'bs', 'bh', 'bd', 'bb', 'by', 'be', 'bz', 'bj', 'bm', 'bt', 'bo', 'ba', 'bw', 'br',
+      'io', 'bn', 'bg', 'bf', 'bi', 'kh', 'cm', 'ca', 'cv', 'bq', 'ky', 'cf', 'td', 'cl',
+      'cn', 'cx', 'cc', 'co', 'km', 'cg', 'cd', 'ck', 'cr', 'ci', 'hr', 'cu', 'cw', 'cy',
+      'cz', 'dk', 'dj', 'dm', 'do', 'ec', 'eg', 'sv', 'gq', 'er', 'ee', 'sz', 'et', 'fk',
+      'fo', 'fj', 'fi', 'fr', 'gf', 'pf', 'ga', 'gm', 'ge', 'de', 'gh', 'gi', 'gr', 'gl',
+      'gd', 'gp', 'gu', 'gt', 'gg', 'gn', 'gw', 'gy', 'ht', 'hn', 'hk', 'hu', 'is', 'in',
+      'id', 'ir', 'iq', 'ie', 'im', 'il', 'it', 'jm', 'jp', 'je', 'jo', 'kz', 'ke', 'ki',
+      'xk', 'kw', 'kg', 'la', 'lv', 'lb', 'ls', 'lr', 'ly', 'li', 'lt', 'lu', 'mo', 'mg',
+      'mw', 'my', 'mv', 'ml', 'mt', 'mh', 'mq', 'mr', 'mu', 'yt', 'mx', 'fm', 'md', 'mc',
+      'mn', 'me', 'ms', 'ma', 'mz', 'mm', 'na', 'nr', 'np', 'nl', 'nc', 'nz', 'ni', 'ne',
+      'ng', 'nu', 'nf', 'kp', 'mk', 'mp', 'no', 'om', 'pk', 'pw', 'ps', 'pa', 'pg', 'py',
+      'pe', 'ph', 'pl', 'pt', 'pr', 'qa', 're', 'ro', 'ru', 'rw', 'ws', 'sm', 'st', 'sa',
+      'sn', 'rs', 'sc', 'sl', 'sg', 'sx', 'sk', 'si', 'sb', 'so', 'za', 'kr', 'ss', 'es',
+      'lk', 'bl', 'sh', 'kn', 'lc', 'mf', 'pm', 'vc', 'sd', 'sr', 'sj', 'se', 'ch', 'sy',
+      'tw', 'tj', 'tz', 'th', 'tl', 'tg', 'tk', 'to', 'tt', 'tn', 'tr', 'tm', 'tc', 'tv',
+      'ug', 'ua', 'ae', 'gb', 'us', 'uy', 'vi', 'uz', 'vu', 'va', 've', 'vn', 'wf', 'eh',
+      'ye', 'zm', 'zw'
+    ];
+
+    if (pageUrl) pageUrl.value = window.location.href;
+    if (userAgent) userAgent.value = window.navigator.userAgent;
+
+    function getCountryName(iso2, englishName) {
+      var code = String(iso2 || '').toUpperCase();
+      if (!code) return englishName || '';
+      if (code === 'US') return 'США';
+      if (code === 'GB') return 'Великобритания';
+      if (countryDisplayNames) {
+        try { return countryDisplayNames.of(code) || englishName || code; } catch (error) {}
+      }
+      return englishName || code;
+    }
+
+    function populateCountrySelect(countries) {
+      if (!countrySelect || !countries || !countries.length) return;
+      var currentValue = countrySelect.value;
+      var fragment = document.createDocumentFragment();
+      var placeholder = document.createElement('option');
+      placeholder.value = '';
+      placeholder.textContent = 'Выберите страну';
+      fragment.appendChild(placeholder);
+
+      countries
+        .map(function(country) {
+          var iso2 = String(country.iso2 || '').toLowerCase();
+          var name = getCountryName(iso2, country.name);
+          if (iso2) countryByIso[iso2] = name;
+          return { iso2: iso2, name: name };
+        })
+        .filter(function(country) { return country.iso2 && country.name; })
+        .sort(function(a, b) { return a.name.localeCompare(b.name, 'ru'); })
+        .forEach(function(country) {
+          var option = document.createElement('option');
+          option.value = country.name;
+          option.textContent = country.name;
+          option.dataset.iso2 = country.iso2;
+          fragment.appendChild(option);
+        });
+
+      var other = document.createElement('option');
+      other.value = 'Другая страна';
+      other.textContent = 'Другая страна';
+      fragment.appendChild(other);
+      countrySelect.innerHTML = '';
+      countrySelect.appendChild(fragment);
+      if (currentValue && Array.prototype.some.call(countrySelect.options, function(option) { return option.value === currentValue; })) {
+        countrySelect.value = currentValue;
+      }
+    }
+
+    populateCountrySelect(countryIso2Options.map(function(iso2) {
+      return { iso2: iso2, name: getCountryName(iso2) };
+    }));
+
+    if (phoneInput && window.intlTelInput) {
+      populateCountrySelect(window.intlTelInput.getCountryData ? window.intlTelInput.getCountryData() : []);
+      phonePlugin = window.intlTelInput(phoneInput, {
+        initialCountry: 'auto',
+        separateDialCode: true,
+        nationalMode: true,
+        formatAsYouType: true,
+        formatOnDisplay: true,
+        autoPlaceholder: 'aggressive',
+        placeholderNumberType: 'MOBILE',
+        countryOrder: ['ru', 'ua', 'by', 'md', 'kz', 'am', 'ge', 'kg', 'uz', 'tr', 'us', 'il', 'ae', 'de', 'pl', 'fr', 'it', 'es', 'cz', 'lt', 'lv', 'ee'],
+        countryNameLocale: 'ru',
+        geoIpLookup: function(callback) {
+          fetch('https://ipapi.co/json/')
+            .then(function(response) { return response.json(); })
+            .then(function(data) { callback(data && data.country_code ? data.country_code : 'ge'); })
+            .catch(function() { callback('ge'); });
+        },
+        loadUtils: function() {
+          return import('https://cdn.jsdelivr.net/npm/intl-tel-input@25.12.5/build/js/utils.js');
+        }
+      });
+
+      phoneInput.addEventListener('countrychange', function() {
+        syncCountryFromPhone(true);
+      });
+      if (phonePlugin.promise) {
+        phonePlugin.promise.then(function() {
+          syncCountryFromPhone(false);
+        });
+      }
+      window.setTimeout(function() {
+        syncCountryFromPhone(false);
+      }, 700);
+    }
+
+    function encodeFormData(data) {
+      return new URLSearchParams(data).toString();
+    }
+
+    function getConsent() {
+      try { return localStorage.getItem(consentKey); } catch (error) { return null; }
+    }
+
+    function setConsent(value) {
+      try { localStorage.setItem(consentKey, value); } catch (error) {}
+    }
+
+    function hideConsentBanner() {
+      if (consentBanner) consentBanner.classList.remove('is-visible');
+    }
+
+    if (consentBanner && !getConsent()) {
+      consentBanner.classList.add('is-visible');
+    }
+
+    if (acceptConsent) {
+      acceptConsent.addEventListener('click', function() {
+        setConsent('accepted');
+        hideConsentBanner();
+        if (window.loadAnalytics) window.loadAnalytics();
+      });
+    }
+
+    if (rejectConsent) {
+      rejectConsent.addEventListener('click', function() {
+        setConsent('declined');
+        hideConsentBanner();
+      });
+    }
+
+    function showSubmitError(message) {
+      if (!submitError) return;
+      if (message) submitError.textContent = message;
+      submitError.classList.add('is-visible');
+    }
+
+    function updatePhoneFields() {
+      if (!phoneInput || !phoneInput.value.trim()) return false;
+      if (!phonePlugin) {
+        if (phoneFull) phoneFull.value = phoneInput.value.trim();
+        return true;
+      }
+
+      var countryData = phonePlugin.getSelectedCountryData();
+      var fullNumber = phonePlugin.getNumber();
+      if (!fullNumber && countryData && countryData.dialCode) {
+        fullNumber = '+' + countryData.dialCode + phoneInput.value.replace(/\D/g, '');
+      }
+      if (fullNumber && fullNumber.charAt(0) !== '+') {
+        var fullDigits = fullNumber.replace(/\D/g, '');
+        var dialCode = countryData && countryData.dialCode ? countryData.dialCode : '';
+        fullNumber = '+' + (dialCode && fullDigits.indexOf(dialCode) !== 0 ? dialCode + fullDigits : fullDigits);
+      }
+      if (phoneFull) phoneFull.value = fullNumber || phoneInput.value.trim();
+      if (phoneCountry) phoneCountry.value = countryData && countryData.iso2 ? countryData.iso2 : '';
+      syncCountryFromPhone(false);
+
+      return phonePlugin.isValidNumber();
+    }
+
+    function syncCountryFromPhone(force) {
+      if (!countrySelect || !phonePlugin) return;
+      var countryData = phonePlugin.getSelectedCountryData();
+      var iso = countryData && countryData.iso2 ? countryData.iso2.toLowerCase() : '';
+      var countryName = countryByIso[iso] || '';
+      if (!countryName) return;
+      if (force || !countrySelect.value || countrySelect.value === lastAutoCountry) {
+        countrySelect.value = countryName;
+        lastAutoCountry = countryName;
+      }
+    }
+
+    function isValidCountry() {
+      return !countrySelect || !!countrySelect.value;
+    }
+
+    function isValidEmail(input) {
+      if (!input) return true;
+      var email = input.value.trim();
+      if (!email) return false;
+      return /^[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+$/.test(email);
+    }
+
+    function updateEmailSuggestions(event) {
+      var input = event && event.target ? event.target : emailInput;
+      if (!input || !emailSuggestions) return;
+      var value = input.value.trim();
+      var atIndex = value.indexOf('@');
+      emailSuggestions.innerHTML = '';
+      if (atIndex <= 0) return;
+
+      var localPart = value.slice(0, atIndex);
+      var typedDomain = value.slice(atIndex + 1).toLowerCase();
+      if (localPart.indexOf(' ') !== -1) return;
+
+      emailDomains.filter(function(domain) {
+        return !typedDomain || domain.indexOf(typedDomain) === 0;
+      }).slice(0, 8).forEach(function(domain) {
+        var option = document.createElement('option');
+        option.value = localPart + '@' + domain;
+        emailSuggestions.appendChild(option);
+      });
+    }
+
+    if (emailInput) {
+      emailInput.addEventListener('input', updateEmailSuggestions);
+      emailInput.addEventListener('blur', function() {
+        emailInput.value = emailInput.value.trim();
+      });
+    }
+
+    if (form) {
+      form.addEventListener('submit', function(event) {
+        event.preventDefault();
+        if (form.dataset.submitting === 'true') return;
+        if (phoneError) phoneError.classList.remove('is-visible');
+        if (countryError) countryError.classList.remove('is-visible');
+        if (emailError) emailError.classList.remove('is-visible');
+        if (submitError) submitError.classList.remove('is-visible');
+        if (phoneInput) phoneInput.removeAttribute('aria-invalid');
+        if (countrySelect) countrySelect.removeAttribute('aria-invalid');
+        if (emailInput) emailInput.removeAttribute('aria-invalid');
+
+        if (!isValidEmail(emailInput)) {
+          if (emailError) emailError.classList.add('is-visible');
+          if (emailInput) {
+            emailInput.setAttribute('aria-invalid', 'true');
+            emailInput.focus();
+          }
+          return;
+        }
+
+        if (!updatePhoneFields()) {
+          if (phoneError) phoneError.classList.add('is-visible');
+          if (phoneInput) {
+            phoneInput.setAttribute('aria-invalid', 'true');
+            phoneInput.focus();
+          }
+          return;
+        }
+
+        if (!isValidCountry()) {
+          if (countryError) countryError.classList.add('is-visible');
+          if (countrySelect) {
+            countrySelect.setAttribute('aria-invalid', 'true');
+            countrySelect.focus();
+          }
+          return;
+        }
+
+        var endpoint = form.dataset.googleScriptUrl;
+        if (!endpoint || endpoint.indexOf('script.google.com') === -1) {
+          showSubmitError('Форма почти готова: вставьте отдельный URL Google Apps Script для заявок Tiens.');
+          return;
+        }
+
+        var button = form.querySelector('button[type="submit"]');
+        var originalText = button ? button.textContent : '';
+        if (button) {
+          button.disabled = true;
+          button.textContent = 'Отправляем заявку...';
+        }
+        form.dataset.submitting = 'true';
+
+        var data = new FormData(form);
+        fetch(endpoint, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+          body: encodeFormData(data)
+        }).catch(function() {});
+
+        Promise.resolve().then(function() {
+          form.classList.add('is-hidden');
+          if (success) success.classList.add('is-visible');
+          if (success) success.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }).finally(function() {
+          form.dataset.submitting = '';
+          if (button) {
+            button.disabled = false;
+            button.textContent = originalText;
+          }
+        });
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Почему растут папилломы: ВПЧ, инсулинорезистентность и онкориски</title>
+  <meta name="description" content="Программа от врача-гинеколога, генетика с 25-летним опытом: почему появляются и возвращаются папилломы, как ВПЧ связан с иммунитетом, обменом веществ и онкорисками. Самостоятельный тариф - 21 евро, персональное сопровождение - 210 евро." />
+  <link rel="canonical" href="https://vpch-marathon.bakhtina.club/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vpch-marathon.bakhtina.club/" />
+  <meta property="og:title" content="Почему растут папилломы: ВПЧ, инсулинорезистентность и онкориски" />
+  <meta property="og:description" content="Разберитесь, почему появляются и возвращаются папилломы, какие анализы обсудить с врачом и что важно не пропустить." />
+  <meta property="og:image" content="https://vpch-marathon.bakhtina.club/assets/author-hero.jpg" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://papillomy-vpch-marathon.netlify.app/assets/author-hero.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233a6047'/%3E%3Cpath d='M17 34c7 9 22 9 30 0M23 25c5-5 13-5 18 0' fill='none' stroke='%23fff8ef' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --ink: #20231f;
+      --soft: #50594f;
+      --muted: #70796f;
+      --paper: #fffdf8;
+      --cream: #f7f2e9;
+      --line: rgba(32, 35, 31, .14);
+      --green: #3a6047;
+      --green-dark: #1f3f2e;
+      --blue: #276d8f;
+      --rust: #b76043;
+      --rose: #d9a08d;
+      --gold: #d3a14e;
+      --shadow: 0 22px 56px rgba(32, 35, 31, .14);
+      --radius: 8px;
+      --max: 1160px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    :target { scroll-margin-top: 90px; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--cream);
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    h1, h2, h3, p { margin-top: 0; }
+    .container {
+      width: min(var(--max), calc(100% - 36px));
+      margin: 0 auto;
+    }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      color: #fff8ef;
+      background: rgba(31, 63, 46, .86);
+      border-bottom: 1px solid rgba(255, 248, 239, .16);
+      backdrop-filter: blur(14px);
+    }
+    .nav__inner {
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: #fff8ef;
+      text-decoration: none;
+      font-weight: 900;
+      line-height: 1.12;
+    }
+    .brand__mark {
+      width: 40px;
+      height: 40px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 248, 239, .25);
+      border-radius: 8px;
+      background: rgba(255, 248, 239, .12);
+      font-size: 12px;
+      letter-spacing: 0;
+    }
+    .nav__links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      color: rgba(255, 248, 239, .78);
+      font-size: 14px;
+      font-weight: 760;
+    }
+    .nav__links a {
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .nav__links a:hover { color: #fff8ef; }
+
+    .button {
+      min-height: 52px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 22px;
+      border: 0;
+      border-radius: 999px;
+      color: #fff;
+      background: var(--blue);
+      box-shadow: 0 16px 34px rgba(39, 109, 143, .25);
+      text-decoration: none;
+      text-align: center;
+      font-weight: 900;
+      line-height: 1.15;
+      cursor: pointer;
+      transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+      white-space: normal;
+      font-family: inherit;
+      font-size: 16px;
+    }
+    .button:hover {
+      transform: translateY(-2px);
+      background: #1f5d7c;
+      box-shadow: 0 22px 46px rgba(39, 109, 143, .34);
+    }
+    .button--light {
+      color: var(--green-dark);
+      background: #fff8ef;
+      box-shadow: none;
+    }
+    .button--light:hover {
+      color: #fff;
+      background: var(--rust);
+      box-shadow: 0 18px 38px rgba(183, 96, 67, .3);
+    }
+    .button--ghost {
+      color: #fff8ef;
+      background: rgba(255, 248, 239, .12);
+      border: 1px solid rgba(255, 248, 239, .26);
+      box-shadow: none;
+    }
+    .button--ghost:hover { background: rgba(255, 248, 239, .2); }
+    .button--monecle { background: var(--rust); }
+    .button--monecle:hover { background: #9f4f37; }
+    .button--paypal { background: #0070ba; }
+    .button--paypal:hover { background: #005ea6; }
+    .payment-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+    .cta-band .payment-actions { justify-content: flex-end; }
+
+    .hero {
+      position: relative;
+      min-height: 82svh;
+      display: flex;
+      align-items: end;
+      padding: 92px 0 56px;
+      color: #fff8ef;
+      background:
+        linear-gradient(90deg, rgba(18, 32, 25, .92) 0%, rgba(18, 32, 25, .72) 45%, rgba(18, 32, 25, .16) 100%),
+        linear-gradient(180deg, rgba(18, 32, 25, .28), rgba(18, 32, 25, .72)),
+        url("assets/author-hero.jpg") 62% 30% / cover no-repeat;
+      overflow: hidden;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 1px;
+      background: rgba(255, 248, 239, .3);
+    }
+    .hero__content {
+      position: relative;
+      z-index: 1;
+      max-width: 850px;
+      padding-bottom: 10px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: inherit;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--gold);
+      box-shadow: 0 0 0 6px rgba(211, 161, 78, .22);
+    }
+    .eyebrow--dark { color: var(--green); }
+    h1 {
+      margin-bottom: 20px;
+      max-width: 910px;
+      font-size: clamp(38px, 7.2vw, 78px);
+      line-height: 1.02;
+      letter-spacing: 0;
+      hyphens: manual;
+    }
+    h2 {
+      margin-bottom: 18px;
+      font-size: clamp(30px, 4.3vw, 54px);
+      line-height: 1.06;
+      letter-spacing: 0;
+    }
+    h3 {
+      margin-bottom: 10px;
+      font-size: 22px;
+      line-height: 1.18;
+      letter-spacing: 0;
+    }
+    .subtitle {
+      max-width: 780px;
+      color: rgba(255, 248, 239, .88);
+      font-size: clamp(18px, 2.3vw, 24px);
+      line-height: 1.48;
+      font-weight: 650;
+    }
+    .hero__doctor {
+      max-width: 720px;
+      color: rgba(255, 248, 239, .76);
+      font-size: 17px;
+    }
+    .hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      margin-top: 28px;
+    }
+    .hero__facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      max-width: 830px;
+      margin-top: 34px;
+    }
+    .hero__fact {
+      min-height: 98px;
+      padding: 15px;
+      border: 1px solid rgba(255, 248, 239, .22);
+      border-radius: var(--radius);
+      background: rgba(255, 248, 239, .1);
+      backdrop-filter: blur(10px);
+    }
+    .hero__fact b {
+      display: block;
+      margin-bottom: 5px;
+      color: #fff;
+      font-size: 24px;
+      line-height: 1;
+    }
+    .hero__fact span {
+      color: rgba(255, 248, 239, .78);
+      font-size: 14px;
+      line-height: 1.35;
+    }
+
+    .section { padding: 82px 0; }
+    .section--paper {
+      background: var(--paper);
+      border-block: 1px solid var(--line);
+    }
+    .section__head {
+      max-width: 820px;
+      margin-bottom: 30px;
+    }
+    .section__head--center {
+      margin-inline: auto;
+      text-align: center;
+    }
+    .lead {
+      max-width: 820px;
+      color: var(--soft);
+      font-size: 19px;
+      line-height: 1.62;
+    }
+
+    .split {
+      display: grid;
+      grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+      gap: 42px;
+      align-items: start;
+    }
+    .photo-frame {
+      overflow: hidden;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background: #e7d5c8;
+      box-shadow: var(--shadow);
+    }
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .photo-frame--portrait {
+      aspect-ratio: 4 / 5;
+    }
+    .photo-frame--wide {
+      aspect-ratio: 16 / 11;
+    }
+
+    .check-list {
+      display: grid;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .check-list li {
+      position: relative;
+      padding: 15px 16px 15px 48px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: rgba(255, 253, 248, .78);
+      color: var(--soft);
+      font-size: 17px;
+      line-height: 1.45;
+    }
+    .check-list li::before {
+      content: "";
+      position: absolute;
+      left: 18px;
+      top: 21px;
+      width: 12px;
+      height: 12px;
+      border-radius: 999px;
+      background: var(--rust);
+      box-shadow: 0 0 0 6px rgba(183, 96, 67, .14);
+    }
+
+    .signal-map {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 32px;
+    }
+    .signal {
+      min-height: 174px;
+      padding: 20px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background: #fffdf8;
+      box-shadow: 0 12px 32px rgba(32, 35, 31, .06);
+    }
+    .signal span {
+      display: inline-grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      margin-bottom: 16px;
+      border-radius: 8px;
+      color: #fff;
+      background: var(--green);
+      font-size: 14px;
+      font-weight: 950;
+    }
+    .signal:nth-child(2) span { background: var(--blue); }
+    .signal:nth-child(3) span { background: var(--rust); }
+    .signal:nth-child(4) span { background: #77613a; }
+    .signal:nth-child(5) span { background: #7b4552; }
+    .signal p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 15px;
+      line-height: 1.48;
+    }
+
+    .learning-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 30px;
+    }
+    .learning-card {
+      min-height: 156px;
+      padding: 20px;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      background: rgba(255, 253, 248, .82);
+      box-shadow: 0 12px 32px rgba(32, 35, 31, .06);
+    }
+    .learning-card p {
+      margin: 0;
+      color: var(--soft);
+      font-size: 16px;
+      line-height: 1.48;
+    }
+    .learning-card strong {
+      display: block;
+      margin-bottom: 9px;
+      color: var(--green-dark);
+      font-size: 17px;
+      line-height: 1.22;
+    }
+
+    .warning {
+      color: #fff8ef;
+      background: linear-gradient(135deg, var(--green-dark), #7a4438 68%, #a87939);
+    }
+    .warning .lead { color: rgba(255, 248, 239, .84); }
+    .warning-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 28px;
+    }
+    .warning-item {
+      min-height: 142px;
+      padding: 20px;
+      border-radius: var(--radius);
+      border: 1px solid rgba(255, 248, 239, .2);
+      background: rgba(255, 248, 239, .1);
+    }
+    .warning-item b {
+      display: block;
+      margin-bottom: 8px;
+      color: #fff;
+      font-size: 18px;
+    }
+    .warning-item p {
+      margin: 0;
+      color: rgba(255, 248, 239, .78);
+      font-size: 15px;
+    }
+
+    .author {
+      display: grid;
+      grid-template-columns: minmax(280px, .82fr) minmax(0, 1.18fr);
+      gap: 42px;
+      align-items: center;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin: 22px 0 0;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 7px 11px;
+      border-radius: 999px;
+      color: var(--green-dark);
+      background: #e4eee5;
+      font-size: 13px;
+      font-weight: 820;
+    }
+
+    .cta-band {
+      padding: 58px 0;
+      color: #fff8ef;
+      background: var(--green-dark);
+    }
+    .cta-band__inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: center;
+    }
+    .cta-band p {
+      max-width: 740px;
+      margin: 0;
+      color: rgba(255, 248, 239, .8);
+      font-size: 18px;
+    }
+
+    .mobile-cta {
+      position: fixed;
+      z-index: 40;
+      left: 14px;
+      right: 14px;
+      bottom: 14px;
+      display: none;
+    }
+    .mobile-cta .button {
+      width: 100%;
+      min-height: 54px;
+      white-space: normal;
+    }
+    .mobile-cta.is-hidden { display: none; }
+    #tariffs { scroll-margin-top: 90px; }
+    .tariff-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+    .tariff { display: flex; flex-direction: column; padding: 30px; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+    .tariff--personal { border: 2px solid var(--green-dark); }
+    .tariff h3 { font-size: 26px; line-height: 1.2; margin: 0 0 16px; }
+    .tariff__price { font-size: 40px; font-weight: 900; margin: 0 0 16px; }
+    .tariff__description { color: var(--muted); margin: 0 0 24px; }
+    .tariff .button { width: 100%; margin-top: auto; }
+    .payment-dialog { width: min(520px, calc(100% - 28px)); max-height: calc(100dvh - 32px); padding: 28px; border: 0; border-radius: 8px; color: var(--ink); background: #fff; overflow: auto; }
+    .payment-dialog::backdrop { background: rgba(0, 0, 0, .6); }
+    .payment-dialog h2 { font-size: 26px; padding-right: 32px; margin: 0 0 16px; }
+    .payment-dialog__close { position: absolute; top: 12px; right: 12px; width: 40px; height: 40px; border: 0; border-radius: 4px; background: #edf1ef; color: var(--ink); font-size: 28px; cursor: pointer; }
+    .payment-dialog__tariff { font-weight: 800; }
+    .payment-dialog [data-payment-panel]:not([hidden]) { display: grid; gap: 12px; }
+    .payment-dialog [hidden] { display: none; }
+    .payment-dialog .button { width: 100%; box-shadow: none; }
+    .payment-dialog__unavailable { margin: 0; color: var(--muted); }
+    body.payment-open { overflow: hidden; }
+    .button:focus-visible, .payment-dialog__close:focus-visible { outline: 3px solid var(--green-dark); outline-offset: 4px; }
+    footer {
+      padding: 30px 0 86px;
+      color: var(--muted);
+      background: #f3eee5;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+    .footer__inner {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+      gap: 24px;
+    }
+
+    @media (max-width: 1020px) {
+      .nav__links { display: none; }
+      .split,
+      .author,
+      .cta-band__inner {
+        grid-template-columns: 1fr;
+      }
+      .signal-map,
+      .learning-grid,
+      .warning-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .cta-band .payment-actions { justify-content: flex-start; }
+    }
+
+    @media (max-width: 680px) {
+      .container { width: min(100% - 28px, var(--max)); }
+      .nav__inner { min-height: 62px; }
+      .nav .button { display: none; }
+      .brand span:last-child { max-width: 210px; }
+      .hero {
+        min-height: 82svh;
+        padding: 84px 0 42px;
+        background:
+          linear-gradient(180deg, rgba(18, 32, 25, .62) 0%, rgba(18, 32, 25, .72) 32%, rgba(18, 32, 25, .94) 100%),
+          url("assets/author-hero.jpg") 57% 12% / cover no-repeat;
+      }
+      h1 { font-size: 38px; }
+      h2 { font-size: 32px; }
+      .subtitle { font-size: 17px; }
+      .hero__doctor { font-size: 15px; }
+      .hero__actions .button,
+      .cta-band__inner .button {
+        width: 100%;
+        white-space: normal;
+      }
+      .hero__facts,
+      .signal-map,
+      .learning-grid,
+      .warning-grid,
+      .footer__inner {
+        grid-template-columns: 1fr;
+      }
+      .hero__facts { display: none; }
+      .hero__fact { min-height: auto; }
+      .section { padding: 62px 0; }
+      .photo-frame--wide { aspect-ratio: 4 / 3; }
+      .payment-actions { display: grid; grid-template-columns: 1fr; width: 100%; }
+      .tariff-grid { grid-template-columns: 1fr; }
+      .tariff { padding: 24px; }
+      .payment-dialog { padding: 24px; }
+      .mobile-cta { display: grid; grid-template-columns: 1fr; gap: 8px; }
+      .mobile-cta .button { min-height: 52px; padding: 8px 10px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Программа про папилломы, ВПЧ и онкориски">
+        <span class="brand__mark">ВПЧ</span>
+        <span>Папилломы и онкориски</span>
+      </a>
+      <nav class="nav__links" aria-label="Навигация">
+        <a href="#for-whom">Для кого</a>
+        <a href="#connections">Связи</a>
+        <a href="#results">Что поймёте</a>
+        <a href="#author">Автор</a>
+      </nav>
+      <a class="button button--light" href="#tariffs">Выбрать тариф</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero__content">
+          <p class="eyebrow">Программа от врача-гинеколога, генетика с 25-летним медицинским опытом</p>
+          <h1 id="hero-title">Почему растут папилломы: ВПЧ, инсулино&shy;резистентность и онкориски</h1>
+          <p class="subtitle">Разберитесь, почему появляются и возвращаются папилломы, как ВПЧ связан с иммунной системой, обменом веществ и онкорисками</p>
+          <p class="hero__doctor">Спокойный медицинский разбор без запугивания: что проверить, к какому врачу идти, какие образования не трогать самостоятельно и почему удаление не всегда закрывает вопрос.</p>
+          <div class="hero__actions">
+            <a class="button button--monecle" href="#tariffs">Выбрать тариф — от 21 €</a>
+            <a class="button button--ghost" href="#for-whom">Понять, подходит ли вам</a>
+          </div>
+          <div class="hero__facts" aria-label="Ключевые факты программы">
+            <div class="hero__fact"><b>от 21 €</b><span>два формата участия</span></div>
+            <div class="hero__fact"><b>25 лет</b><span>медицинского опыта автора</span></div>
+            <div class="hero__fact"><b>ВПЧ ≠ рак</b><span>но требует грамотного наблюдения</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="for-whom" aria-labelledby="for-whom-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow eyebrow--dark">Для кого эта программа</p>
+          <h2 id="for-whom-title">Если папилломы появились, вернулись или пугают онкорисками</h2>
+          <p class="lead">Программа подойдёт, если хочется не просто удалить образование, а разобраться, какие внутренние факторы могут поддерживать рост папиллом и какие вопросы стоит обсудить с врачом.</p>
+          <figure class="photo-frame photo-frame--wide">
+            <img src="assets/wellness.jpg" width="960" height="1280" loading="lazy" alt="Спокойное lifestyle-фото автора программы" />
+          </figure>
+        </div>
+        <ul class="check-list">
+          <li>у вас появились папилломы на шее, лице, веках, подмышках, груди, животе, в паховой зоне или на других участках тела;</li>
+          <li>папилломы удаляли, но они появляются снова;</li>
+          <li>у вас обнаружен ВПЧ;</li>
+          <li>вы боитесь онкорисков и не понимаете, насколько это опасно;</li>
+          <li>вы не знаете, какие анализы действительно нужны;</li>
+          <li>у вас есть лишний вес, тяга к сладкому, усталость, отёки, “скачки” аппетита или подозрение на инсулинорезистентность;</li>
+          <li>вы хотите понять, как связаны ВПЧ, иммунитет, сахар, воспаление и рост папиллом;</li>
+          <li>вы устали от противоречивой информации в интернете;</li>
+          <li>хотите получить понятный план действий: что проверить, к какому врачу идти, что не пропустить.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="connections" aria-labelledby="connections-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow eyebrow--dark">Почему вопрос шире удаления</p>
+          <h2 id="connections-title">Папилломы могут быть видимым сигналом, а причины часто лежат глубже</h2>
+          <p class="lead">В программе вы соберёте картину из нескольких звеньев: вирусная активность, иммунная система, обмен веществ, воспаление и наблюдение за онкорисками.</p>
+        </div>
+        <div class="signal-map" aria-label="Связи, которые разбираются в программе">
+          <article class="signal">
+            <span>01</span>
+            <h3>ВПЧ</h3>
+            <p>Всегда ли папилломы связаны с вирусом и какие типы ВПЧ требуют более внимательного контроля.</p>
+          </article>
+          <article class="signal">
+            <span>02</span>
+            <h3>Иммунитет</h3>
+            <p>Почему активность вирусов может зависеть от состояния иммунной системы и общего воспалительного фона.</p>
+          </article>
+          <article class="signal">
+            <span>03</span>
+            <h3>Инсулин</h3>
+            <p>При чём здесь тяга к сладкому, лишний вес, отёки, скачки аппетита и инсулинорезистентность.</p>
+          </article>
+          <article class="signal">
+            <span>04</span>
+            <h3>Кожа</h3>
+            <p>Как отличать папилломы от родинок, кератом, кондилом и других образований, которые выглядят похоже.</p>
+          </article>
+          <article class="signal">
+            <span>05</span>
+            <h3>Риски</h3>
+            <p>Почему ВПЧ не равно рак, но онкориски нельзя игнорировать и важно выстроить грамотное наблюдение.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="results" aria-labelledby="results-title">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="eyebrow eyebrow--dark">Что вы поймёте в программе</p>
+          <h2 id="results-title">После программы у вас будет не тревога, а понятный список следующих шагов</h2>
+          <p class="lead">Вы сможете отделить мифы от того, что действительно стоит обсудить с врачом, и перестанете принимать решения по случайным советам из интернета.</p>
+        </div>
+        <div class="learning-grid">
+          <article class="learning-card"><strong>Почему растут папилломы</strong><p>И почему удаление не всегда решает проблему, если не разобрать внутренние факторы.</p></article>
+          <article class="learning-card"><strong>ВПЧ и похожие образования</strong><p>Всегда ли папилломы связаны с ВПЧ и чем они отличаются от родинок, кератом и кондилом.</p></article>
+          <article class="learning-card"><strong>Иммунная система</strong><p>Как иммунитет влияет на активность вирусов и почему важно смотреть на организм системно.</p></article>
+          <article class="learning-card"><strong>Инсулинорезистентность</strong><p>Какие симптомы могут указывать на метаболические нарушения и высокий инсулин.</p></article>
+          <article class="learning-card"><strong>Онкориски</strong><p>Какие типы ВПЧ связаны с онкорисками и почему наблюдение не равно паника.</p></article>
+          <article class="learning-card"><strong>Анализы и врачи</strong><p>Какие анализы и обследования стоит обсудить с врачом, чтобы не сдавать всё подряд.</p></article>
+          <article class="learning-card"><strong>Безопасность</strong><p>Что нельзя делать с папилломами самостоятельно и когда лучше не откладывать очный осмотр.</p></article>
+          <article class="learning-card"><strong>План действий</strong><p>Что проверить, к какому специалисту идти и какие симптомы не пропустить.</p></article>
+          <article class="learning-card"><strong>Спокойная логика</strong><p>Как перестать пугаться каждого образования, но относиться к коже и ВПЧ внимательно.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section warning" aria-labelledby="safety-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Важный медицинский акцент</p>
+          <h2 id="safety-title">Самостоятельно срезать, прижигать и “растворять” образования нельзя</h2>
+          <p class="lead">Папилломы, родинки, кератомы и другие образования могут быть похожи внешне. Перед удалением важно понимать, с чем вы имеете дело и когда нужен врач.</p>
+        </div>
+        <div class="warning-grid">
+          <article class="warning-item"><b>Не травмировать</b><p>Не срезать, не перевязывать ниткой, не прижигать кислотами и агрессивными средствами дома.</p></article>
+          <article class="warning-item"><b>Не игнорировать изменения</b><p>Рост, кровоточивость, боль, изменение цвета или формы лучше обсудить с врачом очно.</p></article>
+          <article class="warning-item"><b>Не лечить ВПЧ по форумам</b><p>Важно понимать тип ВПЧ, состояние шейки матки, иммунные и метаболические факторы.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="author" aria-labelledby="author-title">
+      <div class="container author">
+        <figure class="photo-frame photo-frame--portrait">
+          <img src="assets/author-expert.jpg" width="720" height="960" loading="lazy" alt="Врач-гинеколог, генетик, автор программы" />
+        </figure>
+        <div>
+          <p class="eyebrow eyebrow--dark">Автор программы</p>
+          <h2 id="author-title">Медицинский взгляд на папилломы, ВПЧ и онкориски без запугивания</h2>
+          <p class="lead">Программу ведёт врач-гинеколог, генетик с 25-летним медицинским опытом. Цель - помочь вам понять, что происходит, какие обследования обсудить с врачом и какие действия не стоит откладывать.</p>
+          <div class="badges" aria-label="Экспертность автора">
+            <span class="badge">врач-гинеколог</span>
+            <span class="badge">генетик</span>
+            <span class="badge">25 лет практики</span>
+            <span class="badge">женское здоровье</span>
+            <span class="badge">онкориски и профилактика</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="metabolism-title">
+      <div class="container split">
+        <div>
+          <p class="eyebrow eyebrow--dark">ВПЧ, сахар и воспаление</p>
+          <h2 id="metabolism-title">Если есть тяга к сладкому, отёки и лишний вес, это тоже часть картины</h2>
+          <p class="lead">В программе вы разберёте, почему метаболические нарушения могут быть связаны с воспалением, иммунной нагрузкой и склонностью к появлению новых образований.</p>
+          <div class="payment-actions">
+            <a class="button button--monecle" href="#tariffs">Выбрать тариф</a>
+          </div>
+        </div>
+        <figure class="photo-frame photo-frame--wide">
+          <img src="assets/nutrition.jpg" width="960" height="1280" loading="lazy" alt="Фото автора с яблоком как символ питания и метаболического здоровья" />
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="tariffs" aria-labelledby="tariffs-title">
+      <div class="container">
+        <p class="eyebrow eyebrow--dark">Форматы участия</p>
+        <h2 id="tariffs-title">Выберите свой тариф</h2>
+        <div class="tariff-grid">
+          <article class="tariff">
+            <h3>Самостоятельный</h3>
+            <p class="tariff__price">21 €</p>
+            <p class="tariff__description">Самостоятельное изучение материалов программы без персонального сопровождения.</p>
+            <button class="button button--monecle" type="button" data-payment-open="self" data-payment-title="Самостоятельный — 21 €" aria-haspopup="dialog">Оплатить — 21 €</button>
+          </article>
+          <article class="tariff tariff--personal">
+            <h3>Персональное сопровождение</h3>
+            <p class="tariff__price">210 €</p>
+            <p class="tariff__description">Материалы программы и персональное сопровождение.</p>
+            <button class="button button--monecle" type="button" data-payment-open="personal" data-payment-title="Персональное сопровождение — 210 €" aria-haspopup="dialog">Оплатить — 210 €</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" id="buy" aria-labelledby="buy-title">
+      <div class="container cta-band__inner">
+        <div>
+          <p class="eyebrow">Участие в программе</p>
+          <h2 id="buy-title">Разберитесь, почему папилломы появляются и возвращаются</h2>
+          <p>Получите понятный медицинский маршрут: ВПЧ, иммунитет, инсулинорезистентность, онкориски, анализы, обследования и действия, которые стоит обсудить с врачом.</p>
+        </div>
+        <div class="payment-actions">
+          <a class="button button--light" href="#tariffs">Выбрать тариф</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer__inner">
+      <div>Материалы программы носят информационный и образовательный характер, не являются индивидуальной медицинской рекомендацией и не заменяют очную консультацию врача, диагностику или лечение.</div>
+      <div>При быстро растущих, болезненных, кровоточащих, изменяющихся образованиях или тревожных симптомах обратитесь к врачу очно.</div>
+    </div>
+  </footer>
+
+  <div class="mobile-cta" aria-label="Быстрая покупка">
+    <a class="button button--monecle" href="#tariffs">Выбрать тариф — от 21 €</a>
+  </div>
+
+  <dialog class="payment-dialog" aria-labelledby="payment-title" aria-describedby="payment-tariff">
+    <button class="payment-dialog__close" type="button" data-payment-close aria-label="Закрыть окно оплаты" title="Закрыть">&times;</button>
+    <h2 id="payment-title">Оплата программы</h2>
+    <p class="payment-dialog__tariff" id="payment-tariff"></p>
+    <div data-payment-panel="self" hidden>
+      <a class="button button--monecle js-buy" href="https://monecle.com/buy/99221" target="_blank" rel="noopener noreferrer" data-content="self_monecle">Для России</a>
+      <a class="button button--paypal js-buy" href="https://www.paypal.com/ncp/payment/VM838628E7CE6" target="_blank" rel="noopener noreferrer" data-content="self_paypal">Для Европы и Украины</a>
+    </div>
+    <div data-payment-panel="personal" hidden>
+      <a class="button button--monecle js-buy" href="https://monecle.com/buy/98111" target="_blank" rel="noopener noreferrer" data-content="personal_monecle">Для России</a>
+      <a class="button button--paypal js-buy" href="https://www.paypal.com/ncp/payment/ZTRUQPJUF4QBE" target="_blank" rel="noopener noreferrer" data-content="personal_paypal">Для Европы и Украины</a>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      var paymentDialog = document.querySelector('.payment-dialog');
+      var mobileCta = document.querySelector('.mobile-cta');
+      if ('IntersectionObserver' in window) {
+        var tariffObserver = new IntersectionObserver(function (entries) {
+          mobileCta.classList.toggle('is-hidden', entries[0].isIntersecting);
+        });
+        tariffObserver.observe(document.getElementById('tariffs'));
+      }
+      var paymentTrigger = null;
+      document.querySelectorAll('[data-payment-open]').forEach(function (button) {
+        button.addEventListener('click', function () {
+          paymentTrigger = button;
+          document.getElementById('payment-tariff').textContent = button.dataset.paymentTitle;
+          paymentDialog.querySelectorAll('[data-payment-panel]').forEach(function (panel) {
+            panel.hidden = panel.dataset.paymentPanel !== button.dataset.paymentOpen;
+          });
+          paymentDialog.showModal();
+          document.body.classList.add('payment-open');
+        });
+      });
+      paymentDialog.querySelector('[data-payment-close]').addEventListener('click', function () {
+        paymentDialog.close();
+      });
+      paymentDialog.addEventListener('close', function () {
+        document.body.classList.remove('payment-open');
+        if (paymentTrigger) paymentTrigger.focus({ preventScroll: true });
+      });
+      paymentDialog.addEventListener('keydown', function (event) {
+        if (event.key !== 'Tab') return;
+        var controls = Array.from(paymentDialog.querySelectorAll('button, a[href]')).filter(function (element) {
+          return !element.disabled && element.getClientRects().length > 0;
+        });
+        var first = controls[0];
+        var last = controls[controls.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      });
+      paymentDialog.addEventListener('click', function (event) {
+        if (event.target !== paymentDialog) return;
+        var rect = paymentDialog.getBoundingClientRect();
+        if (event.clientX < rect.left || event.clientX > rect.right ||
+            event.clientY < rect.top || event.clientY > rect.bottom) paymentDialog.close();
+      });
+      var buyLinks = document.querySelectorAll('.js-buy');
+      var allowedParams = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var current = new URLSearchParams(window.location.search);
+
+      buyLinks.forEach(function (link) {
+        try {
+          var url = new URL(link.href);
+          var defaults = {
+            utm_source: 'landing',
+            utm_medium: 'site',
+            utm_campaign: 'papillomy_vpch_program',
+            utm_content: link.getAttribute('data-content') || 'buy_button'
+          };
+
+          allowedParams.forEach(function (param) {
+            var value = current.get(param) || defaults[param];
+            if (value && !url.searchParams.has(param)) {
+              url.searchParams.set(param, value);
+            }
+          });
+          link.href = url.toString();
+        } catch (error) {}
+      });
+    })();
+  </script>
+  <script>!window.jQuery && document.write('<s' + 'cript src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"><' + '/script>');</script>
+  <script src="//monecle.com/js/partners.js?uid=10194"></script>
+</body>
+</html>

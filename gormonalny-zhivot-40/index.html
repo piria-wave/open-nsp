@@ -1,0 +1,1128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Марафон «Гормональный живот 40+»</title>
+  <meta name="description" content="10-дневный марафон о том, почему после 40 растёт живот, и как начать мягко уменьшать объёмы без голодовок, жёстких диет и изнуряющих тренировок." />
+  <link rel="canonical" href="https://gormonalny-zhivot-40.netlify.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Марафон «Гормональный живот 40+»" />
+  <meta property="og:description" content="Разбираем гормоны, сахар, стресс, сон, кишечник, ужины и привычки, которые помогают женщине 40+ мягко уменьшать живот." />
+  <meta property="og:url" content="https://gormonalny-zhivot-40.netlify.app/" />
+  <meta property="og:image" content="https://gormonalny-zhivot-40.netlify.app/assets/author-hero-red-sea.jpg" />
+  <meta property="og:locale" content="ru_RU" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='17' fill='%236f4a45'/%3E%3Cpath d='M17 34c5-10 25-10 30 0M24 25c4-4 12-4 16 0M25 43h14' fill='none' stroke='%23fff2e8' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <script>
+    window.siteConfig = {
+      campaign: 'gormonalny_zhivot_40',
+      gaMeasurementId: 'G-KX5ED6E3L7'
+    };
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      wait_for_update: 500
+    });
+    window.loadAnalytics = function() {
+      if (window.analyticsLoaded) return;
+      window.analyticsLoaded = true;
+      gtag('js', new Date());
+      gtag('config', 'G-KX5ED6E3L7');
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-KX5ED6E3L7';
+      document.head.appendChild(script);
+    };
+    (function() {
+      try {
+        if (localStorage.getItem('analyticsConsentHormonalBelly40') === 'accepted') {
+          gtag('consent', 'update', {
+            analytics_storage: 'granted',
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied'
+          });
+          window.loadAnalytics();
+        }
+      } catch (error) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --ink: #211b19;
+      --soft-ink: #5f514c;
+      --muted: #7d6b64;
+      --paper: #fff9f4;
+      --milk: #fffdf9;
+      --blush: #f6d9ce;
+      --clay: #b76655;
+      --clay-dark: #6f4038;
+      --wine: #783b4a;
+      --sage: #617865;
+      --aqua: #2f7882;
+      --line: rgba(33, 27, 25, .13);
+      --shadow: 0 26px 70px rgba(83, 54, 45, .16);
+      --max: 1180px;
+      --radius: 20px;
+    }
+
+    * { box-sizing: border-box; }
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      background: var(--paper);
+    }
+    :target { scroll-margin-top: 90px; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.55;
+      background:
+        radial-gradient(circle at 18% 4%, rgba(183, 102, 85, .18), transparent 34%),
+        linear-gradient(135deg, #fff7f0 0%, #f7e0d4 41%, #e9f1ed 100%);
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: .24;
+      background-image:
+        linear-gradient(90deg, rgba(33, 27, 25, .045) 1px, transparent 1px),
+        linear-gradient(rgba(33, 27, 25, .04) 1px, transparent 1px);
+      background-size: 42px 42px;
+      mask-image: linear-gradient(to bottom, #000, transparent 82%);
+    }
+    a { color: inherit; }
+    img { display: block; max-width: 100%; }
+    button, input, textarea { font: inherit; }
+    .container {
+      width: min(var(--max), calc(100% - 36px));
+      margin: 0 auto;
+    }
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      border-bottom: 1px solid rgba(33, 27, 25, .08);
+      background: rgba(255, 249, 244, .78);
+      backdrop-filter: blur(18px);
+    }
+    .nav__inner {
+      min-height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      font-weight: 850;
+    }
+    .brand__mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      color: #fffaf4;
+      background: linear-gradient(135deg, var(--clay), var(--wine));
+      box-shadow: 0 12px 28px rgba(120, 59, 74, .24);
+    }
+    .brand__mark svg { width: 25px; height: 25px; }
+    .brand__text {
+      display: grid;
+      line-height: 1.1;
+    }
+    .brand__text span:first-child {
+      font-size: 15px;
+      letter-spacing: .01em;
+    }
+    .brand__text span:last-child {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 750;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+    }
+    .nav__links {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 20px;
+      color: var(--soft-ink);
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .nav__links a {
+      text-decoration: none;
+      white-space: nowrap;
+    }
+    .button {
+      min-height: 52px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 15px 23px;
+      border: 0;
+      border-radius: 999px;
+      color: #fffaf5;
+      background: linear-gradient(135deg, var(--clay), var(--wine));
+      box-shadow: 0 18px 36px rgba(120, 59, 74, .24);
+      text-decoration: none;
+      font-weight: 850;
+      line-height: 1.1;
+      text-align: center;
+      cursor: pointer;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 22px 44px rgba(120, 59, 74, .29);
+    }
+    .button--light {
+      color: var(--clay-dark);
+      background: #fffaf5;
+      box-shadow: 0 14px 32px rgba(91, 59, 45, .13);
+    }
+    .button svg { width: 18px; height: 18px; flex: 0 0 auto; }
+    .hero {
+      padding: 54px 0 78px;
+    }
+    .hero__grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(390px, .78fr);
+      align-items: center;
+      gap: 44px;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      width: fit-content;
+      margin: 0 0 18px;
+      padding: 8px 12px;
+      border: 1px solid rgba(120, 59, 74, .16);
+      border-radius: 999px;
+      color: var(--clay-dark);
+      background: rgba(255, 250, 245, .78);
+      font-size: 13px;
+      font-weight: 850;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+    }
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--aqua);
+      box-shadow: 0 0 0 5px rgba(47, 120, 130, .12);
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 {
+      max-width: 740px;
+      margin-bottom: 20px;
+      font-size: clamp(44px, 7vw, 86px);
+      line-height: .95;
+      letter-spacing: 0;
+    }
+    .lead {
+      max-width: 690px;
+      margin-bottom: 30px;
+      color: var(--soft-ink);
+      font-size: clamp(19px, 2.3vw, 25px);
+      line-height: 1.38;
+    }
+    .hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 30px;
+    }
+    .price-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 52px;
+      padding: 12px 17px;
+      border: 1px solid rgba(33, 27, 25, .1);
+      border-radius: 999px;
+      background: rgba(255, 253, 249, .72);
+      color: var(--soft-ink);
+      font-weight: 800;
+    }
+    .price-pill strong {
+      color: var(--wine);
+      font-size: 19px;
+    }
+    .proof-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      max-width: 690px;
+    }
+    .proof {
+      min-height: 94px;
+      padding: 15px;
+      border: 1px solid rgba(33, 27, 25, .1);
+      border-radius: var(--radius);
+      background: rgba(255, 253, 249, .65);
+      box-shadow: 0 12px 32px rgba(72, 52, 45, .07);
+    }
+    .proof b {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--wine);
+      font-size: 22px;
+      line-height: 1;
+    }
+    .proof span {
+      color: var(--soft-ink);
+      font-size: 13px;
+      font-weight: 750;
+      line-height: 1.25;
+    }
+    .hero__media {
+      position: relative;
+      min-height: 640px;
+    }
+    .hero-photo {
+      position: relative;
+      height: 640px;
+      overflow: hidden;
+      border-radius: 34px;
+      box-shadow: var(--shadow);
+      background: #dcc5b7;
+    }
+    .hero-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 52% center;
+    }
+    .hero-card {
+      position: absolute;
+      right: -10px;
+      bottom: 34px;
+      width: min(330px, 86%);
+      padding: 18px;
+      border: 1px solid rgba(255, 255, 255, .54);
+      border-radius: 22px;
+      background: rgba(255, 250, 245, .88);
+      box-shadow: 0 22px 48px rgba(66, 47, 39, .2);
+      backdrop-filter: blur(12px);
+    }
+    .hero-card p {
+      margin-bottom: 10px;
+      color: var(--soft-ink);
+      font-size: 15px;
+      line-height: 1.4;
+    }
+    .hero-card strong {
+      color: var(--ink);
+      font-size: 20px;
+      line-height: 1.12;
+    }
+    .section {
+      padding: 78px 0;
+    }
+    .section--white {
+      background: rgba(255, 253, 249, .74);
+      border-block: 1px solid rgba(33, 27, 25, .08);
+    }
+    .section__head {
+      max-width: 780px;
+      margin-bottom: 36px;
+    }
+    .section__head--center {
+      margin-inline: auto;
+      text-align: center;
+    }
+    h2 {
+      margin-bottom: 16px;
+      font-size: clamp(34px, 4.5vw, 58px);
+      line-height: 1;
+      letter-spacing: 0;
+    }
+    .section__text {
+      color: var(--soft-ink);
+      font-size: clamp(18px, 2vw, 22px);
+      line-height: 1.42;
+    }
+    .quote-band {
+      display: grid;
+      grid-template-columns: minmax(0, .94fr) minmax(0, 1.06fr);
+      gap: 22px;
+      align-items: stretch;
+    }
+    .quote {
+      display: grid;
+      align-content: center;
+      min-height: 320px;
+      padding: 34px;
+      border-radius: 28px;
+      color: #fffaf4;
+      background:
+        linear-gradient(135deg, rgba(120, 59, 74, .96), rgba(111, 64, 56, .94)),
+        var(--wine);
+      box-shadow: var(--shadow);
+    }
+    .quote__label {
+      margin-bottom: 18px;
+      color: rgba(255, 250, 244, .72);
+      font-size: 13px;
+      font-weight: 850;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .quote blockquote {
+      margin: 0;
+      font-size: clamp(27px, 4vw, 48px);
+      font-weight: 850;
+      line-height: 1.06;
+    }
+    .reason-list {
+      display: grid;
+      gap: 10px;
+      padding: 26px;
+      border-radius: 28px;
+      background: rgba(255, 253, 249, .72);
+      border: 1px solid rgba(33, 27, 25, .1);
+      box-shadow: 0 18px 48px rgba(72, 52, 45, .08);
+    }
+    .reason {
+      display: grid;
+      grid-template-columns: 34px minmax(0, 1fr);
+      gap: 13px;
+      align-items: start;
+      padding: 14px;
+      border-radius: 16px;
+      background: rgba(246, 217, 206, .34);
+    }
+    .reason svg {
+      width: 34px;
+      height: 34px;
+      padding: 8px;
+      border-radius: 12px;
+      color: #fffaf4;
+      background: var(--sage);
+    }
+    .reason span {
+      color: var(--soft-ink);
+      font-size: 17px;
+      line-height: 1.36;
+    }
+    .full-picture {
+      margin-top: 28px;
+      padding: 25px 28px;
+      border-left: 5px solid var(--aqua);
+      border-radius: 0 22px 22px 0;
+      background: rgba(47, 120, 130, .1);
+      color: var(--soft-ink);
+      font-size: 20px;
+      line-height: 1.42;
+    }
+    .doctor-grid {
+      display: grid;
+      grid-template-columns: minmax(330px, .78fr) minmax(0, 1fr);
+      gap: 42px;
+      align-items: center;
+    }
+    .doctor-photo {
+      overflow: hidden;
+      border-radius: 30px;
+      box-shadow: var(--shadow);
+      background: #d7c2b7;
+    }
+    .doctor-photo img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center top;
+    }
+    .doctor-copy {
+      max-width: 720px;
+    }
+    .doctor-copy p {
+      color: var(--soft-ink);
+      font-size: 19px;
+      line-height: 1.48;
+    }
+    .doctor-copy p.leadline {
+      color: var(--ink);
+      font-size: clamp(24px, 3vw, 35px);
+      font-weight: 850;
+      line-height: 1.13;
+    }
+    .credentials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 24px 0 0;
+    }
+    .credentials span {
+      padding: 10px 13px;
+      border-radius: 999px;
+      color: var(--clay-dark);
+      background: rgba(246, 217, 206, .62);
+      font-size: 14px;
+      font-weight: 850;
+    }
+    .program {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .program-item {
+      display: grid;
+      grid-template-columns: 44px minmax(0, 1fr);
+      gap: 15px;
+      align-items: start;
+      padding: 22px;
+      border: 1px solid rgba(33, 27, 25, .1);
+      border-radius: 22px;
+      background: rgba(255, 253, 249, .72);
+      box-shadow: 0 16px 44px rgba(72, 52, 45, .07);
+    }
+    .program-item__num {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 16px;
+      color: #fffaf4;
+      background: var(--clay);
+      font-weight: 900;
+    }
+    .program-item p {
+      margin: 0;
+      color: var(--soft-ink);
+      font-size: 18px;
+      line-height: 1.37;
+    }
+    .result-gallery {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 34px;
+    }
+    .result-shot {
+      position: relative;
+      min-height: 360px;
+      overflow: hidden;
+      border-radius: 24px;
+      background: #d7c2b7;
+      box-shadow: 0 18px 42px rgba(72, 52, 45, .11);
+    }
+    .result-shot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .result-shot:nth-child(1) img { object-position: 48% center; }
+    .result-shot:nth-child(2) img { object-position: 50% center; }
+    .result-shot:nth-child(3) img { object-position: 52% center; }
+    .result-shot:nth-child(4) img { object-position: 47% center; }
+    .result-shot::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0;
+      height: 42%;
+      background: linear-gradient(to top, rgba(33, 27, 25, .58), transparent);
+    }
+    .result-shot span {
+      position: absolute;
+      z-index: 1;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      color: #fffaf4;
+      font-size: 14px;
+      font-weight: 850;
+      line-height: 1.25;
+    }
+    .cta-panel {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px;
+      align-items: center;
+      padding: 34px;
+      border-radius: 30px;
+      color: #fffaf4;
+      background:
+        linear-gradient(135deg, rgba(33, 27, 25, .18), transparent),
+        linear-gradient(135deg, var(--clay-dark), var(--wine));
+      box-shadow: var(--shadow);
+    }
+    .cta-panel h2 {
+      margin-bottom: 12px;
+      font-size: clamp(31px, 4vw, 52px);
+    }
+    .cta-panel p {
+      max-width: 740px;
+      margin: 0;
+      color: rgba(255, 250, 244, .78);
+      font-size: 19px;
+      line-height: 1.42;
+    }
+    .cta-panel .button {
+      min-width: 260px;
+    }
+    .notice {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
+    }
+    .footer {
+      padding: 34px 0 48px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .footer__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      border-top: 1px solid rgba(33, 27, 25, .11);
+      padding-top: 22px;
+    }
+    .cookie-consent {
+      position: fixed;
+      left: 18px;
+      right: 18px;
+      bottom: 18px;
+      z-index: 70;
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 15px;
+      border: 1px solid rgba(33, 27, 25, .12);
+      border-radius: 22px;
+      background: rgba(255, 253, 249, .94);
+      box-shadow: 0 22px 60px rgba(72, 52, 45, .16);
+      backdrop-filter: blur(16px);
+    }
+    .cookie-consent.is-visible { display: flex; }
+    .cookie-consent p {
+      margin: 0;
+      color: var(--soft-ink);
+      font-size: 14px;
+      line-height: 1.42;
+    }
+    .cookie-consent strong {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--ink);
+      font-size: 15px;
+    }
+    .cookie-actions {
+      display: flex;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .cookie-button {
+      min-height: 42px;
+      padding: 11px 15px;
+      border: 0;
+      border-radius: 999px;
+      color: #fffaf5;
+      background: var(--wine);
+      font-weight: 850;
+      cursor: pointer;
+    }
+    .cookie-button--muted {
+      color: var(--soft-ink);
+      background: rgba(33, 27, 25, .08);
+    }
+    .floating-buy {
+      position: fixed;
+      left: 50%;
+      bottom: 16px;
+      z-index: 50;
+      display: none;
+      transform: translateX(-50%) translateY(18px);
+      width: min(354px, calc(100% - 28px));
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .2s ease, transform .2s ease;
+    }
+    .floating-buy.is-visible {
+      display: flex;
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 1040px) {
+      .hero__grid,
+      .doctor-grid,
+      .quote-band {
+        grid-template-columns: 1fr;
+      }
+      .hero__media {
+        min-height: 560px;
+        max-width: 620px;
+        margin-inline: auto;
+        width: 100%;
+      }
+      .hero-photo {
+        height: 560px;
+      }
+      .doctor-photo {
+        max-width: 520px;
+      }
+      .result-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .cta-panel {
+        grid-template-columns: 1fr;
+      }
+      .cta-panel .button {
+        width: fit-content;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .container {
+        width: min(100% - 28px, var(--max));
+      }
+      .nav__inner {
+        min-height: 64px;
+      }
+      .nav__links a:not(.nav__cta) {
+        display: none;
+      }
+      .brand__text span:first-child {
+        max-width: 150px;
+        white-space: normal;
+      }
+      .nav__cta {
+        display: none;
+      }
+      .hero {
+        padding: 34px 0 56px;
+      }
+      h1 {
+        font-size: clamp(40px, 12vw, 56px);
+      }
+      .lead {
+        font-size: 19px;
+      }
+      .hero__actions,
+      .proof-row,
+      .program,
+      .result-gallery {
+        grid-template-columns: 1fr;
+      }
+      .hero__actions {
+        display: grid;
+        align-items: stretch;
+      }
+      .button,
+      .price-pill {
+        width: 100%;
+      }
+      .proof-row {
+        display: grid;
+      }
+      .hero__media {
+        min-height: 500px;
+      }
+      .hero-photo {
+        height: 500px;
+        border-radius: 26px;
+      }
+      .hero-card {
+        right: 12px;
+        bottom: 14px;
+      }
+      .section {
+        padding: 58px 0;
+      }
+      .quote,
+      .reason-list,
+      .cta-panel {
+        padding: 24px;
+        border-radius: 24px;
+      }
+      .reason {
+        padding: 12px;
+      }
+      .doctor-copy p {
+        font-size: 18px;
+      }
+      .program-item {
+        padding: 18px;
+      }
+      .result-shot {
+        min-height: 420px;
+      }
+      .footer__inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+      .cookie-consent {
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        align-items: stretch;
+        flex-direction: column;
+        padding: 14px;
+      }
+      .cookie-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+      body {
+        padding-bottom: 82px;
+      }
+    }
+
+    @media (max-width: 430px) {
+      .brand__mark {
+        width: 38px;
+        height: 38px;
+        border-radius: 13px;
+      }
+      .brand__text span:first-child {
+        font-size: 13px;
+      }
+      .brand__text span:last-child {
+        font-size: 10px;
+      }
+      .eyebrow {
+        font-size: 11px;
+        letter-spacing: .06em;
+      }
+      .hero-photo {
+        height: 470px;
+      }
+      .hero-card {
+        width: calc(100% - 24px);
+      }
+      .price-pill {
+        justify-content: center;
+      }
+      .full-picture {
+        padding: 20px;
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav" aria-label="Навигация">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Марафон Гормональный живот 40+">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M5 13c2.3-5.1 11.7-5.1 14 0M8 8.5c2.1-1.8 5.9-1.8 8 0M9 18h6" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span>Гормональный живот</span>
+          <span>марафон 40+</span>
+        </span>
+      </a>
+      <div class="nav__links">
+        <a href="#why">Почему растёт</a>
+        <a href="#doctor">Автор</a>
+        <a href="#program">Что будет</a>
+        <a class="button nav__cta js-buy" href="https://monecle.com/buy/96297" data-content="nav_cta">Купить за 15 €</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div>
+          <p class="eyebrow">10 дней для женщины после 40</p>
+          <h1 id="hero-title">Марафон «Гормональный живот 40+»</h1>
+          <p class="lead">10 дней, чтобы понять, почему после 40 растёт живот, и начать уменьшать объёмы без голодовок, жёстких диет и изнуряющих тренировок.</p>
+          <div class="hero__actions">
+            <a class="button js-buy" href="https://monecle.com/buy/96297" data-content="hero_cta">
+              Купить марафон за 15 €
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <span class="price-pill"><strong>15 €</strong> полный доступ к марафону</span>
+          </div>
+          <div class="proof-row" aria-label="Ключевые особенности марафона">
+            <div class="proof"><b>10</b><span>дней понятных объяснений и шагов</span></div>
+            <div class="proof"><b>40+</b><span>фокус на перименопаузе и климаксе</span></div>
+            <div class="proof"><b>без</b><span>голодовок и изнуряющих тренировок</span></div>
+          </div>
+        </div>
+
+        <div class="hero__media" aria-label="Автор марафона">
+          <figure class="hero-photo">
+            <img src="assets/author-hero-red-sea.jpg" alt="Автор марафона у моря" />
+          </figure>
+          <div class="hero-card">
+            <p>Мягкий медицинский подход к теме, которую часто списывают только на «лишний вес».</p>
+            <strong>Разбираем живот через гормоны, сахар, стресс, сон и пищеварение.</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Почему растёт живот после 40?</p>
+          <h2 id="why-title">После 40 тело действительно может начать работать иначе</h2>
+          <p class="section__text">Женское тело постепенно входит в период гормональных изменений. И часто женщина говорит:</p>
+        </div>
+
+        <div class="quote-band">
+          <div class="quote">
+            <div class="quote__label">частая фраза на консультациях</div>
+            <blockquote>«Я ем почти так же, как раньше, но живот растёт».</blockquote>
+          </div>
+
+          <div>
+            <div class="reason-list" aria-label="С чем связан гормональный живот">
+              <div class="reason">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4v16M7 8h10M8 16h8" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg>
+                <span>гормональной перестройкой и снижением уровня эстрогенов;</span>
+              </div>
+              <div class="reason">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 15c4-8 8-8 12 0M7 19h10" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg>
+                <span>инсулинорезистентностью, скачками сахара, сладким и частыми перекусами;</span>
+              </div>
+              <div class="reason">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 12a5 5 0 0 1 10 0v6H7v-6Z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><path d="M9 8V6m6 2V6" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/></svg>
+                <span>хроническим стрессом, высоким кортизолом и недосыпом;</span>
+              </div>
+              <div class="reason">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 4c4 4 6 7 6 10a6 6 0 0 1-12 0c0-3 2-6 6-10Z" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round"/></svg>
+                <span>задержкой жидкости, вздутием и нарушением пищеварения.</span>
+              </div>
+            </div>
+            <p class="full-picture">На марафоне мы будем разбираться не только с питанием, а с полной картиной: гормоны, сахар, стресс, сон, кишечник, ужины.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="doctor" aria-labelledby="doctor-title">
+      <div class="container doctor-grid">
+        <figure class="doctor-photo">
+          <img src="assets/author-expert-balcony.jpg" alt="Автор марафона, врач-гинеколог и генетик" />
+        </figure>
+        <div class="doctor-copy">
+          <p class="eyebrow">От врача-гинеколога и генетика</p>
+          <h2 id="doctor-title">Медицинский взгляд на женское здоровье после 40</h2>
+          <p class="leadline">Проблема «гормонального живота» — это не только вопрос лишнего веса.</p>
+          <p>Марафон создан на основе медицинского подхода к женскому здоровью после 40 лет. Я смотрю на эту тему как на комплекс изменений, которые происходят в организме женщины в период перименопаузы и климакса.</p>
+          <p>Важно понимать: после 40 тело действительно может начать работать иначе. Поэтому мы не воюем с телом, а разбираемся, что именно влияет на объёмы.</p>
+          <div class="credentials" aria-label="Экспертность автора">
+            <span>врач-гинеколог</span>
+            <span>генетик</span>
+            <span>женское здоровье 40+</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white" id="program" aria-labelledby="program-title">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="eyebrow">Что будет на марафоне</p>
+          <h2 id="program-title">Понятные объяснения и практические шаги для обычной жизни</h2>
+          <p class="section__text">Без сложных схем и давления. Разбираем причины живота и привычки, которые помогают мягко уменьшать объёмы.</p>
+        </div>
+
+        <div class="program">
+          <div class="program-item"><div class="program-item__num">1</div><p>почему живот может расти после 40;</p></div>
+          <div class="program-item"><div class="program-item__num">2</div><p>как гормональные изменения влияют на талию;</p></div>
+          <div class="program-item"><div class="program-item__num">3</div><p>почему сладкое и частые перекусы мешают убирать живот;</p></div>
+          <div class="program-item"><div class="program-item__num">4</div><p>как стресс и недосып связаны с объёмами;</p></div>
+          <div class="program-item"><div class="program-item__num">5</div><p>почему белок важен для женщины 40+;</p></div>
+          <div class="program-item"><div class="program-item__num">6</div><p>как отличить жир от вздутия и отёчности;</p></div>
+          <div class="program-item"><div class="program-item__num">7</div><p>какие привычки помогают мягко уменьшать живот.</p></div>
+          <div class="program-item"><div class="program-item__num">8</div><p>как выстроить ужины, сон и режим без жёстких ограничений.</p></div>
+        </div>
+
+        <div class="result-gallery" aria-label="Фото автора с акцентом на форму и область живота">
+          <figure class="result-shot">
+            <img src="assets/author-belly-result-standing.jpg" alt="Автор у бассейна, видна область живота" />
+            <span>Акцент на форму и живот без экстремальных диет</span>
+          </figure>
+          <figure class="result-shot">
+            <img src="assets/author-belly-result-beach.jpg" alt="Автор на пляже, подтянутая область живота" />
+            <span>Тело 40+ можно поддерживать мягкими привычками</span>
+          </figure>
+          <figure class="result-shot">
+            <img src="assets/author-belly-result-pool.jpg" alt="Автор у бассейна, спокойный образ и область живота" />
+            <span>Работаем с причинами, а не только с калориями</span>
+          </figure>
+          <figure class="result-shot">
+            <img src="assets/author-belly-result-rocks.jpg" alt="Автор у моря, активная форма и область живота" />
+            <span>Питание, стресс, сон и гормональный фон в одной системе</span>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="buy" aria-labelledby="buy-title">
+      <div class="container">
+        <div class="cta-panel">
+          <div>
+            <h2 id="buy-title">Начните разбираться с животом спокойно и по-взрослому</h2>
+            <p>10 дней, чтобы увидеть полную картину: гормоны, сахар, стресс, сон, кишечник, ужины и ежедневные привычки. Стоимость участия — 15 €.</p>
+          </div>
+          <a class="button button--light js-buy" href="https://monecle.com/buy/96297" data-content="final_cta">
+            Купить марафон за 15 €
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+        <p class="notice">Информация на марафоне носит образовательный характер и не заменяет индивидуальную консультацию врача.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>Марафон «Гормональный живот 40+»</span>
+      <span>10 дней · женское здоровье после 40 · 15 €</span>
+    </div>
+  </footer>
+
+  <div class="cookie-consent" data-cookie-consent role="dialog" aria-live="polite" aria-label="Согласие на аналитику">
+    <p><strong>Можно использовать аналитику?</strong>Она помогает понять, какие блоки лендинга работают лучше. Данные собираются обезличенно через Google Analytics.</p>
+    <div class="cookie-actions">
+      <button class="cookie-button cookie-button--muted" type="button" data-cookie-reject>Не сейчас</button>
+      <button class="cookie-button" type="button" data-cookie-accept>Принять</button>
+    </div>
+  </div>
+
+  <a class="button floating-buy js-buy" href="https://monecle.com/buy/96297" data-content="mobile_cta">Купить за 15 €</a>
+
+  <script>
+    (function () {
+      var buyLinks = document.querySelectorAll('.js-buy');
+      var floatingBuy = document.querySelector('.floating-buy');
+      var consentBanner = document.querySelector('[data-cookie-consent]');
+      var acceptConsent = document.querySelector('[data-cookie-accept]');
+      var rejectConsent = document.querySelector('[data-cookie-reject]');
+      var consentKey = 'analyticsConsentHormonalBelly40';
+      var allowedParams = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var current = new URLSearchParams(window.location.search);
+
+      buyLinks.forEach(function (link) {
+        try {
+          var url = new URL(link.href);
+          var defaults = {
+            utm_source: 'landing',
+            utm_medium: 'site',
+            utm_campaign: window.siteConfig.campaign,
+            utm_content: link.getAttribute('data-content') || 'buy_button'
+          };
+
+          allowedParams.forEach(function (param) {
+            var value = current.get(param) || defaults[param];
+            if (value && !url.searchParams.has(param)) {
+              url.searchParams.set(param, value);
+            }
+          });
+          link.href = url.toString();
+        } catch (error) {}
+
+        link.addEventListener('click', function () {
+          if (typeof window.gtag === 'function' && window.analyticsLoaded) {
+            window.gtag('event', 'click_buy_marathon', {
+              event_category: 'cta',
+              event_label: link.textContent.trim().replace(/\s+/g, ' ')
+            });
+          }
+        });
+      });
+
+      function setConsentBannerVisible(visible) {
+        if (!consentBanner) return;
+        consentBanner.classList.toggle('is-visible', visible);
+      }
+
+      function storeConsent(value) {
+        try {
+          localStorage.setItem(consentKey, value);
+        } catch (error) {}
+      }
+
+      try {
+        var savedConsent = localStorage.getItem(consentKey);
+        setConsentBannerVisible(!savedConsent);
+      } catch (error) {
+        setConsentBannerVisible(true);
+      }
+
+      if (acceptConsent) {
+        acceptConsent.addEventListener('click', function () {
+          storeConsent('accepted');
+          if (typeof window.gtag === 'function') {
+            window.gtag('consent', 'update', {
+              analytics_storage: 'granted',
+              ad_storage: 'denied',
+              ad_user_data: 'denied',
+              ad_personalization: 'denied'
+            });
+          }
+          if (window.loadAnalytics) window.loadAnalytics();
+          setConsentBannerVisible(false);
+        });
+      }
+
+      if (rejectConsent) {
+        rejectConsent.addEventListener('click', function () {
+          storeConsent('rejected');
+          if (typeof window.gtag === 'function') {
+            window.gtag('consent', 'update', {
+              analytics_storage: 'denied',
+              ad_storage: 'denied',
+              ad_user_data: 'denied',
+              ad_personalization: 'denied'
+            });
+          }
+          setConsentBannerVisible(false);
+        });
+      }
+
+      function updateFloatingBuy() {
+        if (!floatingBuy) return;
+        var isMobile = window.matchMedia('(max-width: 760px)').matches;
+        var shouldShow = isMobile && window.scrollY > 620;
+        floatingBuy.classList.toggle('is-visible', shouldShow);
+      }
+
+      window.addEventListener('scroll', updateFloatingBuy, { passive: true });
+      window.addEventListener('resize', updateFloatingBuy);
+      updateFloatingBuy();
+    })();
+  </script>
+  <script>!window.jQuery && document.write('<s' + 'cript src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"><' + '/script>');</script>
+  <script src="//monecle.com/js/partners.js?uid=10194"></script>
+</body>
+</html>

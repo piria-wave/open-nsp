@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Старости нет — книга Елены Бахтиной</title>
+  <meta name="description" content="Книга врача-генетика и акушера-гинеколога с 25-летним стажем о питании, клеточном старении, гормонах, иммунитете, энергии и здоровье." />
+  <link rel="canonical" href="https://starosti-net-book.netlify.app/" />
+  <meta property="og:title" content="Старости нет — книга Елены Бахтиной" />
+  <meta property="og:description" content="Как питание влияет на клеточное старение, гормоны, иммунитет, внешний вид, энергию и здоровье." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://starosti-net-book.netlify.app/" />
+  <meta property="og:image" content="https://starosti-net-book.netlify.app/assets/book-cover.jpg" />
+  <meta property="og:image:alt" content="Обложка книги Старости нет Елены Бахтиной" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Старости нет — книга Елены Бахтиной" />
+  <meta name="twitter:description" content="Книга о питании, клеточном старении, гормонах, иммунитете, энергии и здоровье." />
+  <meta name="twitter:image" content="https://starosti-net-book.netlify.app/assets/book-cover.jpg" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230f766e'/%3E%3Cpath d='M18 42c10-1 18-6 25-20 2 13-3 22-14 25-6 1-10 0-11-5z' fill='%23fffaf4'/%3E%3Ccircle cx='22' cy='24' r='5' fill='%23f6c453'/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#0f766e" />
+  <style>
+    :root {
+      --bg: #fffaf4;
+      --bg-2: #f5fbf7;
+      --paper: rgba(255,255,255,.78);
+      --paper-solid: #ffffff;
+      --ink: #1b2624;
+      --muted: #66736f;
+      --green: #0f766e;
+      --green-dark: #075f58;
+      --green-soft: #dff4ed;
+      --rose: #d96e91;
+      --rose-soft: #ffe6ee;
+      --gold: #e7b653;
+      --line: rgba(20, 52, 48, .12);
+      --shadow: 0 22px 70px rgba(18, 74, 68, .14);
+      --radius: 28px;
+      --max: 1160px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(255, 219, 230, .85), transparent 36rem),
+        radial-gradient(circle at 85% 10%, rgba(211, 245, 233, .9), transparent 35rem),
+        linear-gradient(180deg, #fffaf4 0%, #f7fbf8 52%, #fffaf4 100%);
+      overflow-x: hidden;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    figure { margin: 0; }
+
+    .container { width: min(var(--max), calc(100% - 34px)); margin: 0 auto; }
+
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(16px);
+      background: rgba(255, 250, 244, .78);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      height: 70px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 18px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 850; letter-spacing: -.02em; }
+    .brand-mark {
+      width: 38px; height: 38px; border-radius: 13px;
+      background: linear-gradient(135deg, var(--green), #8bcaa6 72%, #f7d98b);
+      box-shadow: 0 12px 32px rgba(15,118,110,.22);
+    }
+    .nav { display: flex; align-items: center; gap: 18px; color: var(--muted); font-size: 14px; }
+    .nav a { text-decoration: none; white-space: nowrap; }
+    .nav a:hover { color: var(--green); }
+
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 50px; padding: 15px 22px;
+      border-radius: 999px; border: 0;
+      background: linear-gradient(135deg, var(--green), #0fa185);
+      color: #fff; text-decoration: none; font-weight: 800;
+      box-shadow: 0 15px 40px rgba(15,118,110,.24);
+      transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+      cursor: pointer;
+    }
+    .button:hover { transform: translateY(-2px); box-shadow: 0 20px 48px rgba(15,118,110,.32); filter: saturate(1.05); }
+    .button.secondary { background: #fff; color: var(--green-dark); border: 1px solid rgba(15,118,110,.22); box-shadow: none; }
+    .button.rose { background: linear-gradient(135deg, #c84d79, #e78ea9); box-shadow: 0 15px 40px rgba(217,110,145,.22); }
+
+    .hero { padding: 64px 0 38px; position: relative; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 46px; align-items: center; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 8px 13px; border-radius: 999px;
+      background: rgba(255,255,255,.72); border: 1px solid var(--line);
+      color: var(--green-dark); font-weight: 750; font-size: 14px;
+      box-shadow: 0 12px 38px rgba(20,52,48,.08);
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 7px rgba(231,182,83,.18); }
+    h1 { margin: 22px 0 18px; font-size: clamp(44px, 7vw, 88px); line-height: .92; letter-spacing: -.07em; }
+    h1 span { display: block; color: var(--green); }
+    .subtitle { font-size: clamp(18px, 2.3vw, 25px); line-height: 1.42; color: #32433f; max-width: 690px; margin: 0 0 24px; }
+    .lead { font-size: 17px; line-height: 1.72; color: var(--muted); max-width: 680px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; align-items: center; }
+    .hero-note { color: var(--muted); font-size: 14px; }
+
+    .hero-card {
+      position: relative;
+      border-radius: 38px;
+      padding: 18px;
+      background: linear-gradient(145deg, rgba(255,255,255,.85), rgba(255,255,255,.43));
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(255,255,255,.78);
+      isolation: isolate;
+    }
+    .hero-card:before {
+      content: ""; position: absolute; inset: -22px -18px auto auto; width: 190px; height: 190px;
+      background: radial-gradient(circle, rgba(217,110,145,.26), transparent 68%);
+      z-index: -1;
+    }
+    .book-cover {
+      border-radius: 30px;
+      width: 100%;
+      aspect-ratio: 4 / 5.25;
+      object-fit: cover;
+      box-shadow: 0 26px 70px rgba(31, 65, 62, .2);
+    }
+    .cover-badge {
+      position: absolute; right: 28px; bottom: 28px;
+      width: 150px; min-height: 150px; border-radius: 50%;
+      display: grid; place-items: center; text-align: center;
+      color: #fff; font-weight: 850; line-height: 1.1;
+      background: linear-gradient(135deg, rgba(15,118,110,.92), rgba(217,110,145,.9));
+      box-shadow: 0 18px 48px rgba(15,118,110,.26);
+      padding: 20px;
+    }
+
+    .proof-row {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px;
+      margin: 22px auto 0;
+    }
+    .proof {
+      background: rgba(255,255,255,.68); border: 1px solid var(--line); border-radius: 22px;
+      padding: 18px;
+      box-shadow: 0 16px 38px rgba(20,52,48,.06);
+    }
+    .proof strong { display: block; font-size: 26px; letter-spacing: -.04em; color: var(--green-dark); }
+    .proof span { display: block; margin-top: 6px; color: var(--muted); font-size: 14px; line-height: 1.35; }
+
+    section { padding: 74px 0; }
+    .section-head { max-width: 780px; margin-bottom: 30px; }
+    .kicker { color: var(--rose); font-weight: 850; text-transform: uppercase; letter-spacing: .12em; font-size: 12px; }
+    h2 { margin: 10px 0 14px; font-size: clamp(32px, 4vw, 54px); line-height: 1.02; letter-spacing: -.055em; }
+    .section-head p, .big-text { color: var(--muted); font-size: 18px; line-height: 1.75; margin: 0; }
+
+    .panel {
+      background: var(--paper);
+      border: 1px solid rgba(255,255,255,.8);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      backdrop-filter: blur(12px);
+    }
+    .panel-pad { padding: clamp(24px, 4vw, 42px); }
+
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: start; }
+    .text-card {
+      border-radius: 25px; background: rgba(255,255,255,.72); border: 1px solid var(--line);
+      padding: 26px;
+      height: 100%;
+    }
+    .text-card h3 { margin: 0 0 12px; font-size: 24px; letter-spacing: -.035em; }
+    .text-card p { color: var(--muted); line-height: 1.7; margin: 0; }
+
+    .list { display: grid; gap: 12px; margin: 22px 0 0; padding: 0; list-style: none; }
+    .list li {
+      position: relative;
+      padding: 15px 16px 15px 46px;
+      background: rgba(255,255,255,.66);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      color: #314541;
+      line-height: 1.45;
+    }
+    .list li:before {
+      content: ""; position: absolute; left: 16px; top: 17px; width: 16px; height: 16px;
+      border-radius: 50%; background: var(--green-soft); border: 5px solid var(--green);
+    }
+
+    .idea {
+      background:
+        linear-gradient(135deg, rgba(15,118,110,.93), rgba(15,92,85,.96)),
+        radial-gradient(circle at 82% 12%, rgba(255,255,255,.18), transparent 22rem);
+      color: #fff;
+      border-radius: 36px;
+      padding: clamp(28px, 5vw, 54px);
+      box-shadow: 0 28px 80px rgba(15,92,85,.26);
+    }
+    .idea h2 { color: #fff; margin-top: 0; }
+    .idea p { color: rgba(255,255,255,.82); font-size: 19px; line-height: 1.78; max-width: 920px; }
+    .idea .quote {
+      margin-top: 24px; padding: 24px; border-radius: 24px;
+      background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.16);
+      font-size: 24px; line-height: 1.35; font-weight: 800;
+    }
+
+    .difference-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .diff {
+      padding: 24px; border-radius: 24px;
+      background: rgba(255,255,255,.75); border: 1px solid var(--line);
+      min-height: 150px;
+    }
+    .diff b { color: var(--green-dark); }
+    .diff p { color: var(--muted); line-height: 1.62; margin: 10px 0 0; }
+
+    .author { display: grid; grid-template-columns: .85fr 1.15fr; gap: 28px; align-items: stretch; }
+    .author-photo {
+      border-radius: var(--radius);
+      background: linear-gradient(135deg, var(--rose-soft), var(--green-soft));
+      padding: 22px;
+      min-height: 330px;
+      display: flex; align-items: center; justify-content: center;
+      text-align: center;
+    }
+    .author-photo img { max-height: 420px; object-fit: contain; filter: drop-shadow(0 22px 35px rgba(38,60,57,.2)); }
+    .author-copy { padding: clamp(24px, 4vw, 42px); }
+    .author-copy p { color: var(--muted); line-height: 1.76; font-size: 17px; }
+
+    .chapters { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .chapter {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: rgba(255,255,255,.72);
+      min-height: 118px;
+    }
+    .chapter .num { color: var(--rose); font-weight: 900; font-size: 13px; letter-spacing: .08em; }
+    .chapter h3 { margin: 9px 0 0; font-size: 18px; line-height: 1.25; letter-spacing: -.025em; }
+
+    .results-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .result-card {
+      display: grid; grid-template-columns: minmax(240px, .95fr) 1fr;
+      overflow: hidden; border-radius: 24px; background: #fff;
+      border: 1px solid var(--line); box-shadow: 0 18px 48px rgba(20,52,48,.08);
+    }
+    .result-card figcaption { margin: 0; align-self: center; }
+    .result-card img {
+      width: 100%; height: 100%; min-height: 260px; object-fit: contain;
+      background: linear-gradient(135deg, var(--green-soft), var(--rose-soft));
+    }
+    .result-card strong { display: block; padding: 20px 20px 0; color: var(--ink); letter-spacing: -.02em; }
+    .result-card p { margin: 0; padding: 14px 20px 20px; color: var(--muted); font-size: 15px; line-height: 1.55; }
+    .trust-points {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+      margin: 0 0 18px; padding: 0; list-style: none;
+    }
+    .trust-points li {
+      border-radius: 20px; border: 1px solid var(--line);
+      background: rgba(255,255,255,.7);
+      padding: 16px 18px; color: #314541; line-height: 1.45;
+      box-shadow: 0 12px 34px rgba(20,52,48,.05);
+    }
+    .trust-points b { display: block; color: var(--green-dark); margin-bottom: 4px; }
+
+    .buy { position: relative; }
+    .pricing { display: grid; grid-template-columns: minmax(0, 760px); gap: 18px; align-items: stretch; }
+    .price-card {
+      position: relative; overflow: hidden;
+      background: rgba(255,255,255,.86); border: 1px solid var(--line);
+      border-radius: 30px; padding: 30px;
+      box-shadow: var(--shadow);
+      display: flex; flex-direction: column; gap: 18px;
+    }
+    .price-card.featured { border-color: rgba(15,118,110,.32); }
+    .label {
+      display: inline-flex; width: fit-content; padding: 7px 12px; border-radius: 999px;
+      font-weight: 850; font-size: 13px; color: var(--green-dark); background: var(--green-soft);
+    }
+    .price-card.audio .label { color: #9e335b; background: var(--rose-soft); }
+    .price-card h3 { font-size: 27px; line-height: 1.1; letter-spacing: -.04em; margin: 0; }
+    .price { font-size: clamp(30px, 5vw, 44px); font-weight: 900; letter-spacing: -.04em; color: var(--green-dark); line-height: 1.15; }
+    .price-card.audio .price { color: #ba426f; }
+    .price small { font-size: 18px; font-weight: 800; letter-spacing: 0; }
+    .features { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; color: #40534f; }
+    .features li { padding-left: 27px; position: relative; line-height: 1.45; }
+    .features li:before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--green); font-weight: 900; }
+    .price-card.audio .features li:before { color: var(--rose); }
+    .payment-actions { display: grid; gap: 10px; margin-top: auto; }
+    .payment-actions .button { width: 100%; }
+    .buy-note { color: var(--muted); font-size: 14px; line-height: 1.55; }
+    .buy-note a { color: var(--green-dark); font-weight: 800; }
+
+
+    .payment-modal {
+      position: fixed; inset: 0; z-index: 120;
+      display: none; align-items: center; justify-content: center; padding: 18px;
+    }
+    body.payment-modal-open { overflow: hidden; }
+    .payment-modal.is-open { display: flex; }
+    .payment-modal__backdrop {
+      position: absolute; inset: 0; background: rgba(20,38,35,.58); backdrop-filter: blur(5px);
+    }
+    .payment-modal__dialog {
+      position: relative; z-index: 1; width: min(680px, 100%);
+      max-height: min(760px, calc(100vh - 36px)); overflow-y: auto; padding: 28px;
+      border: 1px solid rgba(255,255,255,.8); border-radius: 28px;
+      background: #fffdf9; box-shadow: 0 28px 90px rgba(20,52,48,.3);
+    }
+    .payment-modal__head { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; }
+    .payment-modal__head h2 { margin: 8px 0 6px; font-size: clamp(30px, 5vw, 44px); }
+    .payment-modal__tariff { margin: 0; color: var(--muted); font-weight: 800; line-height: 1.45; }
+    .payment-modal__close {
+      flex: 0 0 46px; width: 46px; height: 46px; display: grid; place-items: center;
+      border: 0; border-radius: 50%; background: #eef1ef; color: var(--ink);
+      font-size: 30px; line-height: 1; cursor: pointer;
+    }
+    .payment-modal__close:hover { background: #e3e9e6; }
+    .payment-modal__close:focus-visible, .payment-region:focus-visible, .payment-option:focus-visible {
+      outline: 3px solid rgba(15,118,110,.32); outline-offset: 3px;
+    }
+    .payment-modal__note { margin: 20px 0 18px; color: var(--muted); line-height: 1.6; }
+    .payment-regions {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 16px;
+    }
+    .payment-region {
+      min-height: 46px; padding: 10px 12px; border: 1px solid var(--line);
+      border-radius: 12px; background: #fff; color: var(--ink); font: inherit;
+      font-weight: 850; cursor: pointer;
+    }
+    .payment-region.is-active {
+      border-color: rgba(15,118,110,.45); background: var(--green-soft); color: var(--green-dark);
+    }
+    .payment-panel { display: grid; gap: 10px; }
+    .payment-option {
+      display: grid; grid-template-columns: 34px minmax(0, 1fr) 22px; align-items: center; gap: 12px;
+      min-height: 78px; padding: 15px 18px; border: 1px solid rgba(15,118,110,.2);
+      border-radius: 14px; background: linear-gradient(135deg, #0f8fc5, #12a9d8);
+      color: #fff; text-decoration: none; box-shadow: 0 14px 34px rgba(15,143,197,.2);
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .payment-option::before {
+      content: ""; width: 24px; height: 16px; border: 2px solid currentColor;
+      border-radius: 3px; box-shadow: inset 0 4px 0 rgba(255,255,255,.28);
+    }
+    .payment-option::after { content: "→"; font-size: 22px; font-weight: 900; }
+    .payment-option:hover { transform: translateY(-2px); box-shadow: 0 18px 40px rgba(15,143,197,.28); }
+    .payment-option strong { display: block; font-size: 17px; }
+    .payment-option span { display: block; margin-top: 3px; color: rgba(255,255,255,.84); font-size: 14px; line-height: 1.4; }
+    .payment-panel[hidden] { display: none; }
+
+    .faq { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    details { background: rgba(255,255,255,.72); border: 1px solid var(--line); border-radius: 22px; padding: 18px 20px; }
+    summary { cursor: pointer; font-weight: 850; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    details p { color: var(--muted); line-height: 1.65; margin-bottom: 0; }
+
+    .footer { padding: 40px 0 86px; color: var(--muted); font-size: 14px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 18px; border-top: 1px solid var(--line); padding-top: 24px; }
+
+    .mobile-cta {
+      display: none;
+      position: fixed; left: 12px; right: 12px; bottom: 12px; z-index: 50;
+      padding: 10px; border-radius: 24px; background: rgba(255,255,255,.88);
+      backdrop-filter: blur(14px); border: 1px solid var(--line); box-shadow: 0 18px 52px rgba(20,52,48,.16);
+    }
+    .mobile-cta-inner { display: grid; grid-template-columns: 1fr; gap: 8px; }
+    .mobile-cta .button { width: 100%; min-height: 46px; padding: 13px 14px; white-space: nowrap; }
+
+    .cookie-consent {
+      position: fixed; left: 18px; right: 18px; bottom: 18px; z-index: 80;
+      display: none; align-items: center; justify-content: space-between; gap: 18px;
+      max-width: 920px; margin: 0 auto; padding: 16px;
+      border: 1px solid var(--line); border-radius: 24px;
+      background: rgba(255,255,255,.94); backdrop-filter: blur(16px);
+      box-shadow: 0 22px 70px rgba(20,52,48,.18);
+    }
+    .cookie-consent.is-visible { display: flex; }
+    .cookie-consent p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+    .cookie-consent strong { display: block; color: var(--ink); margin-bottom: 3px; }
+    .cookie-actions { display: flex; gap: 8px; flex-shrink: 0; }
+    .cookie-actions .button { min-height: 44px; padding: 12px 16px; box-shadow: none; }
+
+    @media (max-width: 980px) {
+      .hero-grid, .two-col, .author, .pricing { grid-template-columns: 1fr; }
+      .proof-row { grid-template-columns: repeat(2, 1fr); }
+      .results-grid { grid-template-columns: 1fr; }
+      .chapters, .difference-grid { grid-template-columns: repeat(2, 1fr); }
+      .topbar-inner { height: auto; padding: 12px 0; flex-wrap: wrap; }
+      .nav {
+        order: 3; width: 100%;
+        overflow-x: auto; padding-bottom: 2px;
+        gap: 8px; scrollbar-width: none;
+      }
+      .nav::-webkit-scrollbar { display: none; }
+      .nav a {
+        padding: 9px 12px; border-radius: 999px;
+        background: rgba(255,255,255,.72); border: 1px solid var(--line);
+        color: var(--green-dark); font-weight: 750;
+      }
+      .hero { padding-top: 42px; }
+      .hero-card { max-width: 560px; margin: 0 auto; }
+    }
+
+    @media (max-width: 480px) {
+      .payment-modal { padding: 10px; }
+      .payment-modal__dialog { max-height: calc(100vh - 20px); padding: 18px; border-radius: 20px; }
+      .payment-modal__head { gap: 10px; }
+      .payment-modal__head h2 { font-size: 28px; }
+      .payment-modal__close { flex-basis: 40px; width: 40px; height: 40px; font-size: 26px; }
+      .payment-region { min-height: 42px; padding: 8px 4px; font-size: 13px; }
+      .payment-option { padding: 14px; }
+    }
+
+    @media (max-width: 640px) {
+      .container { width: min(var(--max), calc(100% - 24px)); }
+      .topbar-inner { height: auto; min-height: 62px; }
+      .brand span { font-size: 14px; }
+      .nav { order: 2; }
+      .hero { padding: 30px 0 20px; }
+      .hero-grid { gap: 22px; }
+      .hero-card { max-width: 300px; padding: 10px; order: 2; }
+      .hero-card:before { right: 0; }
+      .book-cover {
+        max-height: 390px;
+        object-fit: contain;
+        background: linear-gradient(135deg, var(--green-soft), var(--rose-soft));
+        border-radius: 24px;
+      }
+      h1 { font-size: clamp(44px, 14vw, 62px); }
+      .subtitle { font-size: 18px; }
+      .hero-actions .button.secondary { display: none; }
+      .proof-row, .chapters, .difference-grid, .results-grid, .faq { grid-template-columns: 1fr; }
+      .trust-points { grid-template-columns: 1fr; }
+      .cover-badge { width: 88px; min-height: 88px; right: 14px; bottom: 14px; font-size: 11px; padding: 12px; }
+      section { padding: 48px 0; }
+      .panel-pad, .price-card { padding: 22px; }
+      .result-card img { height: auto; max-height: none; }
+      .result-card { grid-template-columns: 1fr; }
+      .result-card img { width: 100%; min-height: 0; }
+      .topbar .button.secondary { display: none; }
+      .mobile-cta-inner { grid-template-columns: 1fr; }
+      .footer-inner { flex-direction: column; }
+      main { padding-bottom: 92px; }
+      .mobile-cta { display: block; }
+      .cookie-consent {
+        bottom: 86px; flex-direction: column; align-items: stretch;
+        padding: 14px; border-radius: 22px;
+      }
+      .cookie-actions { display: grid; grid-template-columns: 1fr 1fr; }
+      .footer { padding-bottom: 104px; }
+    }
+  </style>
+
+  <script>
+    // Вставьте ID GA4 вида G-XXXXXXXXXX, если нужна Google Analytics.
+    window.siteConfig = {
+      gaMeasurementId: 'G-JDYJNLNZX7',
+      campaign: 'starosti_net_book',
+      links: {
+        rub: 'https://monecle.com/buy/92168',
+        eur: 'https://monecle.com/buy/71185',
+        uah: 'https://secure.wayforpay.com/button/be85339ef57e0'
+      }
+    };
+
+    window.loadAnalytics = function() {
+      var id = window.siteConfig.gaMeasurementId;
+      if (!id) return;
+      if (window.gtag) return;
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){ dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', id);
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+      document.head.appendChild(s);
+    };
+
+    (function() {
+      try {
+        if (localStorage.getItem('analyticsConsent') === 'accepted') {
+          window.loadAnalytics();
+        }
+      } catch (error) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand"><span class="brand-mark"></span><span>Старости нет</span></div>
+      <nav class="nav" aria-label="Главная навигация">
+        <a href="#about">О книге</a>
+        <a href="#inside">Что внутри</a>
+        <a href="#results">Результаты</a>
+        <a href="#buy">Купить</a>
+      </nav>
+      <a class="button secondary" href="#buy">Купить книгу</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span>Книга-тренинг для осознанного здоровья</div>
+          <h1>Старости <span>нет</span></h1>
+          <p class="subtitle">или как оставить своего доктора без работы</p>
+          <p class="lead">Книга врача-генетика и акушера-гинеколога с 25-летним стажем о том, как питание влияет на клеточное старение, гормоны, иммунитет, внешний вид, энергию и здоровье.</p>
+          <div class="hero-actions">
+            <a class="button js-buy" href="#buy" data-product="scroll" data-content="hero_main">Получить книгу</a>
+            <a class="button secondary" href="#about">Узнать подробнее</a>
+          </div>
+          <p class="hero-note">Электронная книга и аудиокнига в подарок. С сопровождением врача в чате.</p>
+        </div>
+        <div class="hero-card">
+          <img class="book-cover" src="assets/book-cover.jpg" width="964" height="1280" fetchpriority="high" decoding="async" alt="Обложка книги Старости нет" />
+          <div class="cover-badge">70 стран<br>3 языка<br>7 лет</div>
+        </div>
+      </div>
+
+      <div class="container proof-row" aria-label="Факты о книге">
+        <div class="proof"><strong>70</strong><span>стран, где читают книгу</span></div>
+        <div class="proof"><strong>3</strong><span>языка перевода</span></div>
+        <div class="proof"><strong>7 лет</strong><span>покупают каждый день без рекламы</span></div>
+        <div class="proof"><strong>300+</strong><span>страниц книги-тренинга</span></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">О чём эта книга</div>
+          <h2>Не про диеты. Про то, как работает ваш организм.</h2>
+          <p>Это не очередной список «что можно, а что нельзя». Книга помогает увидеть связь между питанием, энергией, весом, восстановлением, внешним видом и качеством жизни.</p>
+        </div>
+        <div class="two-col">
+          <div class="text-card">
+            <h3>Почему еда — это не всегда питание</h3>
+            <p>Вы узнаете, почему «полезная еда» может не усваиваться, как недостаток белка влияет на тело, почему может не уходить вес, откуда появляются отёки и почему после еды клонит в сон.</p>
+          </div>
+          <div class="text-card">
+            <h3>Почему тело стареет быстрее, чем должно</h3>
+            <p>Книга простыми словами объясняет, как вода, сахар, перекусы, соки, фрукты, алкоголь, углеводы и дефициты могут незаметно раскачивать обмен веществ и восстановление.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container panel">
+        <div class="panel-pad">
+          <div class="section-head">
+            <div class="kicker">Для кого</div>
+            <h2>Эта книга для вас, если вы хотите понимать тело без мифов и фанатизма.</h2>
+          </div>
+          <ul class="list">
+            <li>чувствуете, что организм стал быстрее уставать;</li>
+            <li>замечаете отёки, лишний вес, нестабильный аппетит или тягу к сладкому;</li>
+            <li>хотите понять, почему привычные диеты не работают;</li>
+            <li>не хотите мириться с фразой «ну что вы хотите, годы идут»;</li>
+            <li>устали от противоречивых советов из интернета;</li>
+            <li>хотите понимать, что происходит внутри тела;</li>
+            <li>хотите сохранить энергию, ясность, лёгкость и качество жизни;</li>
+            <li>ищете не волшебную таблетку, а понятную систему.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container idea">
+        <h2>Главная идея книги</h2>
+        <p>Старение начинается не с морщин. Оно начинается тогда, когда клетки недополучают строительный материал, вода не работает как транспорт, пища не усваивается, сахарные качели расшатывают обмен, а тело вынуждено выживать вместо того, чтобы восстанавливаться.</p>
+        <p>Книга объясняет, как питание влияет на клеточное старение, гормоны, иммунитет, внешний вид, энергию и здоровье — и что можно изменить в ежедневных привычках.</p>
+        <div class="quote">Вы начинаете понимать не только то, что происходит с телом, но и что можно делать иначе.</div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Почему отличается</div>
+          <h2>Написана врачом, но не для врачей.</h2>
+        </div>
+        <div class="difference-grid">
+          <div class="diff"><b>Без запугивания</b><p>Спокойное объяснение причин, а не давление страхом и диагнозами.</p></div>
+          <div class="diff"><b>Без сложной терминологии</b><p>Автор объясняет так, будто разговаривает с вами на кухне: понятно и по делу.</p></div>
+          <div class="diff"><b>Без модных диет</b><p>Не «ешьте меньше и двигайтесь больше», а понимание того, как тело устроено.</p></div>
+          <div class="diff"><b>Без фанатизма</b><p>Система, которую можно внедрять в обычную жизнь без крайностей.</p></div>
+          <div class="diff"><b>С медицинской глубиной</b><p>Питание рассматривается через клетки, гормоны, иммунитет и восстановление.</p></div>
+          <div class="diff"><b>С практическим фокусом</b><p>Вы понимаете не только «что делать», но и «почему именно так».</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="author">
+      <div class="container panel author">
+        <div class="author-photo"><img src="assets/author-photo.jpg" width="964" height="1280" loading="lazy" decoding="async" alt="Книга Старости нет" /></div>
+        <div class="author-copy">
+          <div class="kicker">Автор</div>
+          <h2>Елена Бахтина</h2>
+          <p>Автор книги — врач-генетик, акушер-гинеколог с 25-летним стажем.</p>
+          <p>За годы практики я увидела, что многие проблемы начинаются задолго до диагноза: в питании, дефицитах, нарушениях обмена, хроническом недовосстановлении и незнании базовых законов работы организма.</p>
+          <p>Поэтому появилась книга, которая помогает человеку стать грамотнее в отношении собственного тела — не просто лечить последствия, а понимать причины и вовремя менять то, что зависит от него самого.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="inside">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Что внутри</div>
+          <h2>12 глав, которые собирают питание и здоровье в понятную систему.</h2>
+          <p>Книга построена как тренинг: с объяснениями, вопросами, домашними заданиями и практической перестройкой привычек.</p>
+        </div>
+        <div class="chapters">
+          <article class="chapter"><div class="num">Глава 1</div><h3>Отличается ли еда от питания?</h3></article>
+          <article class="chapter"><div class="num">Глава 2</div><h3>Почему люди отказываются от мяса?</h3></article>
+          <article class="chapter"><div class="num">Глава 3</div><h3>Какой белок есть?</h3></article>
+          <article class="chapter"><div class="num">Глава 4</div><h3>Перестройка завтрака, анализы, замеры</h3></article>
+          <article class="chapter"><div class="num">Глава 5</div><h3>Вопросы, сомнения, возражения</h3></article>
+          <article class="chapter"><div class="num">Глава 6</div><h3>Расчёт рациона</h3></article>
+          <article class="chapter"><div class="num">Глава 7</div><h3>Гликемический индекс, углеводы, фрукты, алкоголь, сахар</h3></article>
+          <article class="chapter"><div class="num">Глава 8</div><h3>Домашнее задание на неделю</h3></article>
+          <article class="chapter"><div class="num">Глава 9</div><h3>Вопросы, сомнения, возражения</h3></article>
+          <article class="chapter"><div class="num">Глава 10</div><h3>Аллергии, аутоиммунные процессы и онкориски</h3></article>
+          <article class="chapter"><div class="num">Глава 11</div><h3>Вода как эликсир молодости и здоровья</h3></article>
+          <article class="chapter"><div class="num">Глава 12</div><h3>Секретная глава о закислении и балансе</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="results">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Результаты и доверие</div>
+          <h2>Когда меняется питание и понимание тела — меняется качество жизни.</h2>
+          <p>Книга помогает собрать разрозненные знания о питании, гормонах, энергии и возрасте в понятную систему заботы о себе. Ниже — не обещание одинакового эффекта для всех, а примеры направлений, в которых читатель начинает действовать осознаннее.</p>
+        </div>
+        <ul class="trust-points" aria-label="Что усиливает доверие к материалам книги">
+          <li><b>Медицинская оптика</b>Автор объясняет питание через клетки, гормоны, иммунитет и восстановление, без модных крайностей.</li>
+          <li><b>Практическая система</b>Материал собран в логику 100 дней, чтобы не просто читать, а постепенно внедрять.</li>
+          <li><b>Аккуратные обещания</b>Результат зависит от исходного состояния, регулярности и индивидуальных особенностей.</li>
+        </ul>
+        <div class="results-grid">
+          <figure class="result-card"><img src="assets/inside-photo.jpg" width="1096" height="799" loading="lazy" decoding="async" alt="Разворот материалов книги и рабочие заметки" /><figcaption><strong>Понимание причин</strong><p>Читатель видит, почему питание, сон, дефициты и стресс связаны с самочувствием.</p></figcaption></figure>
+          <figure class="result-card"><img src="assets/wellness-photo.jpg" width="940" height="815" loading="lazy" decoding="async" alt="Женщина в спокойной wellness-атмосфере" /><figcaption><strong>Больше устойчивости</strong><p>Фокус смещается с краткой диеты на регулярную поддержку организма и энергии.</p></figcaption></figure>
+          <figure class="result-card"><img src="assets/reader-photo.jpg" width="1086" height="845" loading="lazy" decoding="async" alt="Читательница изучает материалы книги" /><figcaption><strong>Понятный план</strong><p>Вместо разрозненных советов появляется последовательность шагов на каждый день.</p></figcaption></figure>
+          <figure class="result-card"><img src="assets/result-photo.jpg" width="874" height="827" loading="lazy" decoding="async" alt="Иллюстрация постепенных изменений во внешнем виде и самочувствии" /><figcaption><strong>Бережные изменения</strong><p>Результаты не обещаются как гарантия, но система помогает двигаться без хаоса.</p></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="buy" class="buy">
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Купить книгу</div>
+          <h2>Книга-тренинг и аудиокнига в подарок</h2>
+          <p>Выберите удобную валюту оплаты. После покупки вы получите электронную книгу и аудиоверсию, чтобы читать или слушать в комфортном формате.</p>
+        </div>
+        <div class="pricing">
+          <article class="price-card featured">
+            <span class="label">Полный комплект</span>
+            <h3>Книга-тренинг «Старости нет»</h3>
+            <div class="price">2800 ₽ / 29 € / 1500 ₴</div>
+            <ul class="features">
+              <li>Электронная книга-тренинг более 300 страниц</li>
+              <li>Аудиокнига в подарок</li>
+              <li>100 дней тренинга</li>
+              <li>Личное сопровождение врача в чате</li>
+            </ul>
+            <div class="payment-actions">
+              <button class="button" type="button" data-payment-open aria-haspopup="dialog">Купить</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div class="kicker">Коротко</div>
+          <h2>Частые вопросы</h2>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>Это книга про похудение?</summary>
+            <p>Не только. Вес — часть темы, но книга шире: питание, усвоение, вода, белок, углеводы, энергия, восстановление, клеточное старение и качество жизни.</p>
+          </details>
+          <details>
+            <summary>Нужна медицинская подготовка?</summary>
+            <p>Нет. Книга написана простым языком, без перегруза терминологией, но с медицинской логикой и глубиной.</p>
+          </details>
+          <details>
+            <summary>Как я получу аудиокнигу?</summary>
+            <p>Аудиокнига входит в комплект как подарок. Доступ к электронной и аудиоверсии вы получите после покупки.</p>
+          </details>
+          <details>
+            <summary>Это заменяет консультацию врача?</summary>
+            <p>Нет. Материалы носят образовательный характер и не заменяют диагностику, лечение или индивидуальную консультацию специалиста.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="mobile-cta">
+    <div class="mobile-cta-inner">
+      <button class="button" type="button" data-payment-open aria-haspopup="dialog">Купить книгу</button>
+    </div>
+  </div>
+
+  <div class="payment-modal" data-payment-modal aria-hidden="true">
+    <div class="payment-modal__backdrop" data-payment-close></div>
+    <section class="payment-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="payment-modal-title" aria-describedby="payment-modal-note" tabindex="-1">
+      <div class="payment-modal__head">
+        <div>
+          <div class="kicker">Оплата</div>
+          <h2 id="payment-modal-title">Выберите регион оплаты</h2>
+          <p class="payment-modal__tariff">Книга-тренинг «Старости нет» · 2800 ₽ / 29 € / 1500 ₴</p>
+        </div>
+        <button class="payment-modal__close" type="button" data-payment-close aria-label="Закрыть окно оплаты">×</button>
+      </div>
+      <p class="payment-modal__note" id="payment-modal-note">Выберите регион, чтобы перейти к подходящему способу оплаты.</p>
+      <div class="payment-regions" role="tablist" aria-label="Регион оплаты">
+        <button class="payment-region is-active" type="button" role="tab" aria-selected="true" data-payment-region="ru">Россия</button>
+        <button class="payment-region" type="button" role="tab" aria-selected="false" data-payment-region="eu">Европа</button>
+        <button class="payment-region" type="button" role="tab" aria-selected="false" data-payment-region="ua">Украина</button>
+      </div>
+      <div class="payment-panels">
+        <div class="payment-panel" data-payment-panel="ru" role="tabpanel">
+          <a class="payment-option js-buy" data-product="book" data-content="payment_rub" data-payment-currency="rub" href="https://monecle.com/buy/92168" target="_blank" rel="noopener noreferrer">
+            <span><strong>Monocle</strong><span>Оплата из России · 2800 ₽</span></span>
+          </a>
+        </div>
+        <div class="payment-panel" data-payment-panel="eu" role="tabpanel" hidden>
+          <a class="payment-option js-buy" data-product="book" data-content="payment_eur" data-payment-currency="eur" href="https://monecle.com/buy/71185" target="_blank" rel="noopener noreferrer">
+            <span><strong>Monocle</strong><span>Оплата из Европы · 29 €</span></span>
+          </a>
+        </div>
+        <div class="payment-panel" data-payment-panel="ua" role="tabpanel" hidden>
+          <a class="payment-option js-buy" data-product="book" data-content="payment_uah" data-payment-currency="uah" href="https://secure.wayforpay.com/button/be85339ef57e0" target="_blank" rel="noopener noreferrer">
+            <span><strong>WayForPay</strong><span>Оплата из Украины · 1500 ₴</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="cookie-consent" data-cookie-consent role="dialog" aria-live="polite" aria-label="Согласие на аналитику">
+    <p><strong>Можно использовать аналитику?</strong>Мы собираем только обезличенную статистику посещений и кликов, чтобы понимать, какие блоки сайта работают лучше.</p>
+    <div class="cookie-actions">
+      <button class="button secondary" type="button" data-cookie-decline>Не сейчас</button>
+      <button class="button" type="button" data-cookie-accept>Принять</button>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© Старости нет. Книга Елены Бахтиной.</div>
+      <div>Материалы сайта не являются медицинской консультацией.</div>
+    </div>
+  </footer>
+
+  <script>
+    function buildTrackedUrl(baseUrl, content, product) {
+      var url = new URL(baseUrl, window.location.href);
+      var current = new URLSearchParams(window.location.search);
+      var defaults = {
+        utm_source: 'landing',
+        utm_medium: 'site',
+        utm_campaign: window.siteConfig.campaign,
+        utm_content: content || product || 'buy_button'
+      };
+      ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach(function(key) {
+        if (current.get(key)) url.searchParams.set(key, current.get(key));
+        else if (defaults[key]) url.searchParams.set(key, defaults[key]);
+      });
+      if (product) url.searchParams.set('product', product);
+      return url.toString();
+    }
+
+    document.querySelectorAll('a.js-buy').forEach(function(link) {
+      var product = link.dataset.product || 'book';
+      var content = link.dataset.content || 'buy_button';
+      if (product !== 'scroll') {
+        link.href = buildTrackedUrl(link.href, content, product);
+      }
+      link.addEventListener('click', function() {
+        if (window.gtag) {
+          var eventName = product === 'scroll' ? 'click_scroll_to_buy' : (product === 'audio' ? 'click_buy_audio' : 'click_buy_book');
+          window.gtag('event', eventName, {
+            event_category: product === 'scroll' ? 'navigation_click' : 'purchase_click',
+            event_label: content,
+            product: product
+          });
+        }
+      });
+    });
+
+
+    (function() {
+      var modal = document.querySelector('[data-payment-modal]');
+      var dialog = modal && modal.querySelector('.payment-modal__dialog');
+      var openers = document.querySelectorAll('[data-payment-open]');
+      var closers = document.querySelectorAll('[data-payment-close]');
+      var regions = document.querySelectorAll('[data-payment-region]');
+      var panels = document.querySelectorAll('[data-payment-panel]');
+      var lastFocused = null;
+
+      function setRegion(region) {
+        regions.forEach(function(button) {
+          var active = button.getAttribute('data-payment-region') === region;
+          button.classList.toggle('is-active', active);
+          button.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        panels.forEach(function(panel) {
+          panel.hidden = panel.getAttribute('data-payment-panel') !== region;
+        });
+      }
+
+      function openModal() {
+        if (!modal) return;
+        lastFocused = document.activeElement;
+        setRegion('ru');
+        modal.classList.add('is-open');
+        modal.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('payment-modal-open');
+        if (dialog) dialog.focus();
+        if (window.gtag) {
+          window.gtag('event', 'open_payment_dialog', {
+            event_category: 'purchase_click',
+            event_label: 'book'
+          });
+        }
+      }
+
+      function closeModal() {
+        if (!modal) return;
+        modal.classList.remove('is-open');
+        modal.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('payment-modal-open');
+        if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+      }
+
+      openers.forEach(function(button) {
+        button.addEventListener('click', openModal);
+      });
+      closers.forEach(function(button) {
+        button.addEventListener('click', closeModal);
+      });
+      regions.forEach(function(button) {
+        button.addEventListener('click', function() {
+          setRegion(button.getAttribute('data-payment-region'));
+        });
+      });
+      document.addEventListener('keydown', function(event) {
+        if (event.key === 'Escape' && modal && modal.classList.contains('is-open')) closeModal();
+      });
+    })();
+
+    (function() {
+      var banner = document.querySelector('[data-cookie-consent]');
+      var accept = document.querySelector('[data-cookie-accept]');
+      var decline = document.querySelector('[data-cookie-decline]');
+      var storageKey = 'analyticsConsent';
+
+      function getConsent() {
+        try { return localStorage.getItem(storageKey); }
+        catch (error) { return null; }
+      }
+
+      function setConsent(value) {
+        try { localStorage.setItem(storageKey, value); }
+        catch (error) {}
+      }
+
+      function hideBanner() {
+        if (banner) banner.classList.remove('is-visible');
+      }
+
+      if (!banner || getConsent()) return;
+      banner.classList.add('is-visible');
+
+      if (accept) {
+        accept.addEventListener('click', function() {
+          setConsent('accepted');
+          hideBanner();
+          if (window.loadAnalytics) window.loadAnalytics();
+        });
+      }
+
+      if (decline) {
+        decline.addEventListener('click', function() {
+          setConsent('declined');
+          hideBanner();
+        });
+      }
+    })();
+  </script>
+  <script>!window.jQuery && document.write('<s' + 'cript src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"><' + '/script>');</script>
+  <script src="//monecle.com/js/partners.js?uid=10194"></script>
+</body>
+</html>

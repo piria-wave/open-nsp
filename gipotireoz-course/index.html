@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Скорая помощь щитовидной железе | Елена Бахтина</title>
+  <meta name="description" content="Авторский курс врача-генетика Елены Бахтиной о гипотиреозе, АИТ, щитовидной железе, весе, стрессе и самочувствии." />
+  <link rel="canonical" href="https://gipotireoz-course.netlify.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Скорая помощь щитовидной железе" />
+  <meta property="og:description" content="Пять занятий о гипотиреозе, АИТ, щитовидной железе, питании, стрессе и последовательной поддержке организма." />
+  <meta property="og:image" content="https://gipotireoz-course.netlify.app/assets/elena-hero.jpg" />
+  <meta property="og:url" content="https://gipotireoz-course.netlify.app/" />
+  <meta name="theme-color" content="#173f34" />
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+    var analyticsId = 'G-V7W3FRYV1C';
+    window.loadAnalytics = function() {
+      if (!analyticsId || document.querySelector('script[data-analytics-loader]')) return;
+      var script = document.createElement('script');
+      script.async = true;
+      script.dataset.analyticsLoader = 'true';
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(analyticsId);
+      document.head.appendChild(script);
+      gtag('js', new Date());
+      gtag('config', 'G-V7W3FRYV1C');
+      gtag('consent', 'update', { analytics_storage: 'granted' });
+    };
+  </script>
+  <style>
+    :root {
+      --ink: #1d2925;
+      --muted: #60706a;
+      --forest: #173f34;
+      --forest-deep: #102f27;
+      --sage: #dce9e2;
+      --mint: #eef6f2;
+      --white: #ffffff;
+      --red: #df493f;
+      --red-dark: #c83d34;
+      --line: rgba(29, 41, 37, .14);
+      --shadow: 0 18px 45px rgba(23, 63, 52, .13);
+      --container: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--white);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.58;
+      letter-spacing: 0;
+    }
+    body.menu-open { overflow: hidden; }
+    img { display: block; max-width: 100%; }
+    button, a { font: inherit; }
+    a { color: inherit; }
+    .container { width: min(var(--container), calc(100% - 40px)); margin: 0 auto; }
+    .skip-link {
+      position: fixed;
+      top: 10px;
+      left: 10px;
+      z-index: 100;
+      padding: 10px 14px;
+      color: var(--white);
+      background: var(--forest-deep);
+      transform: translateY(-160%);
+    }
+    .skip-link:focus { transform: translateY(0); }
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--red);
+      font-size: 13px;
+      font-weight: 850;
+      text-transform: uppercase;
+      letter-spacing: 0;
+    }
+    h1, h2, h3 { margin: 0; line-height: 1.06; letter-spacing: 0; }
+    h1 { max-width: 820px; font-size: clamp(42px, 6.3vw, 80px); }
+    h2 { font-size: clamp(34px, 4.5vw, 58px); }
+    h3 { font-size: clamp(22px, 2.4vw, 30px); }
+    p { margin: 0; }
+    .section { padding: 96px 0; }
+    .section-head { max-width: 780px; margin-bottom: 48px; }
+    .section-head p:last-child { margin-top: 18px; color: var(--muted); font-size: 19px; }
+
+    .site-nav {
+      position: absolute;
+      inset: 0 0 auto;
+      z-index: 20;
+      color: var(--white);
+      border-bottom: 1px solid rgba(255, 255, 255, .2);
+    }
+    .nav-inner {
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 800; }
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, .5);
+      border-radius: 50%;
+      font-size: 13px;
+    }
+    .nav-links { display: flex; align-items: center; gap: 28px; }
+    .nav-links a { color: rgba(255, 255, 255, .88); text-decoration: none; font-size: 15px; font-weight: 700; }
+    .nav-links a:hover { color: var(--white); }
+
+    .hero {
+      position: relative;
+      min-height: min(760px, calc(100svh - 64px));
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      color: var(--white);
+      background: var(--forest-deep);
+    }
+    .hero > img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 62% 42%;
+    }
+    .hero::after { content: ""; position: absolute; inset: 0; background: rgba(10, 31, 25, .64); }
+    .hero-content { position: relative; z-index: 2; max-width: 850px; padding: 126px 0 76px; }
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 24px;
+      font-size: 14px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+    .hero-kicker::before { content: ""; width: 36px; height: 3px; background: var(--red); }
+    .hero-subtitle { max-width: 760px; margin-top: 22px; font-size: clamp(21px, 2.6vw, 31px); line-height: 1.3; font-weight: 680; }
+    .hero-author { max-width: 700px; margin-top: 20px; color: rgba(255, 255, 255, .8); font-size: 17px; }
+    .button {
+      min-height: 54px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 22px;
+      border: 0;
+      border-radius: 6px;
+      color: var(--white);
+      background: var(--red);
+      text-decoration: none;
+      font-weight: 820;
+      cursor: pointer;
+      transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
+    }
+    .button:hover { transform: translateY(-2px); background: var(--red-dark); box-shadow: 0 16px 32px rgba(200, 61, 52, .3); }
+    .button:focus-visible, .nav-links a:focus-visible { outline: 3px solid #ffffff; outline-offset: 4px; }
+    .hero .button { margin-top: 30px; }
+    .button svg { width: 19px; height: 19px; }
+
+    .about-band { border-bottom: 1px solid var(--line); }
+    .about-grid { display: grid; grid-template-columns: .82fr 1.18fr; gap: 80px; align-items: start; }
+    .about-lead { position: sticky; top: 28px; }
+    .about-lead p:last-child { margin-top: 22px; color: var(--muted); font-size: 20px; }
+    .program-list { border-top: 1px solid var(--line); }
+    .program-item {
+      display: grid;
+      grid-template-columns: 66px 1fr;
+      gap: 22px;
+      padding: 30px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .program-number {
+      width: 50px;
+      height: 50px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      color: var(--white);
+      background: var(--forest);
+      font-weight: 850;
+    }
+    .program-item h3 { font-size: 24px; }
+    .program-item p { margin-top: 12px; color: var(--muted); }
+
+    .results { color: var(--white); background: var(--forest); }
+    .results-grid { display: grid; grid-template-columns: .75fr 1.25fr; gap: 80px; align-items: start; }
+    .results h2 { max-width: 440px; }
+    .result-list { display: grid; gap: 0; border-top: 1px solid rgba(255, 255, 255, .24); }
+    .result-item {
+      display: grid;
+      grid-template-columns: 30px 1fr;
+      gap: 16px;
+      padding: 20px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, .24);
+    }
+    .result-item svg { width: 24px; height: 24px; color: #8bd2ad; margin-top: 2px; }
+
+    .reviews { padding: 72px 0; background: var(--white); }
+    .reviews .section-head { max-width: 680px; margin: 0 auto 32px; text-align: center; }
+    .reviews .section-head h2 { font-size: clamp(30px, 3.4vw, 44px); }
+    .reviews .section-head p:last-child { margin-top: 12px; font-size: 17px; }
+    .review-gallery {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+    .review-card {
+      min-width: 0;
+      padding: 0;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--ink);
+      background: var(--white);
+      text-align: left;
+      cursor: zoom-in;
+      box-shadow: 0 10px 28px rgba(23, 63, 52, .08);
+      transition: transform .18s ease, border-color .18s ease, box-shadow .18s ease;
+    }
+    .review-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(23, 63, 52, .34);
+      box-shadow: 0 18px 38px rgba(23, 63, 52, .14);
+    }
+    .review-card:focus-visible { outline: 3px solid rgba(223, 73, 63, .42); outline-offset: 4px; }
+    .review-card--wide { grid-column: auto; }
+    .review-card__image {
+      height: 340px;
+      overflow: hidden;
+      background: #f1f3f2;
+    }
+    .review-card--wide .review-card__image { height: 340px; }
+    .review-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top;
+    }
+    .review-card--wide img {
+      object-position: center 72%;
+      transform: scale(1.45);
+    }
+    .review-card__footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 64px;
+      padding: 14px 16px;
+      border-top: 1px solid var(--line);
+      font-size: 15px;
+      font-weight: 820;
+    }
+    .review-card__footer svg { flex: 0 0 auto; width: 22px; height: 22px; color: var(--red); }
+    .reviews-note { max-width: 760px; margin: 22px auto 0; color: var(--muted); font-size: 14px; text-align: center; }
+
+    body.review-lightbox-open { overflow: hidden; }
+    .review-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: grid;
+      place-items: center;
+      padding: 18px;
+    }
+    .review-lightbox[hidden] { display: none; }
+    .review-lightbox__backdrop { position: absolute; inset: 0; border: 0; background: rgba(8, 18, 15, .82); cursor: zoom-out; }
+    .review-lightbox__dialog {
+      position: relative;
+      z-index: 1;
+      width: min(1120px, 100%);
+      height: min(900px, calc(100svh - 36px));
+      display: grid;
+      place-items: center;
+      padding: 56px 18px 18px;
+      border-radius: 8px;
+      background: #f1f3f2;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, .42);
+      outline: none;
+    }
+    .review-lightbox__dialog img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+    .review-lightbox__close {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 40px;
+      height: 40px;
+      display: grid;
+      place-items: center;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      color: var(--white);
+      background: var(--forest-deep);
+      cursor: pointer;
+    }
+    .review-lightbox__close svg { width: 22px; height: 22px; }
+
+    .formats { background: var(--mint); }
+    .formats .section-head { margin-inline: auto; text-align: center; }
+    .tariffs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
+    .tariff {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      padding: 30px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      box-shadow: 0 12px 30px rgba(23, 63, 52, .08);
+    }
+    .tariff--featured { color: var(--white); background: var(--forest); border-color: var(--forest); box-shadow: var(--shadow); }
+    .tariff-label { color: var(--red); font-size: 14px; font-weight: 850; text-transform: uppercase; }
+    .tariff--featured .tariff-label { color: #a9e0c2; }
+    .tariff h3 { margin-top: 10px; }
+    .tariff-price { margin-top: 18px; font-size: clamp(31px, 3.2vw, 43px); line-height: 1; font-weight: 900; white-space: nowrap; }
+    .tariff-description { min-height: 82px; margin-top: 20px; color: var(--muted); }
+    .tariff--featured .tariff-description { color: rgba(255, 255, 255, .72); }
+    .tariff-list { display: grid; gap: 12px; margin: 24px 0 30px; padding: 24px 0 0; border-top: 1px solid var(--line); list-style: none; }
+    .tariff--featured .tariff-list { border-color: rgba(255, 255, 255, .2); }
+    .tariff-list li { position: relative; padding-left: 25px; font-size: 15.5px; }
+    .tariff-list li::before { content: ""; position: absolute; left: 0; top: .56em; width: 8px; height: 8px; border-radius: 50%; background: var(--red); }
+    .tariff-action { margin-top: auto; }
+    .button--payment {
+      width: 100%;
+      min-height: 58px;
+      text-align: center;
+    }
+    .tariff--featured .button--payment { color: var(--forest-deep); background: var(--white); }
+    .tariff--featured .button--payment:hover { color: var(--white); background: var(--red); }
+
+    .medical-note { padding: 28px 0; color: #5f322e; background: #fff0ee; border-top: 1px solid rgba(223, 73, 63, .18); border-bottom: 1px solid rgba(223, 73, 63, .18); }
+    .medical-note .container { display: flex; align-items: flex-start; gap: 16px; }
+    .medical-note svg { flex: 0 0 auto; width: 25px; height: 25px; margin-top: 2px; color: var(--red-dark); }
+    .medical-note strong { display: block; margin-bottom: 4px; }
+
+    footer { padding: 38px 0 110px; color: rgba(255, 255, 255, .7); background: var(--forest-deep); font-size: 14px; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 30px; }
+    .footer-inner strong { color: var(--white); }
+
+    .cookie-consent {
+      position: fixed;
+      left: 18px;
+      bottom: 18px;
+      z-index: 80;
+      width: min(440px, calc(100% - 36px));
+      display: none;
+      gap: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .97);
+      box-shadow: var(--shadow);
+    }
+    .cookie-consent.is-visible { display: grid; }
+    .cookie-consent p { color: var(--muted); font-size: 14px; }
+    .cookie-consent strong { color: var(--ink); }
+    .cookie-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .cookie-button { min-height: 44px; border: 0; border-radius: 6px; color: var(--white); background: var(--forest); font-weight: 800; cursor: pointer; }
+    .cookie-button--muted { color: var(--ink); background: #edf0ee; }
+
+    .mobile-cta {
+      position: fixed;
+      inset: auto 12px 12px;
+      z-index: 50;
+      display: none;
+      padding: 8px;
+      border: 1px solid rgba(23, 63, 52, .16);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .95);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+    }
+    .mobile-cta .button { width: 100%; min-height: 50px; }
+
+    @media (max-width: 980px) {
+      .section { padding: 76px 0; }
+      .nav-links a:not(.nav-cta) { display: none; }
+      .about-grid, .results-grid { grid-template-columns: 1fr; gap: 42px; }
+      .about-lead { position: static; }
+      .review-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .review-card--wide { grid-column: 1 / -1; }
+      .tariffs { grid-template-columns: 1fr; max-width: 680px; margin: 0 auto; }
+      .tariff-description { min-height: 0; }
+    }
+
+    @media (max-width: 620px) {
+      body { font-size: 16px; }
+      .container { width: min(100% - 28px, var(--container)); }
+      .section { padding: 58px 0; }
+      .site-nav .nav-cta { display: none; }
+      .nav-inner { min-height: 62px; }
+      .brand span:last-child { font-size: 14px; }
+      .hero { min-height: calc(100svh - 58px); align-items: flex-end; }
+      .hero > img { object-position: 58% 35%; }
+      .hero::after { background: rgba(10, 31, 25, .7); }
+      .hero-content { padding: 106px 0 58px; }
+      h1 { font-size: clamp(38px, 12vw, 55px); }
+      h2 { font-size: clamp(31px, 9.5vw, 43px); }
+      .hero-subtitle { font-size: 21px; }
+      .hero-author { font-size: 15px; }
+      .hero .button { width: 100%; }
+      .section-head { margin-bottom: 34px; }
+      .review-gallery { grid-template-columns: 1fr; gap: 14px; }
+      .review-card--wide { grid-column: auto; }
+      .review-card__image,
+      .review-card--wide .review-card__image { height: min(320px, 90vw); }
+      .review-card--wide img { object-position: center 72%; }
+      .review-lightbox { padding: 8px; }
+      .review-lightbox__dialog { height: calc(100svh - 16px); padding: 54px 8px 8px; }
+      .program-item { grid-template-columns: 44px 1fr; gap: 14px; padding: 24px 0; }
+      .program-number { width: 40px; height: 40px; font-size: 14px; }
+      .program-item h3 { font-size: 21px; }
+      .tariff { padding: 24px; }
+      .tariff-price { font-size: 34px; }
+      .medical-note .container { gap: 12px; }
+      .footer-inner { display: grid; }
+      .mobile-cta { display: block; }
+      .cookie-consent { left: 12px; right: 12px; bottom: 82px; width: auto; }
+      footer { padding-bottom: 118px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+    @media print { .site-nav, .mobile-cta, .cookie-consent { display: none !important; } }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <nav class="site-nav" aria-label="Основная навигация">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Скорая помощь щитовидной железе">
+        <span class="brand-mark">NSP</span>
+        <span>Курс Елены Бахтиной</span>
+      </a>
+      <div class="nav-links">
+        <a href="#about">О программе</a>
+        <a href="#results">Результаты</a>
+        <a href="#reviews">Отзывы</a>
+        <a class="nav-cta" href="#formats">Форматы участия</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" aria-labelledby="hero-title">
+    <img src="assets/elena-hero.jpg" width="960" height="1280" alt="Елена Бахтина, врач-генетик и автор курса" />
+    <div class="container">
+      <div class="hero-content">
+        <p class="hero-kicker">Авторский курс врача-генетика</p>
+        <h1 id="hero-title">Скорая помощь щитовидной железе</h1>
+        <p class="hero-subtitle">Как улучшить самочувствие при гипотиреозе, похудеть и «слезть» от гормонов</p>
+        <p class="hero-author">Курс Елены Бахтиной, основанный на практическом опыте работы более чем с 1 000 пациентов с заболеваниями щитовидной железы.</p>
+        <a class="button" href="#formats">
+          Выбрать формат участия
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section about-band" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-lead">
+          <p class="eyebrow">О программе</p>
+          <h2 id="about-title">Пять шагов к пониманию щитовидной железы</h2>
+          <p>От основных показателей и симптомов до связи пищеварения, стресса, питания и веса с вашим состоянием.</p>
+        </div>
+
+        <div class="program-list">
+          <article class="program-item">
+            <span class="program-number">01</span>
+            <div><h3>Блок 1. Как работает щитовидная железа</h3><p>Разберётесь, какую роль играют гормоны щитовидной железы, какие показатели важно контролировать и что может влиять на её работу.</p></div>
+          </article>
+          <article class="program-item">
+            <span class="program-number">02</span>
+            <div><h3>Блок 2. Симптомы гипотиреоза, даже если анализы «в норме»</h3><p>Поймёте, почему могут сохраняться усталость, сонливость, отёки, набор веса и ощущение нехватки энергии — и на что ещё стоит обратить внимание.</p></div>
+          </article>
+          <article class="program-item">
+            <span class="program-number">03</span>
+            <div><h3>Блок 3. Аутоиммунный тиреоидит и состояние ЖКТ</h3><p>Узнаете, как пищеварение, питание и образ жизни связаны с самочувствием при АИТ, что могут означать антитела и какие действия стоит обсуждать со специалистом.</p></div>
+          </article>
+          <article class="program-item">
+            <span class="program-number">04</span>
+            <div><h3>Урок 4. Гипертиреоз, узловой и диффузный зоб</h3><p>Разберёте особенности различных состояний щитовидной железы и принципы комплексной поддержки организма.</p></div>
+          </article>
+          <article class="program-item">
+            <span class="program-number">05</span>
+            <div><h3>Урок 5. Щитовидная железа и хронический стресс</h3><p>Поймёте, как длительное напряжение и недостаток восстановления отражаются на самочувствии, сне, аппетите и уровне энергии. Получите рекомендации по питанию и поддержке нервной системы.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section results" id="results" aria-labelledby="results-title">
+      <div class="container results-grid">
+        <div><p class="eyebrow">После курса</p><h2 id="results-title">В результате курса вы:</h2></div>
+        <div class="result-list">
+          <div class="result-item"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6" /></svg><span>лучше поймёте причины своего состояния;</span></div>
+          <div class="result-item"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6" /></svg><span>научитесь ориентироваться в симптомах и основных показателях;</span></div>
+          <div class="result-item"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6" /></svg><span>увидите связь между щитовидной железой, питанием, пищеварением, стрессом и весом;</span></div>
+          <div class="result-item"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6" /></svg><span>получите последовательную программу действий;</span></div>
+          <div class="result-item"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6" /></svg><span>сможете предметнее обсуждать с врачом обследование и гормональную терапию.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Практический опыт</p>
+          <h2 id="reviews-title">Отзывы и результаты участников</h2>
+          <p>Нажмите на изображение, чтобы открыть оригинал и прочитать его полностью.</p>
+        </div>
+        <div class="review-gallery">
+          <button class="review-card" type="button" data-review-open data-review-src="assets/review-thyroid-ultrasound.jpg" data-review-alt="Результат ультразвукового исследования щитовидной железы" aria-haspopup="dialog">
+            <span class="review-card__image"><img src="assets/review-thyroid-ultrasound.jpg" width="1310" height="1776" alt="Превью результата ультразвукового исследования щитовидной железы" /></span>
+            <span class="review-card__footer">Результат обследования<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <button class="review-card" type="button" data-review-open data-review-src="assets/review-thyroid-energy.jpg" data-review-alt="Отзыв об изменениях самочувствия и показателей щитовидной железы" aria-haspopup="dialog">
+            <span class="review-card__image"><img src="assets/review-thyroid-energy.jpg" width="1264" height="1596" alt="Превью отзыва об изменениях самочувствия и показателей щитовидной железы" /></span>
+            <span class="review-card__footer">Отзыв о самочувствии<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <button class="review-card review-card--wide" type="button" data-review-open data-review-src="assets/review-thyroid-lab-results.jpg" data-review-alt="Отзыв с динамикой лабораторных показателей щитовидной железы" aria-haspopup="dialog">
+            <span class="review-card__image"><img src="assets/review-thyroid-lab-results.jpg" width="1296" height="1920" alt="Превью отзыва с динамикой лабораторных показателей щитовидной железы" /></span>
+            <span class="review-card__footer">Динамика лабораторных показателей<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></svg></span>
+          </button>
+        </div>
+        <p class="reviews-note">Отзывы отражают личный опыт участников. Результаты индивидуальны и зависят от исходного состояния, наблюдения врача и соблюдения рекомендаций.</p>
+      </div>
+    </section>
+
+    <section class="section formats" id="formats" aria-labelledby="formats-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Выберите свой темп</p>
+          <h2 id="formats-title">Три формата участия</h2>
+          <p>От самостоятельного прохождения до длительной работы со специалистом.</p>
+        </div>
+
+        <div class="tariffs">
+          <article class="tariff">
+            <p class="tariff-label">Формат 1</p>
+            <h3>Самостоятельный</h3>
+            <p class="tariff-price">2 990 ₽</p>
+            <p class="tariff-description">Подойдёт тем, кто хочет изучить программу в удобном темпе и получить понятный план самостоятельной работы.</p>
+            <ul class="tariff-list">
+              <li>пять блоков в записи;</li>
+              <li>полная программа курса;</li>
+              <li>практические рекомендации;</li>
+              <li>Zoom-встреча с Еленой Бахтиной.</li>
+            </ul>
+            <div class="tariff-action">
+              <a class="button button--payment" data-payment-link data-tariff="self" href="https://monecle.com/buy/54411" target="_blank" rel="noopener noreferrer">Пройти курс самостоятельно</a>
+            </div>
+          </article>
+
+          <article class="tariff tariff--featured">
+            <p class="tariff-label">Формат 2</p>
+            <h3>Индивидуальный</h3>
+            <p class="tariff-price">18 500 ₽</p>
+            <p class="tariff-description">Личная работа со специалистом и ежедневная обратная связь в течение месяца.</p>
+            <ul class="tariff-list">
+              <li>пять блоков курса;</li>
+              <li>один месяц ежедневного сопровождения специалиста;</li>
+              <li>две личные консультации;</li>
+              <li>разбор предоставленных анализов;</li>
+              <li>ответы на вопросы и ежедневная обратная связь;</li>
+              <li>наблюдение за динамикой;</li>
+              <li>корректировка индивидуального плана в пределах программы.</li>
+            </ul>
+            <div class="tariff-action">
+              <a class="button button--payment" data-payment-link data-tariff="individual" href="https://monecle.com/buy/97644" target="_blank" rel="noopener noreferrer">Получить индивидуальное сопровождение</a>
+            </div>
+          </article>
+
+          <article class="tariff">
+            <p class="tariff-label">Формат 3</p>
+            <h3>Персональное сопровождение</h3>
+            <p class="tariff-price">61 000 ₽</p>
+            <p class="tariff-description">Шесть месяцев наблюдения с регулярными видеоконсультациями и разбором динамики.</p>
+            <ul class="tariff-list">
+              <li>пять блоков курса;</li>
+              <li>сопровождение в течение шести месяцев;</li>
+              <li>12 видеоконсультаций с Еленой Бахтиной;</li>
+              <li>разбор состояния и динамики;</li>
+              <li>рекомендации по дальнейшим действиям;</li>
+              <li>помощь в подготовке вопросов для обсуждения с опытным специалистом.</li>
+            </ul>
+            <div class="tariff-action">
+              <a class="button button--payment" data-payment-link data-tariff="doctor-support" href="https://monecle.com/buy/97645" target="_blank" rel="noopener noreferrer">Выбрать персональное сопровождение</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <aside class="medical-note" aria-label="Важная медицинская информация">
+      <div class="container">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v4m0 4h.01" /><path d="M10.3 3.7 2.2 18a2 2 0 0 0 1.7 3h16.2a2 2 0 0 0 1.7-3L13.7 3.7a2 2 0 0 0-3.4 0Z" /></svg>
+        <p><strong>Важно</strong>Отменять или изменять гормональную терапию можно только совместно с лечащим врачом. Курс носит информационный характер и не заменяет диагностику, лечение или индивидуальную консультацию специалиста.</p>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p><strong>Скорая помощь щитовидной железе</strong><br />Авторский курс Елены Бахтиной</p>
+      <p>Материалы предназначены для взрослых и носят информационный характер.</p>
+    </div>
+  </footer>
+
+  <div class="cookie-consent" data-cookie-consent role="dialog" aria-live="polite" aria-label="Согласие на аналитику">
+    <p><strong>Мы используем аналитику.</strong> Собираем обезличенную статистику посещений, чтобы понимать, какие разделы страницы полезнее.</p>
+    <div class="cookie-actions">
+      <button class="cookie-button cookie-button--muted" type="button" data-cookie-decline>Не сейчас</button>
+      <button class="cookie-button" type="button" data-cookie-accept>Принять</button>
+    </div>
+  </div>
+
+  <div class="mobile-cta" aria-label="Быстрый переход к форматам участия">
+    <a class="button" href="#formats">Выбрать формат участия</a>
+  </div>
+
+  <div class="review-lightbox" data-review-dialog aria-hidden="true" hidden>
+    <button class="review-lightbox__backdrop" type="button" data-review-close aria-label="Закрыть просмотр отзыва"></button>
+    <section class="review-lightbox__dialog" role="dialog" aria-modal="true" aria-label="Полноразмерный отзыв" tabindex="-1">
+      <button class="review-lightbox__close" type="button" data-review-close aria-label="Закрыть просмотр отзыва">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12" /></svg>
+      </button>
+      <img data-review-full src="" alt="" />
+    </section>
+  </div>
+
+  <script>
+    (function () {
+      var consentBanner = document.querySelector('[data-cookie-consent]');
+      var acceptConsent = document.querySelector('[data-cookie-accept]');
+      var declineConsent = document.querySelector('[data-cookie-decline]');
+      var consentKey = 'analyticsConsentGipotireozCourse';
+      var allowedParams = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var currentParams = new URLSearchParams(window.location.search);
+      var reviewDialog = document.querySelector('[data-review-dialog]');
+      var reviewDialogPanel = reviewDialog ? reviewDialog.querySelector('[role="dialog"]') : null;
+      var reviewFullImage = document.querySelector('[data-review-full]');
+      var reviewOpeners = document.querySelectorAll('[data-review-open]');
+      var reviewClosers = document.querySelectorAll('[data-review-close]');
+      var lastReviewTrigger = null;
+
+      function openReview(trigger) {
+        if (!reviewDialog || !reviewFullImage) return;
+        lastReviewTrigger = trigger;
+        reviewFullImage.src = trigger.getAttribute('data-review-src') || '';
+        reviewFullImage.alt = trigger.getAttribute('data-review-alt') || 'Отзыв участника';
+        reviewDialog.hidden = false;
+        reviewDialog.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('review-lightbox-open');
+        setTimeout(function () {
+          if (reviewDialogPanel) reviewDialogPanel.focus();
+        }, 0);
+      }
+
+      function closeReview() {
+        if (!reviewDialog) return;
+        reviewDialog.hidden = true;
+        reviewDialog.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('review-lightbox-open');
+        if (reviewFullImage) reviewFullImage.src = '';
+        if (lastReviewTrigger) lastReviewTrigger.focus();
+      }
+
+      reviewOpeners.forEach(function (button) {
+        button.addEventListener('click', function () { openReview(button); });
+      });
+      reviewClosers.forEach(function (button) {
+        button.addEventListener('click', closeReview);
+      });
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && reviewDialog && !reviewDialog.hidden) closeReview();
+      });
+
+      document.querySelectorAll('[data-payment-link]').forEach(function (link) {
+        var url = new URL(link.href, window.location.href);
+        allowedParams.forEach(function (name) {
+          var value = currentParams.get(name);
+          if (value) url.searchParams.set(name, value);
+        });
+        if (!url.searchParams.has('utm_source')) url.searchParams.set('utm_source', 'landing');
+        if (!url.searchParams.has('utm_medium')) url.searchParams.set('utm_medium', 'site');
+        if (!url.searchParams.has('utm_campaign')) url.searchParams.set('utm_campaign', 'gipotireoz_course');
+        link.href = url.toString();
+      });
+
+      function saveConsent(value) {
+        try { localStorage.setItem(consentKey, value); } catch (error) {}
+      }
+      function hideConsent() {
+        if (consentBanner) consentBanner.classList.remove('is-visible');
+      }
+      if (acceptConsent) {
+        acceptConsent.addEventListener('click', function () {
+          saveConsent('accepted');
+          window.loadAnalytics();
+          hideConsent();
+        });
+      }
+      if (declineConsent) {
+        declineConsent.addEventListener('click', function () {
+          saveConsent('declined');
+          hideConsent();
+        });
+      }
+
+      var storedConsent = null;
+      try { storedConsent = localStorage.getItem('analyticsConsentGipotireozCourse'); } catch (error) {}
+      if (storedConsent === 'accepted') {
+        window.loadAnalytics();
+      } else if (!storedConsent && consentBanner) {
+        consentBanner.classList.add('is-visible');
+      }
+    }());
+  </script>
+  <script src="//monecle.com/js/partners.js?uid=10194"></script>
+</body>
+</html>

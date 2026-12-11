@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NSP с врачом Еленой Бахтиной</title>
+  <meta name="description" content="Витамины NSP с сопровождением врача Елены Бахтиной: чат, ответы на вопросы, разбор анализов и еженедельные Zoom-встречи." />
+  <link rel="canonical" href="https://nsp-vrach.netlify.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="NSP с врачом Еленой Бахтиной" />
+  <meta property="og:description" content="Заказывайте витамины NSP и получайте сопровождение врача: чат, ответы на вопросы, разбор анализов и Zoom-встречи." />
+  <meta property="og:image" content="https://nsp-vrach.netlify.app/assets/elena-doctor.jpg" />
+  <meta property="og:url" content="https://nsp-vrach.netlify.app/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script>
+    var analyticsId = 'G-XYYRVJ4VNP';
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+    window.loadAnalytics = function() {
+      if (!analyticsId || document.querySelector('script[data-analytics-loader]')) return;
+      var script = document.createElement('script');
+      script.async = true;
+      script.dataset.analyticsLoader = 'true';
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(analyticsId);
+      document.head.appendChild(script);
+      gtag('js', new Date());
+      gtag('config', 'G-XYYRVJ4VNP');
+      gtag('consent', 'update', { analytics_storage: 'granted' });
+    };
+    try {
+      if (localStorage.getItem('analyticsConsentNspVrach') === 'accepted') {
+        window.loadAnalytics();
+      }
+    } catch (error) {}
+  </script>
+  <link rel="stylesheet" href="vendor/intl-tel-input/css/intlTelInput.css" />
+  <style>
+    :root {
+      --ink: #202722;
+      --muted: #657068;
+      --green: #315f49;
+      --green-dark: #1e3d31;
+      --teal: #2d7f8b;
+      --coral: #d58b63;
+      --cream: #fff7ec;
+      --paper: #fbfaf6;
+      --surface: #ffffff;
+      --mint: #e5f1e9;
+      --line: rgba(32, 39, 34, .13);
+      --shadow: 0 22px 68px rgba(42, 62, 49, .16);
+      --max: 1160px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height: 1.55;
+    }
+
+    a { color: inherit; }
+    img { display: block; max-width: 100%; }
+    .container { width: min(var(--max), calc(100% - 36px)); margin: 0 auto; }
+
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(251, 250, 246, .9);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(16px);
+    }
+
+    .nav-inner {
+      min-height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--green-dark);
+      font-weight: 850;
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      color: #fff;
+      background: var(--green);
+      box-shadow: 0 12px 30px rgba(49, 95, 73, .2);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .nav-links a { text-decoration: none; white-space: nowrap; }
+    .nav-links a:hover { color: var(--green-dark); }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 14px 22px;
+      border: 0;
+      border-radius: 999px;
+      color: #fff;
+      background: var(--green);
+      box-shadow: 0 18px 44px rgba(49, 95, 73, .25);
+      font: inherit;
+      font-weight: 850;
+      text-decoration: none;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    .button:hover { background: var(--teal); }
+    .button.light { color: var(--green-dark); background: #fff; box-shadow: none; }
+    .button.coral { color: #271810; background: var(--coral); }
+    .button:disabled { opacity: .68; cursor: wait; }
+
+    .hero {
+      position: relative;
+      min-height: min(760px, calc(100vh - 70px));
+      display: grid;
+      align-items: end;
+      overflow: hidden;
+      background: var(--green-dark);
+    }
+
+    .hero img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 58% 35%;
+      opacity: .74;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, rgba(24, 40, 32, .88), rgba(24, 40, 32, .48) 58%, rgba(24, 40, 32, .08)),
+        linear-gradient(0deg, rgba(24, 40, 32, .9), transparent 36%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 840px;
+      padding: 84px 0 76px;
+      color: #fffdf7;
+    }
+
+    .kicker {
+      margin: 0 0 12px;
+      color: var(--teal);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .hero .kicker { color: #ffdcb8; }
+    h1, h2, h3 { margin: 0; line-height: 1.04; letter-spacing: 0; }
+    h1 { max-width: 940px; font-size: clamp(42px, 7vw, 78px); }
+    h2 { font-size: clamp(32px, 4.6vw, 54px); }
+    h3 { font-size: 22px; }
+    p { margin: 0; }
+    p + p { margin-top: 14px; }
+    .lead { margin-top: 18px; color: var(--muted); font-size: 19px; }
+    .hero .lead { max-width: 760px; color: rgba(255, 253, 247, .86); font-size: clamp(18px, 2.2vw, 23px); }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+    .hero-note { max-width: 780px; margin-top: 20px; color: rgba(255, 253, 247, .76); font-size: 15px; }
+
+    section { padding: 68px 0; }
+    .section-head { max-width: 780px; margin-bottom: 28px; }
+    .section-soft { background: var(--surface); }
+    .two-col {
+      display: grid;
+      grid-template-columns: .92fr 1.08fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .audience-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 28px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .audience-grid li, .step, .review, .production-note {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: 0 14px 42px rgba(42, 62, 49, .06);
+    }
+
+    .audience-grid li {
+      min-height: 86px;
+      padding: 18px 18px 18px 48px;
+      position: relative;
+      color: var(--green-dark);
+      font-weight: 760;
+    }
+
+    .audience-grid li::before {
+      content: "";
+      position: absolute;
+      left: 20px;
+      top: 25px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--coral);
+    }
+
+    .portrait, .product-photo {
+      overflow: hidden;
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      background: var(--surface);
+    }
+
+    .portrait img, .product-photo img {
+      width: 100%;
+      height: clamp(420px, 42vw, 560px);
+      object-fit: cover;
+    }
+
+    .portrait img { object-position: center 34%; }
+    .product-photo img { object-position: center; }
+
+    .author-panel {
+      padding: clamp(24px, 4vw, 42px);
+      border-radius: 8px;
+      background: var(--mint);
+      border: 1px solid rgba(49, 95, 73, .14);
+    }
+
+    .author-panel p { color: #3d4a43; font-size: 18px; }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .step {
+      min-height: 230px;
+      padding: 20px;
+      display: grid;
+      align-content: start;
+      gap: 12px;
+    }
+
+    .step span {
+      display: inline-grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border-radius: 16px;
+      color: #fff;
+      background: var(--green);
+      font-weight: 900;
+    }
+
+    .step p { color: var(--muted); }
+
+    .production-note {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 18px;
+      align-items: center;
+      margin-top: 14px;
+      padding: 22px;
+      background: var(--mint);
+      border-color: rgba(49, 95, 73, .16);
+    }
+
+    .production-note p { color: #3d4a43; }
+
+    .cta-band {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 24px;
+      align-items: center;
+      padding: clamp(26px, 4vw, 42px);
+      border-radius: 8px;
+      color: #fffdf7;
+      background: linear-gradient(135deg, var(--green-dark), var(--green) 58%, #7b6049);
+      box-shadow: var(--shadow);
+    }
+
+    .cta-band p { max-width: 740px; margin-top: 10px; color: rgba(255, 253, 247, .78); font-size: 18px; }
+
+    .reviews {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      align-items: start;
+      margin-top: 28px;
+    }
+
+    .review {
+      overflow: hidden;
+    }
+    .review-shot {
+      background: #fffdf8;
+    }
+    .review-shot img {
+      width: 100%;
+      height: auto;
+      object-position: top center;
+      border-bottom: 1px solid var(--line);
+      background: #f4f0e8;
+    }
+    .review-shot figcaption {
+      padding: 18px 20px 20px;
+    }
+    .review-note {
+      padding: 20px;
+      background: var(--mint);
+    }
+    .review-note:last-child {
+      grid-column: span 2;
+    }
+    .review p { color: var(--muted); }
+    .review strong { display: block; margin-bottom: 10px; color: var(--green-dark); }
+
+    .form-shell {
+      display: grid;
+      grid-template-columns: .78fr 1.22fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .form-card, form, .success {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      box-shadow: 0 18px 52px rgba(42, 62, 49, .08);
+    }
+
+    .form-card {
+      padding: clamp(24px, 4vw, 36px);
+    }
+
+    .form-card p { color: var(--muted); }
+
+    form {
+      display: grid;
+      gap: 14px;
+      min-width: 0;
+      padding: clamp(22px, 4vw, 34px);
+    }
+
+    label {
+      display: grid;
+      gap: 7px;
+      color: var(--green-dark);
+      font-weight: 820;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      min-width: 0;
+      min-height: 50px;
+      padding: 13px 14px;
+      border: 1px solid rgba(32, 39, 34, .16);
+      border-radius: 8px;
+      color: var(--ink);
+      background: #fff;
+      font: inherit;
+      outline: none;
+    }
+
+    textarea { min-height: 112px; resize: vertical; }
+    input:focus, select:focus, textarea:focus { border-color: var(--teal); box-shadow: 0 0 0 4px rgba(45, 127, 139, .13); }
+    .iti { width: 100%; }
+    .field-hint, .field-error, .form-note, .form-consent { color: var(--muted); font-size: 13.5px; line-height: 1.45; }
+    .field-error, .submit-error { display: none; color: #a64232; font-size: 13.5px; font-weight: 720; }
+    .field-error.is-visible, .submit-error.is-visible { display: block; }
+    .submit-error { padding: 12px 14px; border-radius: 8px; background: #fff1ee; border: 1px solid rgba(166, 66, 50, .22); }
+    .form-consent a { color: var(--green-dark); font-weight: 850; }
+    .region-panel { display: none; gap: 14px; }
+    .region-panel.is-active { display: grid; }
+    .date-row { display: grid; grid-template-columns: .8fr 1.2fr 1fr; gap: 10px; }
+    .success { display: none; padding: clamp(24px, 4vw, 38px); }
+    .success.is-visible { display: block; }
+    .success p { color: var(--muted); }
+    form.is-hidden { display: none; }
+
+    .disclaimer {
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.45;
+    }
+
+    footer {
+      padding: 34px 0 54px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .cookie-consent {
+      position: fixed;
+      left: 18px;
+      bottom: 18px;
+      z-index: 60;
+      display: none;
+      width: min(520px, calc(100% - 36px));
+      gap: 14px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .96);
+      box-shadow: 0 18px 52px rgba(42, 62, 49, .18);
+      backdrop-filter: blur(14px);
+    }
+
+    .cookie-consent.is-visible {
+      display: grid;
+    }
+
+    .cookie-consent p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+
+    .cookie-consent strong {
+      display: block;
+      color: var(--green-dark);
+    }
+
+    .cookie-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: flex-end;
+    }
+
+    .cookie-button {
+      min-height: 42px;
+      padding: 10px 16px;
+      border: 0;
+      border-radius: 999px;
+      color: #fff;
+      background: var(--green);
+      font: inherit;
+      font-weight: 850;
+      cursor: pointer;
+    }
+
+    .cookie-button--muted {
+      color: var(--green-dark);
+      background: var(--mint);
+    }
+
+    .mobile-cta { display: none; }
+
+    @media (max-width: 980px) {
+      .nav-links { display: none; }
+      .two-col, .cta-band, .form-shell, .production-note { grid-template-columns: 1fr; }
+      .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 640px) {
+      .container { width: min(100% - 28px, var(--max)); }
+      .nav .button { display: none; }
+      .hero { min-height: 690px; }
+      .hero img { object-position: 63% 32%; }
+      .hero-content { padding: 58px 0 92px; }
+      h1 { font-size: 40px; }
+      h2 { font-size: 34px; }
+      section { padding: 46px 0; }
+      .audience-grid, .steps { grid-template-columns: 1fr; }
+      .reviews { grid-template-columns: 1fr; }
+      .review-note:last-child { grid-column: auto; }
+      .date-row { grid-template-columns: 1fr; }
+      .portrait img, .product-photo img { height: 380px; }
+      .hero-actions .button, .cta-band .button { width: 100%; }
+      .mobile-cta {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        z-index: 30;
+        display: grid;
+        grid-template-columns: 1fr;
+        padding: 10px;
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        background: rgba(255, 255, 255, .9);
+        box-shadow: 0 18px 52px rgba(42, 62, 49, .18);
+        backdrop-filter: blur(14px);
+      }
+      .mobile-cta .button { min-height: 50px; }
+      .cookie-consent {
+        left: 14px;
+        right: 14px;
+        bottom: 92px;
+        width: auto;
+      }
+      .cookie-actions { justify-content: stretch; }
+      .cookie-button { flex: 1 1 120px; }
+      footer { padding-bottom: 118px; }
+    }
+
+    @media print {
+      .cookie-consent { display: none !important; }
+    }
+  </style>
+</head>
+<body id="top">
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="NSP с врачом">
+        <span class="brand-mark">NSP</span>
+        <span>NSP с врачом</span>
+      </a>
+      <div class="nav-links" aria-label="Навигация">
+        <a href="#for-whom">Для кого</a>
+        <a href="#author">Об авторе</a>
+        <a href="#how">Как это работает</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#form">Заявка</a>
+      </div>
+      <a class="button light" href="#form">Заказать витамины NSP</a>
+    </div>
+  </nav>
+
+  <header class="hero" aria-labelledby="hero-title">
+    <img src="assets/elena-doctor.jpg" width="960" height="1280" alt="Елена Бахтина, врач акушер-гинеколог и генетик" />
+    <div class="container">
+      <div class="hero-content">
+        <p class="kicker">Витамины NSP с сопровождением врача</p>
+        <h1 id="hero-title">Ищете своего проверенного врача, который объясняет здоровье простым языком?</h1>
+        <p class="lead">Я Елена Бахтина — врач акушер-гинеколог, генетик, практикующий специалист. Консультирую, читаю анализы, помогаю разобраться в витаминах, дефицитах, профилактике и поддержке здоровья.</p>
+        <p class="lead">Вы можете заказывать витамины NSP через меня и получать не просто продукт, а сопровождение: чат, ответы на вопросы, разбор анализов и еженедельные Zoom-встречи.</p>
+        <div class="hero-actions">
+          <a class="button coral" href="#form">Заказать витамины NSP</a>
+          <a class="button light" href="#how">Как это работает</a>
+        </div>
+        <p class="hero-note">Ни один искусственный интеллект не заменит живого врача с опытом, который видит человека целиком и умеет объяснять сложное простыми словами.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="for-whom">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Для кого этот сайт</p>
+          <h2>Для тех, кому нужен не просто список витаминов, а врач рядом</h2>
+          <p class="lead">Этот формат подойдёт вам, если вы хотите заботиться о здоровье системно и понимать, зачем нужен каждый шаг.</p>
+        </div>
+        <ul class="audience-grid">
+          <li>ищете проверенного врача, которому можно доверять;</li>
+          <li>хотите понимать свои анализы, а не просто получать непонятные цифры;</li>
+          <li>устали от медицинских терминов и хотите объяснений на человеческом языке;</li>
+          <li>не знаете, какие витамины выбрать и с чего начать;</li>
+          <li>хотите заботиться о здоровье системно, а не хаотично;</li>
+          <li>ищете качественные нутрицевтики и сопровождение при их использовании;</li>
+          <li>хотите быть в окружении людей, которые тоже заботятся о своём здоровье;</li>
+          <li>хотите иметь возможность задать вопрос врачу, а не оставаться один на один с интернетом.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section-soft" id="author">
+      <div class="container two-col">
+        <div class="portrait">
+          <img src="assets/nutrition-support.jpg" width="900" height="1200" loading="lazy" alt="Елена Бахтина объясняет нутрицевтики и поддержку здоровья" />
+        </div>
+        <div class="author-panel">
+          <p class="kicker">Об авторе</p>
+          <h2>Меня зовут Елена Бахтина.</h2>
+          <p>Я врач акушер-гинеколог, генетик, практикующий специалист.</p>
+          <p>Я много лет работаю с темой женского здоровья, профилактики, нутрицевтики, витаминов, минералов, дефицитов и антивозрастного подхода.</p>
+          <p>Для меня важно не просто назначить что-то, а объяснить человеку, что происходит в организме, почему появляются симптомы, как читать анализы и какие шаги могут помочь поддержать здоровье.</p>
+          <p>Я говорю простым языком, потому что человек должен понимать своё тело, а не бояться медицинских терминов.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Как это работает</p>
+          <h2>От регистрации до понятной схемы поддержки</h2>
+        </div>
+        <div class="steps">
+          <article class="step">
+            <span>1</span>
+            <h3>Шаг 1.</h3>
+            <p>Вы заполняете форму на этой странице и получаете доступ к заказу продуктов NSP.</p>
+          </article>
+          <article class="step">
+            <span>2</span>
+            <h3>Шаг 2.</h3>
+            <p>Ищете письмо на почте, переходите в чат и рассказываете, что сейчас беспокоит: усталость, возрастные изменения, анализы, дефициты, женское здоровье, ЖКТ, иммунитет, сон, энергия или подбор витаминов.</p>
+          </article>
+          <article class="step">
+            <span>3</span>
+            <h3>Шаг 3.</h3>
+            <p>Мы смотрим вашу ситуацию: что важно, на что обратить внимание, какие анализы уже есть и какие вопросы стоит задать.</p>
+          </article>
+          <article class="step">
+            <span>4</span>
+            <h3>Шаг 4.</h3>
+            <p>Подбираем направление поддержки и объясняем, зачем нужен каждый продукт и какую задачу он помогает закрывать.</p>
+          </article>
+          <article class="step">
+            <span>5</span>
+            <h3>Шаг 5.</h3>
+            <p>Вы заказываете продукты и получаете сопровождение: чат, ответы на вопросы, разбор анализов и еженедельные Zoom-встречи.</p>
+          </article>
+        </div>
+        <div class="production-note">
+          <div>
+            <h3>Личный опыт производства NSP</h3>
+            <p>Я лично была на производстве, выбирала продукты по составу и сертификациям качества, чтобы люди получали реальные результаты, а не дорогую банку без понятной логики применения.</p>
+          </div>
+          <a class="button coral" href="#form">Зарегистрироваться</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-soft">
+      <div class="container two-col">
+        <div>
+          <p class="kicker">Продукты NSP</p>
+          <h2>Не просто банка витаминов, а понятный маршрут</h2>
+          <p class="lead">Витамины и нутрицевтики работают спокойнее, когда человек понимает, зачем он их принимает, как отслеживать самочувствие и какие вопросы задавать по анализам.</p>
+          <p class="disclaimer">Материалы сайта не заменяют личную диагностику и лечение у врача. Перед применением продуктов и изменением схем поддержки учитывайте индивидуальные особенности и рекомендации специалиста.</p>
+        </div>
+        <div class="product-photo">
+          <img src="assets/nsp-products.jpg" width="960" height="1280" loading="lazy" alt="Продукты NSP для заказа с сопровождением врача" />
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <p class="kicker">Отзывы</p>
+          <h2>Отзывы тех, кто принимает схемы NSP под сопровождением врача</h2>
+          <p class="lead">В сопровождении ценят не громкие обещания, а понятные объяснения, возможность задать вопрос и регулярный контакт.</p>
+        </div>
+        <div class="reviews">
+          <figure class="review review-shot">
+            <img src="assets/review-gilbert-bilirubin-result.jpg" width="900" height="1280" loading="lazy" alt="Отзыв о снижении билирубина при синдроме Жильбера на схеме NSP" />
+            <figcaption>
+              <strong>Снижение билирубина при синдроме Жильбера</strong>
+              <p>Отзыв из чата о программе поддержки печени и изменении показателей в анализах.</p>
+            </figcaption>
+          </figure>
+          <figure class="review review-shot">
+            <img src="assets/review-weight-waist-3-months.jpg" width="900" height="1600" loading="lazy" alt="Отзыв о снижении веса и талии за 3 месяца с NSP" />
+            <figcaption>
+              <strong>Вес и талия за 3 месяца</strong>
+              <p>Участница делится изменениями в весе, талии, питании и тренировках.</p>
+            </figcaption>
+          </figure>
+          <figure class="review review-shot">
+            <img src="assets/review-gut-rehab-weight-cravings.jpg" width="900" height="2000" loading="lazy" alt="Отзыв о реабилитации ЖКТ, снижении веса и тяги к фастфуду" />
+            <figcaption>
+              <strong>Реабилитация ЖКТ и снижение тяги</strong>
+              <p>Отзыв о курсе по ЖКТ, весе, талии и изменении пищевых привычек.</p>
+            </figcaption>
+          </figure>
+          <figure class="review review-shot">
+            <img src="assets/review-b12-homocysteine-result.jpg" width="900" height="1600" loading="lazy" alt="Отзыв о витамине B12, гомоцистеине и комплексах NSP" />
+            <figcaption>
+              <strong>B12 и гомоцистеин</strong>
+              <p>Пример наблюдения за лабораторными показателями на фоне витаминной поддержки.</p>
+            </figcaption>
+          </figure>
+          <article class="review review-note">
+            <strong>Понятно по анализам</strong>
+            <p>После разбора стало ясно, на что обратить внимание и какие шаги делать первыми, без паники и хаоса.</p>
+          </article>
+          <article class="review review-note">
+            <strong>Есть кому задать вопрос</strong>
+            <p>Важно, что после заказа можно уточнить детали в чате и не искать ответы в случайных источниках.</p>
+          </article>
+          <article class="review review-note">
+            <strong>Спокойное сопровождение</strong>
+            <p>Zoom-встречи помогают держать фокус, понимать логику схемы и отслеживать изменения в самочувствии.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container form-shell" id="form">
+        <div class="form-card">
+          <p class="kicker">Регистрация NSP</p>
+          <h2>Оставьте заявку, чтобы заказать витамины NSP</h2>
+          <p class="lead">Форма работает как на основной странице регистрации: выберите страну, заполните контакты, и менеджер создаст личный кабинет NSP. После письма с инструкцией вы сможете перейти в чат сопровождения.</p>
+          <p class="disclaimer">Для СНГ и Европы нужны разные данные. Форма сама покажет нужные поля после выбора страны.</p>
+        </div>
+
+        <form name="nsp-registration" method="POST" data-google-script-url="https://script.google.com/macros/s/AKfycbySC-nvbADfdUg0YOBf07cYL4crdFZzEMNh0NWPblnbmeulkcElYuecLgs8dv15Hrlo/exec" id="registrationForm" novalidate>
+          <input id="regionInput" type="hidden" name="region" value="cis" />
+          <input id="pageUrl" name="page_url" type="hidden" />
+          <input id="userAgent" name="user_agent" type="hidden" />
+          <input name="utm_source" type="hidden" value="nsp_vrach" />
+          <input name="utm_campaign" type="hidden" value="doctor_support" />
+
+          <label for="countrySelect">Страна проживания
+            <select id="countrySelect" name="country" autocomplete="country-name" required>
+              <option value="">Выберите страну</option>
+              <optgroup label="СНГ, Грузия, Турция">
+                <option data-iso2="ua" data-region="cis">Украина</option>
+                <option data-iso2="ru" data-region="cis">Россия</option>
+                <option data-iso2="by" data-region="cis">Беларусь</option>
+                <option data-iso2="md" data-region="cis">Молдова</option>
+                <option data-iso2="tr" data-region="cis">Турция</option>
+                <option data-iso2="kz" data-region="cis">Казахстан</option>
+                <option data-iso2="ge" data-region="cis">Грузия</option>
+                <option data-iso2="am" data-region="cis">Армения</option>
+                <option data-iso2="kg" data-region="cis">Кыргызстан</option>
+                <option data-iso2="uz" data-region="cis">Узбекистан</option>
+              </optgroup>
+              <optgroup label="Европейский союз">
+                <option data-iso2="at" data-region="eu">Австрия</option>
+                <option data-iso2="be" data-region="eu">Бельгия</option>
+                <option data-iso2="bg" data-region="eu">Болгария</option>
+                <option data-iso2="hu" data-region="eu">Венгрия</option>
+                <option data-iso2="de" data-region="eu">Германия</option>
+                <option data-iso2="gr" data-region="eu">Греция</option>
+                <option data-iso2="dk" data-region="eu">Дания</option>
+                <option data-iso2="ie" data-region="eu">Ирландия</option>
+                <option data-iso2="es" data-region="eu">Испания</option>
+                <option data-iso2="it" data-region="eu">Италия</option>
+                <option data-iso2="cy" data-region="eu">Кипр</option>
+                <option data-iso2="lv" data-region="eu">Латвия</option>
+                <option data-iso2="lt" data-region="eu">Литва</option>
+                <option data-iso2="lu" data-region="eu">Люксембург</option>
+                <option data-iso2="mt" data-region="eu">Мальта</option>
+                <option data-iso2="nl" data-region="eu">Нидерланды</option>
+                <option data-iso2="pl" data-region="eu">Польша</option>
+                <option data-iso2="pt" data-region="eu">Португалия</option>
+                <option data-iso2="ro" data-region="eu">Румыния</option>
+                <option data-iso2="sk" data-region="eu">Словакия</option>
+                <option data-iso2="si" data-region="eu">Словения</option>
+                <option data-iso2="fi" data-region="eu">Финляндия</option>
+                <option data-iso2="fr" data-region="eu">Франция</option>
+                <option data-iso2="hr" data-region="eu">Хорватия</option>
+                <option data-iso2="cz" data-region="eu">Чехия</option>
+                <option data-iso2="se" data-region="eu">Швеция</option>
+                <option data-iso2="ee" data-region="eu">Эстония</option>
+              </optgroup>
+              <option data-region="cis">Другая страна</option>
+            </select>
+          </label>
+
+          <label for="name">Фамилия и имя
+            <input id="name" name="name" autocomplete="name" placeholder="Например: Анна Иванова" required />
+          </label>
+
+          <label for="phone">Телефон
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="phoneHint phoneError" required />
+            <input id="phoneFull" name="phone_full" type="hidden" />
+            <input id="phoneCountry" name="phone_country" type="hidden" />
+            <span class="field-hint" id="phoneHint">Код телефона подставится по выбранной стране. Если номер другой страны, можно изменить флаг вручную.</span>
+            <span class="field-error" id="phoneError">Проверьте номер телефона: выберите страну и введите номер полностью.</span>
+          </label>
+
+          <label for="email">E-mail
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" aria-describedby="emailError" required />
+            <span class="field-error" id="emailError">Проверьте e-mail: используйте латинские буквы и формат name@example.com.</span>
+          </label>
+
+          <div class="region-panel is-active" id="cisFields" data-region-panel="cis" role="tabpanel">
+            <label for="city">Город
+              <input id="city" name="city" autocomplete="address-level2" placeholder="Например: Тбилиси" required />
+            </label>
+            <label for="comment">Что хотите уточнить
+              <textarea id="comment" name="comment" placeholder="Например: хочу зарегистрироваться, заказать витамины и попасть в чат сопровождения"></textarea>
+            </label>
+          </div>
+
+          <div class="region-panel" id="euFields" data-region-panel="eu" role="tabpanel">
+            <label for="birthDate">Дата рождения
+              <input id="birthDate" name="birth_date" type="hidden" />
+              <div class="date-row">
+                <select id="birthDay" name="birth_day" required>
+                  <option value="">День</option>
+                </select>
+                <select id="birthMonth" name="birth_month" required>
+                  <option value="">Месяц</option>
+                  <option value="01">Январь</option>
+                  <option value="02">Февраль</option>
+                  <option value="03">Март</option>
+                  <option value="04">Апрель</option>
+                  <option value="05">Май</option>
+                  <option value="06">Июнь</option>
+                  <option value="07">Июль</option>
+                  <option value="08">Август</option>
+                  <option value="09">Сентябрь</option>
+                  <option value="10">Октябрь</option>
+                  <option value="11">Ноябрь</option>
+                  <option value="12">Декабрь</option>
+                </select>
+                <select id="birthYear" name="birth_year" required>
+                  <option value="">Год</option>
+                </select>
+              </div>
+            </label>
+            <label for="euCity">Город проживания
+              <input id="euCity" name="eu_city" autocomplete="address-level2" placeholder="Например: Berlin" required />
+            </label>
+            <label for="euAddress">Адрес проживания
+              <input id="euAddress" name="eu_address" autocomplete="street-address" placeholder="Улица, дом, квартира" required />
+            </label>
+            <label for="euPostcode">Почтовый индекс
+              <input id="euPostcode" name="eu_postcode" autocomplete="postal-code" placeholder="Например: 10115" required />
+            </label>
+          </div>
+
+          <p class="submit-error" id="submitError" role="alert">Не получилось отправить заявку. Проверьте интернет-соединение и попробуйте ещё раз.</p>
+          <button class="button coral" type="submit">Зарегистрироваться</button>
+          <p class="form-consent">
+            Отправляя анкету, вы подтверждаете согласие получать информационные письма по e-mail, ознакомление с
+            <a href="https://nsp25.com/terms" target="_blank" rel="noopener">условиями соглашения</a>
+            и ознакомление с
+            <a href="https://nsp25.com/marketingplan" target="_blank" rel="noopener">маркетинг-планом</a>.
+          </p>
+          <p class="form-note">После заполнения анкеты на вашу эл. почту в течение дня придёт письмо-инструкция. Важно открыть письмо и изучить его.</p>
+        </form>
+
+        <div class="success" id="successScreen" aria-live="polite">
+          <p class="kicker">Заявка принята</p>
+          <h2>Спасибо! Мы получили ваши данные.</h2>
+          <p>После обработки заявки на вашу почту придёт письмо с инструкцией для входа и первого заказа NSP.</p>
+          <p>Если письма нет во входящих, проверьте папки “Спам”, “Промоакции” или “Рассылки”.</p>
+          <p>После инструкции вы сможете перейти в чат сопровождения и задать вопросы по старту.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <p class="kicker">Регистрация NSP</p>
+            <h2>Готовы заказать витамины NSP с сопровождением?</h2>
+            <p>Оставьте заявку на регистрацию, получите доступ к кабинету NSP и переходите в чат, где можно задать вопросы по старту.</p>
+          </div>
+          <a class="button light" href="#form">Зарегистрироваться</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">NSP с врачом Еленой Бахтиной. Информация на странице носит ознакомительный характер и не является индивидуальной медицинской рекомендацией.</div>
+  </footer>
+
+  <div class="cookie-consent" data-cookie-consent role="dialog" aria-live="polite" aria-label="Согласие на аналитику">
+    <p><strong>Мы используем аналитику</strong> Она помогает понять, какие блоки сайта работают лучше. Данные собираются обезличенно через Google Analytics.</p>
+    <div class="cookie-actions">
+      <button class="cookie-button cookie-button--muted" type="button" data-cookie-decline>Не сейчас</button>
+      <button class="cookie-button" type="button" data-cookie-accept>Принять</button>
+    </div>
+  </div>
+
+  <div class="mobile-cta">
+    <a class="button coral" href="#form">Заказать витамины NSP</a>
+  </div>
+  <script src="registration-phone.js"></script>
+  <script src="vendor/intl-tel-input/js/intlTelInput.min.js"></script>
+  <script>
+    var form = document.getElementById('registrationForm');
+    var success = document.getElementById('successScreen');
+    var regionInput = document.getElementById('regionInput');
+    var regionPanels = Array.prototype.slice.call(document.querySelectorAll('[data-region-panel]'));
+    var phoneInput = document.getElementById('phone');
+    var phoneFull = document.getElementById('phoneFull');
+    var phoneCountry = document.getElementById('phoneCountry');
+    var phoneError = document.getElementById('phoneError');
+    var emailInput = document.getElementById('email');
+    var emailError = document.getElementById('emailError');
+    var countrySelect = document.getElementById('countrySelect');
+    var submitError = document.getElementById('submitError');
+    var pageUrl = document.getElementById('pageUrl');
+    var userAgent = document.getElementById('userAgent');
+    var birthDate = document.getElementById('birthDate');
+    var birthDay = document.getElementById('birthDay');
+    var birthMonth = document.getElementById('birthMonth');
+    var birthYear = document.getElementById('birthYear');
+    var consentBanner = document.querySelector('[data-cookie-consent]');
+    var acceptConsent = document.querySelector('[data-cookie-accept]');
+    var declineConsent = document.querySelector('[data-cookie-decline]');
+    var consentKey = 'analyticsConsentNspVrach';
+    var phonePlugin = null;
+
+    if (pageUrl) pageUrl.value = window.location.href;
+    if (userAgent) userAgent.value = window.navigator.userAgent;
+
+    function getConsent() {
+      try { return localStorage.getItem('analyticsConsentNspVrach'); } catch (error) { return null; }
+    }
+
+    function setConsent(value) {
+      try { localStorage.setItem(consentKey, value); } catch (error) {}
+    }
+
+    function hideConsentBanner() {
+      if (consentBanner) consentBanner.classList.remove('is-visible');
+    }
+
+    if (consentBanner && !getConsent()) {
+      consentBanner.classList.add('is-visible');
+    }
+
+    if (acceptConsent) {
+      acceptConsent.addEventListener('click', function() {
+        setConsent('accepted');
+        hideConsentBanner();
+        if (window.loadAnalytics) window.loadAnalytics();
+      });
+    }
+
+    if (declineConsent) {
+      declineConsent.addEventListener('click', function() {
+        setConsent('declined');
+        hideConsentBanner();
+        if (typeof window.gtag === 'function') {
+          gtag('consent', 'update', {
+            analytics_storage: 'denied',
+            ad_storage: 'denied',
+            ad_user_data: 'denied',
+            ad_personalization: 'denied'
+          });
+        }
+      });
+    }
+
+    if (birthDay && birthYear) {
+      for (var day = 1; day <= 31; day += 1) {
+        var dayOption = document.createElement('option');
+        dayOption.value = String(day).padStart(2, '0');
+        dayOption.textContent = day;
+        birthDay.appendChild(dayOption);
+      }
+      var currentYear = new Date().getFullYear();
+      for (var year = currentYear; year >= currentYear - 100; year -= 1) {
+        var yearOption = document.createElement('option');
+        yearOption.value = String(year);
+        yearOption.textContent = year;
+        birthYear.appendChild(yearOption);
+      }
+    }
+
+    if (phoneInput && window.intlTelInput) {
+      phonePlugin = window.intlTelInput(phoneInput, {
+        initialCountry: 'auto',
+        separateDialCode: true,
+        autoPlaceholder: 'aggressive',
+        placeholderNumberType: 'MOBILE',
+        countryOrder: ['ge', 'ru', 'ua', 'by', 'md', 'tr', 'kz', 'am', 'kg', 'uz', 'de', 'pl', 'fr', 'it', 'es', 'cz', 'lt', 'lv', 'ee', 'at', 'be', 'bg', 'hu', 'gr', 'dk', 'ie', 'cy', 'lu', 'mt', 'nl', 'pt', 'ro', 'sk', 'si', 'fi', 'hr', 'se'],
+        countryNameLocale: 'ru',
+        geoIpLookup: function(callback) {
+          fetch('https://ipapi.co/json/')
+            .then(function(response) { return response.json(); })
+            .then(function(data) { callback(data && data.country_code ? data.country_code : 'ge'); })
+            .catch(function() { callback('ge'); });
+        },
+        loadUtils: function() {
+          return import('./vendor/intl-tel-input/js/utils.js');
+        }
+      });
+    }
+
+    function setRegion(region) {
+      if (regionInput) regionInput.value = region;
+      regionPanels.forEach(function(panel) {
+        var isActive = panel.dataset.regionPanel === region;
+        panel.classList.toggle('is-active', isActive);
+        Array.prototype.slice.call(panel.querySelectorAll('input, select, textarea')).forEach(function(field) {
+          if (field.type !== 'hidden') field.disabled = !isActive;
+        });
+      });
+    }
+
+    function syncPhoneCountry() {
+      if (!phonePlugin || !countrySelect || countrySelect.dataset.manual) return;
+      var countryData = phonePlugin.getSelectedCountryData();
+      if (!countryData || !countryData.iso2) return;
+      var targetIso = countryData.iso2.toLowerCase();
+      var match = Array.prototype.slice.call(countrySelect.options).find(function(option) {
+        return option.dataset.iso2 === targetIso;
+      });
+      if (match) {
+        countrySelect.value = match.value;
+        setRegion(match.dataset.region || 'cis');
+      }
+    }
+
+    setRegion(regionInput ? regionInput.value : 'cis');
+    if (phonePlugin && phonePlugin.promise) phonePlugin.promise.then(syncPhoneCountry).catch(function() {});
+
+    if (countrySelect) {
+      countrySelect.addEventListener('change', function() {
+        countrySelect.dataset.manual = 'true';
+        var selected = countrySelect.options[countrySelect.selectedIndex];
+        var region = selected && selected.dataset.region ? selected.dataset.region : 'cis';
+        var iso2 = selected && selected.dataset.iso2 ? selected.dataset.iso2 : '';
+        setRegion(region);
+        if (iso2 && phonePlugin) phonePlugin.setCountry(iso2);
+      });
+    }
+
+    function encodeFormData(data) {
+      return new URLSearchParams(data).toString();
+    }
+
+    function isValidEmail(input) {
+      if (!input) return true;
+      var email = input.value.trim();
+      if (!email) return false;
+      return /^[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+$/.test(email);
+    }
+
+    function updatePhoneFields() {
+      return window.NspPhone.update(phoneInput, phonePlugin, countrySelect, phoneFull, phoneCountry);
+    }
+
+    function buildSubmissionData() {
+      var data = new FormData(form);
+      var sponsorCode = new URLSearchParams(window.location.search).get('sponsor');
+      if (sponsorCode) {
+        sponsorCode = sponsorCode.trim();
+        if (sponsorCode) data.set('sponsor_code', sponsorCode);
+      }
+      var referralPoolToken = new URLSearchParams(window.location.search).get('referral_pool');
+      if (referralPoolToken) {
+        referralPoolToken = referralPoolToken.trim();
+        if (referralPoolToken) data.set('referral_pool', referralPoolToken);
+      }
+
+      if (regionInput && regionInput.value === 'eu') {
+        if (birthDay && birthMonth && birthYear && birthDay.value && birthMonth.value && birthYear.value) {
+          var birthDateValue = birthDay.value + '-' + birthMonth.value + '-' + birthYear.value;
+          if (birthDate) birthDate.value = birthDateValue;
+          data.set('birth_date', birthDateValue);
+        }
+        data.set('city', data.get('eu_city') || '');
+        data.set('comment', '');
+      }
+      return data;
+    }
+
+    function showSubmitError(message) {
+      if (!submitError) return;
+      if (message) submitError.textContent = message;
+      submitError.classList.add('is-visible');
+    }
+
+    if (form) {
+      form.addEventListener('submit', function(event) {
+        event.preventDefault();
+        if (form.dataset.submitting === 'true') return;
+        if (phoneError) phoneError.classList.remove('is-visible');
+        if (emailError) emailError.classList.remove('is-visible');
+        if (submitError) submitError.classList.remove('is-visible');
+
+        if (!isValidEmail(emailInput)) {
+          if (emailError) emailError.classList.add('is-visible');
+          if (emailInput) emailInput.focus();
+          return;
+        }
+        if (!updatePhoneFields()) {
+          if (phoneError) phoneError.classList.add('is-visible');
+          if (phoneInput) phoneInput.focus();
+          return;
+        }
+
+        var endpoint = form.dataset.googleScriptUrl;
+        if (!endpoint) {
+          showSubmitError('Форма почти готова: вставьте URL Google Apps Script в data-google-script-url.');
+          return;
+        }
+
+        var button = form.querySelector('button[type="submit"]');
+        var originalText = button ? button.textContent : '';
+        if (button) {
+          button.disabled = true;
+          button.textContent = 'Отправляем заявку...';
+        }
+        form.dataset.submitting = 'true';
+
+        var data = buildSubmissionData();
+        fetch(endpoint, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
+          body: encodeFormData(data)
+        }).catch(function() {}).then(function() {
+          form.classList.add('is-hidden');
+          if (success) success.classList.add('is-visible');
+          if (success) success.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }).finally(function() {
+          form.dataset.submitting = '';
+          if (button) {
+            button.disabled = false;
+            button.textContent = originalText;
+          }
+        });
+      });
+    }
+  </script>
+  <script src="https://bakhtinaelena.ru/gift/redirect.js" data-registration-gift></script>
+</body>
+</html>

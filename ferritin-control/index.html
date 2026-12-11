@@ -1,0 +1,644 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ферритин под контролем | Группа с врачом</title>
+  <meta name="description" content="Четырёхнедельная программа о причинах дефицита железа, обследованиях, питании и последовательном контроле показателей." />
+  <link rel="canonical" href="https://ferritin-control.netlify.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ферритин под контролем" />
+  <meta property="og:description" content="Группа с врачом с 25-летним опытом для тех, кто хочет разобраться в причинах дефицита железа." />
+  <meta property="og:image" content="https://ferritin-control.netlify.app/assets/elena-hero.jpg" />
+  <meta property="og:url" content="https://ferritin-control.netlify.app/" />
+  <meta name="theme-color" content="#153d35" />
+  <script>
+    window.siteConfig = {
+      analyticsId: '',
+      campaign: 'ferritin_control'
+    };
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('consent', 'default', {
+      analytics_storage: 'denied',
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied'
+    });
+  </script>
+  <style>
+    :root {
+      --ink: #1c2925;
+      --muted: #63706b;
+      --forest: #153d35;
+      --forest-dark: #0d2a24;
+      --red: #e3483e;
+      --red-dark: #c9362d;
+      --blue: #dcecf0;
+      --mint: #e9f2ed;
+      --paper: #fbfaf6;
+      --white: #ffffff;
+      --line: rgba(28, 41, 37, .15);
+      --shadow: 0 18px 46px rgba(21, 61, 53, .13);
+      --container: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.58;
+      letter-spacing: 0;
+    }
+    body.lightbox-open { overflow: hidden; }
+    img { display: block; max-width: 100%; }
+    button, a { font: inherit; }
+    a { color: inherit; }
+    p { margin: 0; }
+    h1, h2, h3 { margin: 0; line-height: 1.08; letter-spacing: 0; }
+    h1 { max-width: 850px; font-size: 64px; }
+    h2 { font-size: 58px; }
+    h3 { font-size: 24px; }
+    .container { width: min(var(--container), calc(100% - 40px)); margin: 0 auto; }
+    .section { padding: 92px 0; }
+    .section-head { max-width: 790px; margin-bottom: 46px; }
+    .section-head > p:last-child { margin-top: 18px; color: var(--muted); font-size: 19px; }
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--red);
+      font-size: 13px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+    .skip-link {
+      position: fixed;
+      z-index: 200;
+      top: 10px;
+      left: 10px;
+      padding: 10px 14px;
+      color: var(--white);
+      background: var(--forest-dark);
+      transform: translateY(-160%);
+    }
+    .skip-link:focus { transform: translateY(0); }
+
+    .button {
+      min-height: 54px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 24px;
+      border: 0;
+      border-radius: 6px;
+      color: var(--white);
+      background: var(--red);
+      text-decoration: none;
+      font-weight: 850;
+      text-align: center;
+      cursor: pointer;
+      transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
+    }
+    .button:hover { transform: translateY(-2px); background: var(--red-dark); box-shadow: 0 14px 30px rgba(201, 54, 45, .25); }
+    .button:focus-visible, .review-card:focus-visible, .nav-links a:focus-visible { outline: 3px solid #ffd36e; outline-offset: 4px; }
+    .button[disabled] {
+      color: #e8eeeb;
+      background: #71817b;
+      box-shadow: none;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .nav {
+      position: absolute;
+      z-index: 20;
+      inset: 0 0 auto;
+      color: var(--white);
+      border-bottom: 1px solid rgba(255, 255, 255, .22);
+    }
+    .nav-inner { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 850; }
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(255, 255, 255, .55);
+      border-radius: 50%;
+      font-size: 12px;
+    }
+    .nav-links { display: flex; align-items: center; gap: 26px; }
+    .nav-links a { color: rgba(255, 255, 255, .88); text-decoration: none; font-size: 15px; font-weight: 750; }
+    .nav-links a:hover { color: var(--white); }
+
+    .hero {
+      position: relative;
+      min-height: min(700px, calc(100svh - 32px));
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      color: var(--white);
+      background: var(--forest-dark);
+    }
+    .hero-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 64% 42%; }
+    .hero::after { content: ""; position: absolute; inset: 0; background: rgba(8, 30, 25, .69); }
+    .hero-content { position: relative; z-index: 2; max-width: 900px; padding: 108px 0 56px; }
+    .hero-kicker { display: flex; align-items: center; gap: 12px; margin-bottom: 22px; font-size: 14px; font-weight: 850; text-transform: uppercase; }
+    .hero-kicker::before { content: ""; width: 38px; height: 3px; background: var(--red); }
+    .hero-lead { max-width: 790px; margin-top: 20px; font-size: 26px; font-weight: 720; line-height: 1.32; }
+    .hero-detail { max-width: 750px; margin-top: 14px; color: rgba(255, 255, 255, .84); font-size: 16px; }
+    .hero-author { margin-top: 16px; color: #fff; font-weight: 800; }
+    .hero .button { margin-top: 28px; }
+
+    .fit-band { border-bottom: 1px solid var(--line); background: var(--white); }
+    .fit-layout { display: grid; grid-template-columns: .78fr 1.22fr; gap: 74px; align-items: start; }
+    .fit-intro { position: sticky; top: 28px; }
+    .fit-intro p:last-child { margin-top: 20px; color: var(--muted); font-size: 19px; }
+    .check-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: 0; padding: 0; border-top: 1px solid var(--line); list-style: none; }
+    .check-list li { position: relative; min-height: 92px; padding: 22px 20px 20px 48px; border-bottom: 1px solid var(--line); font-weight: 680; }
+    .check-list li::before { content: ""; position: absolute; left: 18px; top: 30px; width: 12px; height: 12px; border: 3px solid var(--red); border-radius: 50%; }
+
+    .program { background: var(--blue); }
+    .program-layout { display: grid; grid-template-columns: 1.1fr .9fr; gap: 70px; align-items: start; }
+    .program-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; margin: 38px 0 0; padding: 0; border-top: 1px solid rgba(21, 61, 53, .22); list-style: none; }
+    .program-list li { min-height: 108px; padding: 22px 20px 20px 42px; border-bottom: 1px solid rgba(21, 61, 53, .22); position: relative; }
+    .program-list li::before { content: ""; position: absolute; left: 12px; top: 31px; width: 12px; height: 12px; background: var(--forest); border-radius: 50%; }
+    .program-note { padding: 34px; color: var(--white); background: var(--forest); }
+    .program-note strong { display: block; margin-bottom: 16px; font-size: 24px; line-height: 1.2; }
+    .program-note p + p { margin-top: 18px; }
+
+    .process { background: var(--paper); }
+    .process-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 76px; align-items: start; }
+    .process-meta { display: grid; gap: 1px; margin-top: 32px; background: var(--line); }
+    .process-intro { margin-top: 18px; color: var(--muted); font-size: 19px; }
+    .process-meta div { padding: 22px; background: var(--white); }
+    .process-meta strong { display: block; color: var(--forest); font-size: 30px; line-height: 1.1; }
+    .process-meta span { display: block; margin-top: 7px; color: var(--muted); }
+    .steps { counter-reset: steps; margin: 0; padding: 0; border-top: 1px solid var(--line); list-style: none; }
+    .steps li { counter-increment: steps; display: grid; grid-template-columns: 56px 1fr; gap: 18px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+    .steps li::before { content: "0" counter(steps); color: var(--red); font-size: 18px; font-weight: 900; }
+    .steps strong { display: block; margin-bottom: 7px; font-size: 21px; }
+    .steps p { color: var(--muted); }
+
+    .tariffs { color: var(--white); background: var(--forest-dark); }
+    .tariffs .section-head > p:last-child { color: rgba(255, 255, 255, .7); }
+    .tariff-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+    .tariff {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      padding: 28px;
+      border: 1px solid rgba(255, 255, 255, .18);
+      border-radius: 8px;
+      background: #173d35;
+    }
+    .tariff--featured { color: var(--ink); border-color: var(--white); background: var(--white); box-shadow: var(--shadow); }
+    .tariff-label { min-height: 22px; margin-bottom: 14px; color: #9cc7bc; font-size: 12px; font-weight: 900; text-transform: uppercase; }
+    .tariff--featured .tariff-label { color: var(--red); }
+    .tariff h3 { min-height: 52px; }
+    .tariff-description { min-height: 76px; margin-top: 12px; color: rgba(255, 255, 255, .7); }
+    .tariff--featured .tariff-description { color: var(--muted); }
+    .tariff-price { margin-top: 22px; font-size: 44px; font-weight: 950; line-height: 1; white-space: nowrap; }
+    .tariff-price small { display: block; margin-top: 10px; color: #9cc7bc; font-size: 16px; font-weight: 800; line-height: 1.3; white-space: normal; }
+    .tariff--featured .tariff-price small { color: var(--red); }
+    .tariff-list { flex: 1; display: grid; gap: 12px; margin: 26px 0; padding: 22px 0 0; border-top: 1px solid rgba(255, 255, 255, .17); list-style: none; }
+    .tariff--featured .tariff-list { border-color: var(--line); }
+    .tariff-list li { position: relative; padding-left: 22px; font-size: 15px; line-height: 1.45; }
+    .tariff-list li::before { content: ""; position: absolute; left: 0; top: .55em; width: 8px; height: 8px; border-radius: 50%; background: var(--red); }
+    .tariff .button { width: 100%; margin-top: auto; }
+    .payment-actions { display: grid; gap: 10px; margin-top: auto; }
+    .payment-actions .button { margin-top: 0; }
+    .button--paypal { color: var(--forest-dark); background: var(--blue); }
+    .button--paypal:hover { color: var(--white); background: #297fa0; }
+    .tariff-status { min-height: 42px; margin-top: 10px; color: rgba(255, 255, 255, .58); font-size: 12px; text-align: center; }
+    .tariff--featured .tariff-status { color: var(--muted); }
+
+    .reviews { background: var(--mint); }
+    .review-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .review-card {
+      position: relative;
+      height: 320px;
+      padding: 0;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--white);
+      box-shadow: 0 8px 24px rgba(21, 61, 53, .08);
+      cursor: zoom-in;
+    }
+    .review-card img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .22s ease; }
+    .review-card:hover img { transform: scale(1.018); }
+    .review-card span { position: absolute; right: 12px; bottom: 12px; padding: 7px 10px; color: var(--white); background: rgba(13, 42, 36, .88); font-size: 12px; font-weight: 800; }
+    .review-disclaimer { max-width: 760px; margin-top: 22px; color: var(--muted); font-size: 13px; }
+
+    .final-band { color: var(--white); background: var(--red); }
+    .final-layout { display: grid; grid-template-columns: 1fr auto; gap: 40px; align-items: center; }
+    .final-layout p { max-width: 760px; margin-top: 14px; color: rgba(255, 255, 255, .84); font-size: 19px; }
+    .final-band .button { color: var(--forest-dark); background: var(--white); }
+    .final-band .button:hover { background: var(--blue); }
+
+    footer { padding: 36px 0 108px; color: var(--muted); background: var(--paper); }
+    .footer-inner { display: flex; justify-content: space-between; gap: 34px; }
+    .footer-inner p { max-width: 700px; font-size: 13px; }
+    .footer-inner strong { color: var(--ink); }
+
+    .mobile-cta { display: none; }
+    .lightbox { position: fixed; z-index: 120; inset: 0; display: grid; place-items: center; padding: 26px; }
+    .lightbox[hidden] { display: none; }
+    .lightbox-backdrop { position: absolute; inset: 0; border: 0; background: rgba(7, 20, 17, .88); cursor: zoom-out; }
+    .lightbox-dialog { position: relative; z-index: 1; width: min(920px, 100%); height: min(90vh, 960px); display: grid; place-items: center; outline: 0; }
+    .lightbox-dialog img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; }
+    .lightbox-close { position: absolute; z-index: 2; top: 0; right: 0; width: 46px; height: 46px; display: grid; place-items: center; border: 0; border-radius: 50%; color: var(--ink); background: var(--white); font-size: 30px; line-height: 1; cursor: pointer; }
+
+    .consent { position: fixed; z-index: 90; right: 18px; bottom: 18px; width: min(390px, calc(100% - 36px)); padding: 18px; border: 1px solid var(--line); border-radius: 8px; background: var(--white); box-shadow: var(--shadow); }
+    .consent[hidden] { display: none; }
+    .consent p { margin-top: 7px; color: var(--muted); font-size: 13px; }
+    .consent-actions { display: flex; gap: 8px; margin-top: 14px; }
+    .consent-actions button { flex: 1; min-height: 42px; border: 0; border-radius: 6px; color: var(--white); background: var(--forest); font-weight: 800; cursor: pointer; }
+    .consent-actions button:first-child { color: var(--forest); background: var(--mint); }
+
+    @media (max-width: 960px) {
+      .section { padding: 76px 0; }
+      h1 { font-size: 56px; }
+      h2 { font-size: 46px; }
+      .fit-layout, .program-layout, .process-grid { grid-template-columns: 1fr; gap: 42px; }
+      .fit-intro { position: static; }
+      .tariff-grid { grid-template-columns: 1fr; }
+      .tariff { display: grid; grid-template-columns: .8fr 1.2fr; gap: 0 30px; }
+      .tariff > * { grid-column: 1; }
+      .tariff-list { grid-column: 2; grid-row: 1 / span 7; margin: 0; padding: 0 0 0 28px; border-top: 0; border-left: 1px solid rgba(255, 255, 255, .17); }
+      .tariff--featured .tariff-list { border-color: var(--line); }
+      .tariff h3, .tariff-description { min-height: 0; }
+      .tariff .button, .tariff-status { grid-column: 1; }
+      .review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 700px) {
+      body { font-size: 16px; }
+      .container { width: min(100% - 28px, var(--container)); }
+      .section { padding: 62px 0; }
+      .nav-inner { min-height: 62px; }
+      .nav-links { display: none; }
+      .hero { min-height: calc(100svh - 36px); align-items: end; }
+      .hero-image { object-position: 59% center; }
+      .hero::after { background: rgba(7, 27, 23, .72); }
+      .hero-content { padding: 80px 0 28px; }
+      .hero-kicker { margin-bottom: 16px; font-size: 12px; }
+      h1 { font-size: 39px; }
+      h2 { font-size: 36px; }
+      .hero-lead { margin-top: 15px; font-size: 18px; }
+      .hero-detail { display: none; }
+      .hero-author { font-size: 15px; }
+      .hero .button { width: 100%; margin-top: 22px; }
+      .section-head { margin-bottom: 32px; }
+      .section-head > p:last-child { font-size: 17px; }
+      .check-list, .program-list { grid-template-columns: 1fr; }
+      .check-list li, .program-list li { min-height: 0; }
+      .program-note { padding: 26px 22px; }
+      .steps li { grid-template-columns: 44px 1fr; gap: 10px; }
+      .tariff { display: flex; padding: 24px 20px; }
+      .tariff-list { margin: 24px 0; padding: 20px 0 0; border-top: 1px solid rgba(255, 255, 255, .17); border-left: 0; }
+      .tariff--featured .tariff-list { border-top-color: var(--line); }
+      .tariff h3 { min-height: 0; }
+      .tariff-description { min-height: 0; }
+      .tariff-price { white-space: normal; }
+      .review-grid {
+        display: flex;
+        gap: 12px;
+        margin-right: -14px;
+        padding: 2px 14px 14px 0;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: thin;
+      }
+      .review-card { flex: 0 0 min(78vw, 284px); height: 300px; scroll-snap-align: start; }
+      .final-layout { grid-template-columns: 1fr; gap: 24px; }
+      .final-band .button { width: 100%; }
+      .footer-inner { display: grid; }
+      .mobile-cta { position: fixed; z-index: 70; left: 10px; right: 10px; bottom: 10px; display: block; }
+      .mobile-cta .button { width: 100%; min-height: 56px; box-shadow: 0 14px 32px rgba(13, 42, 36, .28); }
+      .consent { right: 10px; bottom: 78px; width: calc(100% - 20px); }
+      .lightbox { padding: 12px; }
+    }
+
+    @media (max-width: 360px) {
+      h1 { font-size: 34px; }
+      h2 { font-size: 32px; }
+      .hero-content { padding-top: 74px; }
+      .hero-author { display: none; }
+      .review-card { flex-basis: 84vw; height: 280px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">К основному содержанию</a>
+
+  <nav class="nav" aria-label="Навигация по странице">
+    <div class="container nav-inner">
+      <a class="brand" href="#top"><span class="brand-mark">NSP</span><span>Ферритин под контролем</span></a>
+      <div class="nav-links">
+        <a href="#program">Программа</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#tariffs">Тарифы</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <img class="hero-image" src="assets/elena-hero.jpg" width="960" height="1280" alt="Елена Бахтина, автор программы" />
+    <div class="container hero-content">
+      <p class="hero-kicker">Группа с врачом с 25-летним опытом</p>
+      <h1>Усталость, слабость, выпадение волос — а ферритин снова низкий?</h1>
+      <p class="hero-lead">За 4 недели вы разберётесь, почему возникает дефицит железа, какие обследования действительно нужны и как действовать дальше с учётом вашей ситуации.</p>
+      <p class="hero-detail">«Ферритин под контролем» — программа для тех, кто хочет разобраться в причинах дефицита железа и получить понятный план дальнейших действий.</p>
+      <p class="hero-author">Группу ведёт врач с 25-летним опытом</p>
+      <a class="button" href="#tariffs">Выбрать тариф</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section fit-band" aria-labelledby="fit-title">
+      <div class="container fit-layout">
+        <div class="fit-intro">
+          <p class="eyebrow">Проверьте себя</p>
+          <h2 id="fit-title">Кому подойдёт программа</h2>
+          <p>Когда важно не просто увидеть цифру в анализе, а разобраться в возможных причинах дефицита.</p>
+        </div>
+        <ul class="check-list">
+          <li>Ферритин снижается повторно.</li>
+          <li>Беспокоят слабость, сонливость или выпадение волос.</li>
+          <li>Препараты железа не помогают или плохо переносятся.</li>
+          <li>Анализы противоречат друг другу.</li>
+          <li>Непонятно, что принимать и когда пересдавать показатели.</li>
+          <li>Хочется понять возможные причины дефицита и дальнейшие шаги.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section program" id="program" aria-labelledby="program-title">
+      <div class="container program-layout">
+        <div>
+          <p class="eyebrow">Системный взгляд</p>
+          <h2 id="program-title">Что будет в программе</h2>
+          <ul class="program-list">
+            <li>Разбор показателей, связанных с обменом железа.</li>
+            <li>Почему одного ферритина недостаточно для полной оценки.</li>
+            <li>Возможные причины дефицита железа.</li>
+            <li>Питание и усвоение железа.</li>
+            <li>Основные ошибки при приёме препаратов.</li>
+            <li>Сроки контрольных анализов.</li>
+            <li>Ответы врача на вопросы участников.</li>
+            <li>Понятный маршрут дальнейших действий.</li>
+          </ul>
+        </div>
+        <aside class="program-note" aria-label="Важная информация">
+          <strong>Рекомендации определяются индивидуально</strong>
+          <p>Состав обследований и следующие шаги зависят от жалоб, истории и предоставленных результатов.</p>
+          <p>Группа не заменяет экстренную помощь и очный приём при наличии тревожных симптомов.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section process" aria-labelledby="process-title">
+      <div class="container process-grid">
+        <div>
+          <p class="eyebrow">Формат</p>
+          <h2 id="process-title">Как проходит группа</h2>
+          <p class="process-intro">Продолжительность — 4 недели.</p>
+          <div class="process-meta">
+            <div><strong>4 недели</strong><span>последовательной работы</span></div>
+            <div><strong>1 тема</strong><span>и практическое задание каждую неделю</span></div>
+          </div>
+        </div>
+        <ol class="steps">
+          <li><div><strong>Короткие тематические материалы</strong><p>Информация собрана по шагам, чтобы не потеряться в анализах и противоречивых рекомендациях.</p></div></li>
+          <li><div><strong>Практические задания</strong><p>Каждую неделю вы закрепляете тему и готовите вопросы по своей ситуации.</p></div></li>
+          <li><div><strong>Групповые встречи</strong><p>Врач отвечает на вопросы и помогает понять, какие следующие шаги стоит обсудить с лечащим специалистом.</p></div></li>
+          <li><div><strong>Записи до конца программы</strong><p>Можно вернуться к встречам и пересмотреть важные объяснения в удобное время.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section tariffs" id="tariffs" aria-labelledby="tariffs-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Три формата участия</p>
+          <h2 id="tariffs-title">Выберите глубину поддержки</h2>
+          <p>От самостоятельного изучения материалов до двух индивидуальных консультаций и персонального маршрута.</p>
+        </div>
+
+        <div class="tariff-grid">
+          <article class="tariff">
+            <p class="tariff-label">Тариф 1</p>
+            <h3>Самостоятельный</h3>
+            <p class="tariff-description">Для системного изучения информации без персонального разбора.</p>
+            <p class="tariff-price">2 900 ₽<small>32 евро</small></p>
+            <ul class="tariff-list">
+              <li>доступ ко всем материалам программы;</li>
+              <li>памятка по основным показателям обмена железа;</li>
+              <li>список вопросов для обсуждения со своим врачом;</li>
+              <li>записи групповых встреч;</li>
+              <li>общий информационный чат;</li>
+              <li>доступ к материалам в течение 2 месяцев.</li>
+            </ul>
+            <div class="payment-actions">
+              <a class="button" data-payment-link href="https://monecle.com/buy/98102" target="_blank" rel="noopener noreferrer">Оплатить через Monecle</a>
+              <a class="button button--paypal" data-payment-link href="https://www.paypal.com/ncp/payment/C8N28DETJ32AC" target="_blank" rel="noopener noreferrer">Оплатить через PayPal</a>
+            </div>
+            <p class="tariff-status">После оплаты напишите в <a href="https://telegram.me/el_bakhtina" target="_blank" rel="noopener noreferrer">службу заботы в Telegram</a> — вам выдадут доступ.</p>
+          </article>
+
+          <article class="tariff tariff--featured">
+            <p class="tariff-label">Основной формат · 20 участников</p>
+            <h3>С поддержкой врача</h3>
+            <p class="tariff-description">Для персонального комментария и маршрута дальнейших действий.</p>
+            <p class="tariff-price">14 900 ₽<small>4 недели поддержки</small></p>
+            <ul class="tariff-list">
+              <li>всё из тарифа «Самостоятельный»;</li>
+              <li>предварительный сбор информации о состоянии и анализах;</li>
+              <li>персональный комментарий врача по предоставленным результатам;</li>
+              <li>4 групповые онлайн-встречи;</li>
+              <li>возможность задавать вопросы врачу в чате;</li>
+              <li>индивидуальный маршрут дальнейших действий;</li>
+              <li>рекомендации по срокам контроля показателей.</li>
+            </ul>
+            <div class="payment-actions">
+              <a class="button" data-payment-link href="https://monecle.com/buy/98103" target="_blank" rel="noopener noreferrer">Оплатить через Monecle</a>
+              <a class="button button--paypal" data-payment-link href="https://www.paypal.com/ncp/payment/JT6BUVA6F3H58" target="_blank" rel="noopener noreferrer">Оплатить через PayPal</a>
+            </div>
+            <p class="tariff-status">После оплаты напишите в <a href="https://telegram.me/el_bakhtina" target="_blank" rel="noopener noreferrer">службу заботы в Telegram</a> — вам выдадут доступ.</p>
+          </article>
+
+          <article class="tariff">
+            <p class="tariff-label">Тариф 3 · 5 мест</p>
+            <h3>Персональный</h3>
+            <p class="tariff-description">Для более глубокого индивидуального формата и приоритетной обратной связи.</p>
+            <p class="tariff-price">29 900 ₽<small>две индивидуальные консультации</small></p>
+            <ul class="tariff-list">
+              <li>всё из тарифа «С поддержкой врача»;</li>
+              <li>индивидуальная консультация в начале программы;</li>
+              <li>подробный разбор жалоб, истории и результатов обследований;</li>
+              <li>персональный план дальнейших действий;</li>
+              <li>итоговая индивидуальная консультация;</li>
+              <li>корректировка плана по результатам программы;</li>
+              <li>приоритетные ответы на вопросы.</li>
+            </ul>
+            <p class="tariff-description">Личное сопровождение ведёт лучший специалист команды</p>
+            <div class="payment-actions">
+              <a class="button" data-payment-link href="https://monecle.com/buy/98111" target="_blank" rel="noopener noreferrer">Оплатить через Monecle</a>
+              <a class="button button--paypal" data-payment-link href="https://www.paypal.com/ncp/payment/7W6B2W23Y2HZG" target="_blank" rel="noopener noreferrer">Оплатить через PayPal</a>
+            </div>
+            <p class="tariff-status">После оплаты напишите в <a href="https://telegram.me/el_bakhtina" target="_blank" rel="noopener noreferrer">службу заботы в Telegram</a> — вам выдадут доступ.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Истории участниц</p>
+          <h2 id="reviews-title">Отзывы говорят сами за себя</h2>
+          <p>Нажмите на скриншот, чтобы открыть оригинал и прочитать его полностью.</p>
+        </div>
+        <div class="review-grid" aria-label="Отзывы участниц">
+          <button class="review-card" type="button" data-review-open data-review-src="assets/review-01.jpg" data-review-alt="Отзыв участницы о росте ферритина и улучшении самочувствия"><img src="assets/review-01.jpg" alt="Отзыв о росте ферритина с 15,10 до 33,40" loading="lazy" /><span>Открыть</span></button>
+          <button class="review-card" type="button" data-review-open data-review-src="assets/review-02.jpg" data-review-alt="Отзыв участницы о показателе ферритина"><img src="assets/review-02.jpg" alt="Отзыв о росте ферритина с 18 до 31,8" loading="lazy" /><span>Открыть</span></button>
+          <button class="review-card" type="button" data-review-open data-review-src="assets/review-03.jpg" data-review-alt="Отзыв участницы с железодефицитной анемией"><img src="assets/review-03.jpg" alt="Отзыв об изменении ферритина при железодефицитной анемии" loading="lazy" /><span>Открыть</span></button>
+          <button class="review-card" type="button" data-review-open data-review-src="assets/review-04.jpg" data-review-alt="Отзыв участницы о низком ферритине"><img src="assets/review-04.jpg" alt="Отзыв о работе с низким ферритином" loading="lazy" /><span>Открыть</span></button>
+          <button class="review-card" type="button" data-review-open data-review-src="assets/review-05.jpg" data-review-alt="История участницы с показателем ферритина 28"><img src="assets/review-05.jpg" alt="История участницы и результаты анализов" loading="lazy" /><span>Открыть</span></button>
+          <button class="review-card" type="button" data-review-open data-review-src="assets/review-06.jpg" data-review-alt="Отзыв о профессионализме и поддержке"><img src="assets/review-06.jpg" alt="Отзыв о поддержке и работе специалиста" loading="lazy" /><span>Открыть</span></button>
+        </div>
+        <p class="review-disclaimer">Отзывы отражают личный опыт отдельных участниц. Результаты индивидуальны и зависят от исходного состояния, обследований и выбранной тактики.</p>
+      </div>
+    </section>
+
+    <section class="section final-band" aria-labelledby="final-title">
+      <div class="container final-layout">
+        <div>
+          <h2 id="final-title">Разберитесь в причинах, а не только в одной цифре</h2>
+          <p>Выберите формат участия и пройдите четыре недели по последовательному маршруту.</p>
+        </div>
+        <a class="button" href="#tariffs">Выбрать тариф</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p><strong>«Ферритин под контролем»</strong><br />Четырёхнедельная информационная программа.</p>
+      <p>Материалы не заменяют диагностику, лечение, экстренную помощь или очную консультацию. Решения о препаратах и обследованиях принимаются совместно с лечащим врачом.</p>
+    </div>
+  </footer>
+
+  <div class="mobile-cta" aria-label="Быстрый переход к тарифам">
+    <a class="button" href="#tariffs">Выбрать тариф</a>
+  </div>
+
+  <div class="lightbox" data-review-dialog aria-hidden="true" hidden>
+    <button class="lightbox-backdrop" type="button" data-review-close aria-label="Закрыть просмотр отзыва"></button>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Полноразмерный отзыв" tabindex="-1">
+      <button class="lightbox-close" type="button" data-review-close aria-label="Закрыть просмотр отзыва">×</button>
+      <img data-review-full src="" alt="" />
+    </div>
+  </div>
+
+  <div class="consent" data-consent hidden role="dialog" aria-label="Согласие на аналитику">
+    <strong>Можно использовать аналитику?</strong>
+    <p>Мы собираем обезличенную статистику посещений и кликов, чтобы улучшать страницу.</p>
+    <div class="consent-actions">
+      <button type="button" data-consent-decline>Не сейчас</button>
+      <button type="button" data-consent-accept>Принять</button>
+    </div>
+  </div>
+
+  <script src="//monecle.com/js/partners.js?uid=10194"></script>
+  <script>
+    (function () {
+      var config = window.siteConfig || {};
+      var allowedParams = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+      var currentParams = new URLSearchParams(window.location.search);
+      var reviewDialog = document.querySelector('[data-review-dialog]');
+      var reviewPanel = reviewDialog ? reviewDialog.querySelector('[role="dialog"]') : null;
+      var reviewImage = document.querySelector('[data-review-full]');
+      var lastReviewTrigger = null;
+      var consent = document.querySelector('[data-consent]');
+      var consentKey = 'analyticsConsentFerritinControl';
+
+      function openReview(trigger) {
+        if (!reviewDialog || !reviewImage) return;
+        lastReviewTrigger = trigger;
+        reviewImage.src = trigger.getAttribute('data-review-src') || '';
+        reviewImage.alt = trigger.getAttribute('data-review-alt') || 'Отзыв участницы';
+        reviewDialog.hidden = false;
+        reviewDialog.setAttribute('aria-hidden', 'false');
+        document.body.classList.add('lightbox-open');
+        window.setTimeout(function () { if (reviewPanel) reviewPanel.focus(); }, 0);
+      }
+
+      function closeReview() {
+        if (!reviewDialog || reviewDialog.hidden) return;
+        reviewDialog.hidden = true;
+        reviewDialog.setAttribute('aria-hidden', 'true');
+        document.body.classList.remove('lightbox-open');
+        if (reviewImage) reviewImage.src = '';
+        if (lastReviewTrigger) lastReviewTrigger.focus();
+      }
+
+      Array.prototype.forEach.call(document.querySelectorAll('[data-review-open]'), function (button) {
+        button.addEventListener('click', function () { openReview(button); });
+      });
+      Array.prototype.forEach.call(document.querySelectorAll('[data-review-close]'), function (button) {
+        button.addEventListener('click', closeReview);
+      });
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') closeReview();
+      });
+
+      Array.prototype.forEach.call(document.querySelectorAll('[data-payment-link]'), function (link) {
+        var url = new URL(link.href, window.location.href);
+        allowedParams.forEach(function (name) {
+          var value = currentParams.get(name);
+          if (value) url.searchParams.set(name, value);
+        });
+        if (!url.searchParams.has('utm_source')) url.searchParams.set('utm_source', 'landing');
+        if (!url.searchParams.has('utm_medium')) url.searchParams.set('utm_medium', 'site');
+        if (!url.searchParams.has('utm_campaign')) url.searchParams.set('utm_campaign', config.campaign || 'ferritin_control');
+        link.href = url.toString();
+      });
+
+      function loadAnalytics() {
+        if (!config.analyticsId || document.querySelector('script[data-analytics-loader]')) return;
+        var script = document.createElement('script');
+        script.async = true;
+        script.dataset.analyticsLoader = 'true';
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(config.analyticsId);
+        document.head.appendChild(script);
+        gtag('js', new Date());
+        gtag('config', config.analyticsId);
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+      }
+
+      function saveConsent(value) {
+        try { localStorage.setItem(consentKey, value); } catch (error) {}
+      }
+
+      var storedConsent = null;
+      try { storedConsent = localStorage.getItem(consentKey); } catch (error) {}
+      if (config.analyticsId && storedConsent === 'accepted') {
+        loadAnalytics();
+      } else if (config.analyticsId && !storedConsent && consent) {
+        consent.hidden = false;
+      }
+
+      var acceptButton = document.querySelector('[data-consent-accept]');
+      var declineButton = document.querySelector('[data-consent-decline]');
+      if (acceptButton) acceptButton.addEventListener('click', function () { saveConsent('accepted'); loadAnalytics(); consent.hidden = true; });
+      if (declineButton) declineButton.addEventListener('click', function () { saveConsent('declined'); consent.hidden = true; });
+    }());
+  </script>
+</body>
+</html>
