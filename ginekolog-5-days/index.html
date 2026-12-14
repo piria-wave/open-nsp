@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сопровождение гинеколога онлайн | Елена Бахтина</title>
+  <meta name="description" content="Видеовстреча с доктором Еленой Бахтиной и 5 дней сопровождения. Стоимость со скидкой: 7 610 ₽ / 85 €.">
+  <meta name="theme-color" content="#102c27">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="banner" aria-labelledby="offer-title">
+    <div class="banner-visual">
+      <img class="banner-photo" src="assets/elena-doctor.jpg" width="960" height="1280" fetchpriority="high" alt="Елена Бахтина">
+    </div>
+    <div class="wrap brand">
+      <span class="brand-mark">NSP</span>
+      <span>Женское здоровье</span>
+    </div>
+
+    <div class="wrap banner-body">
+      <div class="offer">
+        <p class="availability">VIP &#8226; Места ограничены</p>
+        <h1 id="offer-title">Сопровождение гинеколога онлайн</h1>
+        <p class="lead">Видеовстреча с доктором Еленой Бахтиной + 5 дней сопровождения</p>
+
+        <div class="pricing">
+          <p class="price-previous"><strong>Скидка &#127873;</strong> <del>26&nbsp;860&nbsp;₽ / 300&nbsp;€</del></p>
+          <p class="price-current">7&nbsp;610&nbsp;₽ / 85&nbsp;€</p>
+        </div>
+
+        <a class="buy-button" id="monecle-checkout" href="https://monecle.com/buy/102234">Купить сопровождение</a>
+      </div>
+    </div>
+  </main>
+  <script>
+    (() => {
+      const checkout = document.getElementById('monecle-checkout');
+      const url = new URL(checkout.href);
+      const pageQuery = new URLSearchParams(window.location.search);
+      for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content']) {
+        const value = pageQuery.get(key);
+        if (value && !url.searchParams.has(key)) url.searchParams.set(key, value);
+      }
+      checkout.href = url.href;
+    })();
+  </script>
+</body>
+</html>
