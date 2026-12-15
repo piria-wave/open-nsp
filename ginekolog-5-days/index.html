@@ -13,10 +13,7 @@
     <div class="banner-visual">
       <img class="banner-photo" src="assets/elena-doctor.jpg" width="960" height="1280" fetchpriority="high" alt="Елена Бахтина">
     </div>
-    <div class="wrap brand">
-      <span class="brand-mark">NSP</span>
-      <span>Женское здоровье</span>
-    </div>
+    <p class="wrap brand">Женское здоровье</p>
 
     <div class="wrap banner-body">
       <div class="offer">
@@ -29,20 +26,42 @@
           <p class="price-current">7&nbsp;610&nbsp;₽ / 85&nbsp;€</p>
         </div>
 
-        <a class="buy-button" id="monecle-checkout" href="https://monecle.com/buy/102234">Купить сопровождение</a>
+        <details class="checkout">
+          <summary class="buy-button">Купить сопровождение</summary>
+          <div class="checkout-options">
+            <a id="monecle-checkout" href="https://monecle.com/buy/102234">
+              <span>Россия и Беларусь</span>
+              <span class="checkout-provider">Monecle</span>
+            </a>
+            <a href="https://www.paypal.com/ncp/payment/JJAD2URGJGBL8">
+              <span>Европа, Украина, США, Канада</span>
+              <span class="checkout-provider">PayPal</span>
+            </a>
+          </div>
+        </details>
       </div>
     </div>
   </main>
   <script>
     (() => {
-      const checkout = document.getElementById('monecle-checkout');
-      const url = new URL(checkout.href);
+      const monecle = document.getElementById('monecle-checkout');
+      const url = new URL(monecle.href);
       const pageQuery = new URLSearchParams(window.location.search);
       for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content']) {
         const value = pageQuery.get(key);
         if (value && !url.searchParams.has(key)) url.searchParams.set(key, value);
       }
-      checkout.href = url.href;
+      monecle.href = url.href;
+
+      const checkout = monecle.closest('details');
+      document.addEventListener('click', event => {
+        if (checkout.open && !checkout.contains(event.target)) checkout.open = false;
+      });
+      checkout.addEventListener('keydown', event => {
+        if (event.key !== 'Escape' || !checkout.open) return;
+        checkout.open = false;
+        checkout.querySelector('summary').focus();
+      });
     })();
   </script>
 </body>
