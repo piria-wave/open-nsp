@@ -600,15 +600,22 @@
     }
     .tariff--featured .tariff__lead { color: rgba(255, 248, 239, .86); }
     .tariff__price {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 4px 10px;
       margin: 0 0 18px;
       font-size: 32px;
       line-height: 1.15;
       font-weight: 900;
-      letter-spacing: 0;
-      text-wrap: balance;
-      overflow-wrap: normal;
-      word-break: normal;
     }
+    .tariff__price del {
+      color: var(--soft);
+      font-size: 14px;
+      font-weight: 650;
+      text-decoration-thickness: 1px;
+    }
+    .tariff--featured .tariff__price del { color: rgba(255, 248, 239, .86); }
     .tariff__installment {
       margin: -8px 0 18px;
       font-size: 16px;
@@ -1291,7 +1298,7 @@
             <div class="tariff__summary">
               <h3>Изучение материалов в своем темпе</h3>
             </div>
-            <div class="tariff__price">2&nbsp;990&nbsp;₽ / 33&nbsp;€</div>
+            <div class="tariff__price"><del>2&nbsp;990&nbsp;₽ / 33&nbsp;€</del><strong>23&nbsp;€</strong></div>
             <ul class="check-list">
               <li>доступ к занятиям курса на 3 месяца;</li>
               <li>ключевые темы по миоме, мастопатии, гиперплазии и гормонам;</li>
@@ -1299,7 +1306,7 @@
               <li>алгоритмы действий при женских диагнозах.</li>
             </ul>
             <div class="tariff__actions">
-              <button class="button button--buy" type="button" data-payment-open data-payment-prefix="self" data-payment-title="Тариф “Самостоятельный”" data-payment-price="2 990 ₽ / 33 €" aria-haspopup="dialog">Купить</button>
+              <button class="button button--buy" type="button" data-payment-open data-payment-prefix="self" data-payment-title="Тариф “Самостоятельный”" data-payment-price="23 €" aria-haspopup="dialog">Купить</button>
             </div>
           </article>
           <article class="card tariff">
@@ -1308,7 +1315,7 @@
               <h3>1 месяц сопровождения</h3>
               <p class="tariff__lead">Индивидуальный разбор и план восстановления.</p>
             </div>
-            <div class="tariff__price">19&nbsp;900&nbsp;₽ / 220&nbsp;€</div>
+            <div class="tariff__price"><del>19&nbsp;900&nbsp;₽ / 220&nbsp;€</del><strong>180&nbsp;€</strong></div>
             <p class="tariff__installment">От 3333 руб в месяц в банковскую рассрочку, первый платеж через месяц</p>
             <ul class="check-list">
               <li>доступ к занятиям курса на 3 месяца;</li>
@@ -1317,7 +1324,7 @@
               <li>ежедневная обратная связь от опытного специалиста в личном чате 1 месяц.</li>
             </ul>
             <div class="tariff__actions">
-              <button class="button button--buy" type="button" data-payment-open data-payment-prefix="personal" data-payment-title="Тариф «Индивидуальный»" data-payment-price="19 900 ₽ / 220 €" aria-haspopup="dialog">Купить</button>
+              <button class="button button--buy" type="button" data-payment-open data-payment-prefix="personal" data-payment-title="Тариф «Индивидуальный»" data-payment-price="180 €" aria-haspopup="dialog">Купить</button>
             </div>
           </article>
           <article class="card tariff tariff--featured">
@@ -1326,7 +1333,7 @@
               <h3>Индивидуальная поддержка с врачом Еленой Бахтиной</h3>
               <p class="tariff__lead">Групповая работа лично с Еленой Бахтиной</p>
             </div>
-            <div class="tariff__price">44&nbsp;100&nbsp;₽ / 490&nbsp;€</div>
+            <div class="tariff__price"><del>44&nbsp;100&nbsp;₽ / 490&nbsp;€</del><strong>340&nbsp;€</strong></div>
             <p class="tariff__installment">От 7350 руб в месяц в банковскую рассрочку, первый платеж через месяц</p>
             <p>Для тех, кому нужен особый подход от врача с 25-летним опытом.</p>
             <ul class="check-list">
@@ -1337,7 +1344,7 @@
             </ul>
             <p class="tariff__bonus"><strong>Доступ к годовой программе</strong>По окончании сопровождения можно в течение года посещать консультации Елены Бахтиной.</p>
             <div class="tariff__actions">
-              <button class="button button--buy" type="button" data-payment-open data-payment-prefix="vip" data-payment-title="Тариф VIP" data-payment-price="44 100 ₽ / 490 €" aria-haspopup="dialog">Купить</button>
+              <button class="button button--buy" type="button" data-payment-open data-payment-prefix="vip" data-payment-title="Тариф VIP" data-payment-price="340 €" aria-haspopup="dialog">Купить</button>
             </div>
           </article>
         </div>
